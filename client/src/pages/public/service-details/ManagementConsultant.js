@@ -209,13 +209,16 @@ const whatsappContacts = [
   {
     country: "UAE",
     numbers: [
-      { label: "+971 50 794 6326", value: "971507946326" },
-      { label: "+971 50 707 9252", value: "971507079252" },
+      { label: "+971 58 188 5067", value: "971581885067" },
+      { label: "+971 55 581 7588", value: "971555817588" },
     ],
   },
   {
     country: "INDIA",
-    numbers: [{ label: "+91 86 866 08661", value: "918686608661" }],
+    numbers: [
+      { label: "+91 86866 08661", value: "918686608661" },
+      { label: "+91 82004 26976", value: "+918200426976" }
+    ],
   },
 ];
 

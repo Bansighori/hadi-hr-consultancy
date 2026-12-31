@@ -192,13 +192,13 @@ const EuropeVisitVisa = ({
     {
       country: content.uae,
       numbers: [
-        "+971 50 794 6326",
-        "+971 50 707 9252"
+        "+971 58 188 5067",
+        "+971 55 581 7588"
       ]
     },
     {
       country: content.india,
-      numbers: ["+91 86866 08661"]
+      numbers: ["+91 86866 08661", "+91 82004 26976"]
     }
   ];
 

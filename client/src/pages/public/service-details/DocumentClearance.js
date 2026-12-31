@@ -223,35 +223,43 @@ const DocumentClearance = ({
                 <h3>UAE</h3>
 
                 <a
-                  href="https://wa.me/971507946326"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <MessageCircle />
-                  <span>+971 50 794 6326</span>
-                </a>
+                      href="https://wa.me/971581885067"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <MessageCircle size={17} />
+                      <span>+971 58 188 5067</span>
+                    </a>
 
-                <a
-                  href="https://wa.me/971507079252"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <MessageCircle />
-                  <span>+971 50 707 9252</span>
-                </a>
+                    <a
+                      href="https://wa.me/971555817588"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <MessageCircle size={17} />
+                      <span>+971 55 581 7588</span>
+                    </a>
               </div>
 
               <div className="document-clearance-whatsapp-group">
                 <h3>INDIA</h3>
 
                 <a
-                  href="https://wa.me/918686608661"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <MessageCircle />
-                  <span>+91 86866 08661</span>
-                </a>
+                      href="https://wa.me/918686608661"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <MessageCircle size={17} />
+                      <span>+91 86866 08661</span>
+                    </a>
+                    <a
+                      href="https://wa.me/918200426976"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <MessageCircle size={17} />
+                      <span>+91 82004 26976</span>
+                    </a>
               </div>
             </div>
 

@@ -428,11 +428,11 @@ const DirectEmploymentEurope = ({
               <span>{t.uae}</span>
               <a href="https://wa.me/971507946326" target="_blank" rel="noreferrer">
                 <MessageCircle size={17} />
-                +971 50 794 6326
+                +971 58 188 5067
               </a>
               <a href="https://wa.me/971507079252" target="_blank" rel="noreferrer">
                 <MessageCircle size={17} />
-                +971 50 707 9252
+                +971 55 581 7588
               </a>
             </div>
 
@@ -440,7 +440,11 @@ const DirectEmploymentEurope = ({
               <span>{t.india}</span>
               <a href="https://wa.me/918686608661" target="_blank" rel="noreferrer">
                 <MessageCircle size={17} />
-                +91 86 866 08661
+                +91 86866 08661
+              </a>
+              <a href="https://wa.me/918200426976" target="_blank" rel="noreferrer">
+                <MessageCircle size={17} />
+                ++91 82004 26976
               </a>
             </div>
           </div>

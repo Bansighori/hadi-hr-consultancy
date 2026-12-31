@@ -235,21 +235,21 @@ const USAVisitVisa = ({
                     <span>UAE</span>
 
                     <a
-                      href="https://wa.me/971507946326"
+                      href="https://wa.me/971581885067"
                       target="_blank"
                       rel="noreferrer"
                     >
                       <MessageCircle size={17} />
-                      +971 50 794 6326
+                      <span>+971 58 188 5067</span>
                     </a>
 
                     <a
-                      href="https://wa.me/971507079252"
+                      href="https://wa.me/971555817588"
                       target="_blank"
                       rel="noreferrer"
                     >
                       <MessageCircle size={17} />
-                      +971 50 707 9252
+                      <span>+971 55 581 7588</span>
                     </a>
                   </div>
 
@@ -262,7 +262,15 @@ const USAVisitVisa = ({
                       rel="noreferrer"
                     >
                       <MessageCircle size={17} />
-                      +91 86866 08661
+                      <span>+91 86866 08661</span>
+                    </a>
+                    <a
+                      href="https://wa.me/918200426976"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <MessageCircle size={17} />
+                      <span>+91 82004 26976</span>
                     </a>
                   </div>
 
