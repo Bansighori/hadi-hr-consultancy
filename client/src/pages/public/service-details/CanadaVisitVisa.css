@@ -1,0 +1,645 @@
+/* =====================================================
+   CANADA VISIT VISA — PREMIUM USA-STYLE DESIGN
+   HADI HR CONSULTANCY
+===================================================== */
+
+.canada-visit-page {
+  min-height: 100vh;
+  padding: 35px 0 70px;
+  background: var(--page, #f8f7f4);
+  color: #29394d;
+  font-family: inherit;
+}
+
+.canada-visit-container {
+  width: min(1390px, calc(100% - 70px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(380px, 0.85fr);
+  gap: 42px;
+  align-items: start;
+}
+
+/* LEFT CONTENT */
+
+.canada-visit-content {
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.canada-visit-kicker {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #ad8b4d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+  text-transform: uppercase;
+}
+
+.canada-visit-content > h1 {
+  max-width: 800px;
+  margin: 0 0 19px;
+  color: #24364c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 3vw, 43px);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.6px;
+}
+
+.canada-visit-intro {
+  max-width: 850px;
+  margin: 0 0 32px;
+  color: #586474;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* CONTENT SECTIONS */
+
+.canada-visit-section {
+  margin-bottom: 30px;
+  padding: 23px 25px;
+  background: #ffffff;
+  border: 1px solid #e9e5dc;
+  border-radius: 13px;
+  transition: border-color 0.25s ease,
+              transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.canada-visit-section:hover {
+  border-color: #d7c39b;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(36, 54, 76, 0.055);
+}
+
+.canada-visit-section h2,
+.canada-visit-faq > h2 {
+  margin: 0 0 16px;
+  color: #24364c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.canada-visit-section ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.canada-visit-section ul li {
+  padding-left: 5px;
+  margin-bottom: 10px;
+  color: #536071;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.canada-visit-section ul li::marker {
+  color: #b39355;
+}
+
+.canada-visit-note {
+  margin: 18px 0 0;
+  padding: 13px 16px;
+  background: #f8f5ee;
+  border-left: 3px solid #c4a66b;
+  border-radius: 5px;
+  color: #68717c;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* APPLICATION PROCESS */
+
+.canada-visit-process {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.canada-visit-process li {
+  padding-left: 6px;
+  margin-bottom: 13px;
+  color: #536071;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.canada-visit-process li::marker {
+  color: #b39355;
+  font-weight: 700;
+}
+
+.canada-visit-process strong {
+  color: #263a50;
+  font-weight: 650;
+}
+
+/* FAQ */
+
+.canada-visit-faq {
+  margin-top: 32px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e9e5dc;
+  border-radius: 13px;
+}
+
+.canada-visit-faq > h2 {
+  margin-bottom: 18px;
+}
+
+.canada-visit-faq-list {
+  border-top: 1px solid #e9e5dc;
+}
+
+.canada-visit-faq-item {
+  padding: 17px 0;
+  border-bottom: 1px solid #e9e5dc;
+}
+
+.canada-visit-faq-item h3 {
+  margin: 0 0 8px;
+  color: #263a50;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.canada-visit-faq-item p {
+  margin: 0;
+  color: #687382;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* DISCLAIMER */
+
+.canada-visit-disclaimer {
+  margin: 20px 0 0;
+  color: #858b92;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* RIGHT FORM SIDEBAR */
+
+.canada-visit-sidebar {
+  min-width: 0;
+  position: relative;
+}
+
+.canada-visit-form-card {
+  position: sticky;
+  top: 110px;
+  padding: 28px 25px;
+  background: #ffffff;
+  border: 1px solid #e7e2d7;
+  border-radius: 17px;
+  box-shadow: 0 15px 42px rgba(31, 45, 61, 0.075);
+}
+
+/* FORM HEADING */
+
+.canada-visit-form-card .service-enquiry-heading {
+  margin: 0 0 22px;
+}
+
+.canada-visit-form-card .service-enquiry-kicker {
+  display: block;
+  margin-bottom: 9px;
+  color: #b39355;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.canada-visit-form-card .service-enquiry-heading h2 {
+  margin: 0;
+  color: #24364c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.canada-visit-form-card .service-enquiry-heading p {
+  display: block;
+  margin: 9px 0 0;
+  color: #7a8490;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* FORM FIELDS */
+
+.canada-visit-form-card .service-enquiry-card {
+  position: static;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.canada-visit-form-card .service-enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.canada-visit-form-card .service-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.canada-visit-form-card .service-form-field label {
+  color: #344357;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.canada-visit-form-card .service-form-field input,
+.canada-visit-form-card .service-form-field textarea {
+  width: 100%;
+  background: #fbfbfa;
+  border: 1px solid #e2e3e2;
+  border-radius: 8px;
+  color: #26364b;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease,
+              background 0.2s ease;
+}
+
+.canada-visit-form-card .service-form-field input {
+  min-height: 45px;
+  padding: 10px 13px;
+}
+
+.canada-visit-form-card .service-form-field textarea {
+  min-height: 110px;
+  padding: 12px 13px;
+  resize: vertical;
+}
+
+.canada-visit-form-card .service-form-field input:focus,
+.canada-visit-form-card .service-form-field textarea:focus {
+  background: #ffffff;
+  border-color: #b99a5c;
+  box-shadow: 0 0 0 3px rgba(185, 154, 92, 0.12);
+}
+
+.canada-visit-form-card .service-form-field input::placeholder,
+.canada-visit-form-card .service-form-field textarea::placeholder {
+  color: #a0a5ac;
+}
+
+/* COUNTRY SELECT */
+
+.canada-visit-form-card .service-form-field .react-select__control {
+  min-height: 45px;
+  background: #fbfbfa;
+  border: 1px solid #e2e3e2;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.canada-visit-form-card .service-form-field .react-select__control:hover {
+  border-color: #b99a5c;
+}
+
+/* PHONE INPUT */
+
+.canada-visit-form-card .react-tel-input {
+  width: 100%;
+}
+
+.canada-visit-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 45px;
+  background: #fbfbfa;
+  border: 1px solid #e2e3e2;
+  border-radius: 8px;
+  color: #26364b;
+  font-size: 14px;
+}
+
+.canada-visit-form-card .react-tel-input .form-control:focus {
+  border-color: #b99a5c;
+  box-shadow: 0 0 0 3px rgba(185, 154, 92, 0.12);
+}
+
+.canada-visit-form-card .react-tel-input .flag-dropdown {
+  background: #fbfbfa;
+  border: 1px solid #e2e3e2;
+  border-radius: 8px 0 0 8px;
+}
+
+.canada-visit-form-card .react-tel-input .selected-flag:hover,
+.canada-visit-form-card .react-tel-input .selected-flag:focus {
+  background: #f1eee7;
+}
+
+.canada-visit-form-card .react-tel-input .country-list {
+  max-height: 220px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 9px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  scrollbar-width: thin;
+  scrollbar-color: #b99a5c #f1f1f1;
+}
+
+.canada-visit-form-card .react-tel-input .country-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.canada-visit-form-card .react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: #b99a5c;
+  border-radius: 10px;
+}
+
+/* SUBMIT BUTTON */
+
+.canada-visit-form-card .service-form-submit {
+  width: 100%;
+  min-height: 47px;
+  margin-top: 3px;
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #263a50;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.canada-visit-form-card .service-form-submit:hover:not(:disabled) {
+  background: #b39355;
+  color: #172536;
+  transform: translateY(-2px);
+}
+
+.canada-visit-form-card .service-form-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.canada-visit-form-card .service-form-disclaimer {
+  display: none;
+}
+
+/* WHATSAPP */
+
+.canada-visit-whatsapp {
+  margin-top: 26px;
+  padding-top: 21px;
+  border-top: 1px solid #e9e5dc;
+}
+
+.canada-visit-whatsapp > h2 {
+  margin: 0 0 15px;
+  color: #263a50;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.canada-whatsapp-group {
+  margin-bottom: 15px;
+}
+
+.canada-whatsapp-group h3 {
+  margin: 0 0 8px;
+  color: #8b929a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.canada-whatsapp-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-bottom: 9px;
+  color: #344357;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.canada-whatsapp-link svg {
+  width: 19px;
+  height: 19px;
+  color: #25c46a;
+  fill: #25c46a;
+  stroke: #ffffff;
+}
+
+.canada-whatsapp-link:hover {
+  color: #b39355;
+}
+
+/* DARK THEME */
+
+html[data-theme="dark"] .canada-visit-page {
+  background: var(--page, #111d2b);
+  color: #e7e9ed;
+}
+
+html[data-theme="dark"] .canada-visit-content > h1,
+html[data-theme="dark"] .canada-visit-section h2,
+html[data-theme="dark"] .canada-visit-faq > h2,
+html[data-theme="dark"] .canada-visit-faq-item h3,
+html[data-theme="dark"] .canada-visit-process strong {
+  color: #eee9df;
+}
+
+html[data-theme="dark"] .canada-visit-intro,
+html[data-theme="dark"] .canada-visit-section ul li,
+html[data-theme="dark"] .canada-visit-process li,
+html[data-theme="dark"] .canada-visit-faq-item p {
+  color: #c4ccd5;
+}
+
+html[data-theme="dark"] .canada-visit-section,
+html[data-theme="dark"] .canada-visit-faq {
+  background: #1b2a3b;
+  border-color: #344456;
+}
+
+html[data-theme="dark"] .canada-visit-section:hover {
+  border-color: #806d49;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+}
+
+html[data-theme="dark"] .canada-visit-note {
+  background: #24364a;
+  border-left-color: #c5a45c;
+  color: #c4ccd5;
+}
+
+html[data-theme="dark"] .canada-visit-note,
+html[data-theme="dark"] .canada-visit-disclaimer {
+  color: #aeb8c4;
+}
+
+html[data-theme="dark"] .canada-visit-faq-list,
+html[data-theme="dark"] .canada-visit-faq-item {
+  border-color: #344456;
+}
+
+html[data-theme="dark"] .canada-visit-form-card {
+  background: #1b2a3b;
+  border-color: #344456;
+  box-shadow: 0 15px 42px rgba(0, 0, 0, 0.16);
+}
+
+html[data-theme="dark"] .canada-visit-form-card .service-enquiry-heading h2,
+html[data-theme="dark"] .canada-visit-form-card .service-form-field label,
+html[data-theme="dark"] .canada-visit-whatsapp > h2,
+html[data-theme="dark"] .canada-whatsapp-link {
+  color: #eee9df;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .service-enquiry-heading p {
+  color: #aeb8c4;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .service-form-field input,
+html[data-theme="dark"] .canada-visit-form-card .service-form-field textarea,
+html[data-theme="dark"] .canada-visit-form-card .react-tel-input .form-control {
+  background: #24364a;
+  border-color: #46586b;
+  color: #f2f3f5;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .service-form-field input::placeholder,
+html[data-theme="dark"] .canada-visit-form-card .service-form-field textarea::placeholder {
+  color: #9ba8b6;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .service-form-field input:focus,
+html[data-theme="dark"] .canada-visit-form-card .service-form-field textarea:focus {
+  border-color: #c5a45c;
+  background: #24364a;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .react-tel-input .flag-dropdown {
+  background: #24364a;
+  border-color: #46586b;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .react-tel-input .selected-flag:hover {
+  background: #30445a;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .react-tel-input .country-list {
+  background: #1b2a3b;
+  color: #f2f3f5;
+  scrollbar-color: #c5a45c #24364a;
+}
+
+html[data-theme="dark"] .canada-visit-form-card .react-tel-input .country-list .country:hover,
+html[data-theme="dark"] .canada-visit-form-card .react-tel-input .country-list .country.highlight {
+  background: #30445a;
+}
+
+html[data-theme="dark"] .canada-visit-whatsapp {
+  border-color: #344456;
+}
+
+/* RTL SUPPORT */
+
+[dir="rtl"] .canada-visit-section ul,
+[dir="rtl"] .canada-visit-process {
+  padding-left: 0;
+  padding-right: 22px;
+}
+
+[dir="rtl"] .canada-visit-note {
+  border-left: none;
+  border-right: 3px solid #c4a66b;
+}
+
+[dir="rtl"] .canada-visit-form-card .service-form-submit {
+  align-self: stretch;
+}
+
+[dir="rtl"] .canada-whatsapp-link {
+  flex-direction: row-reverse;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .canada-visit-container {
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 0.9fr);
+    gap: 25px;
+  }
+
+  .canada-visit-form-card {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 850px) {
+  .canada-visit-container {
+    grid-template-columns: 1fr;
+    width: min(100% - 36px, 720px);
+    gap: 30px;
+  }
+
+  .canada-visit-form-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .canada-visit-page {
+    padding: 25px 0 45px;
+  }
+
+  .canada-visit-container {
+    width: calc(100% - 30px);
+    gap: 25px;
+  }
+
+  .canada-visit-content > h1 {
+    font-size: 30px;
+  }
+
+  .canada-visit-section,
+  .canada-visit-faq {
+    padding: 19px 17px;
+  }
+
+  .canada-visit-section h2,
+  .canada-visit-faq > h2 {
+    font-size: 20px;
+  }
+
+  .canada-visit-form-card {
+    padding: 22px 17px;
+    border-radius: 13px;
+  }
+
+  .canada-visit-form-card .service-enquiry-heading h2 {
+    font-size: 22px;
+  }
+}

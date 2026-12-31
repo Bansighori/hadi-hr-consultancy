@@ -1,0 +1,161 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@import "./variables.css";
+@import "./themes.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  transition:
+    background var(--transition),
+    color var(--transition);
+}
+
+body[dir="rtl"] {
+  font-family: "Cairo", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container-fluid {
+  padding-inline: 28px;
+}
+
+::selection {
+  background: var(--accent);
+  color: #142b45;
+}
+
+:root {
+  --primary: #c9a65c;
+  --background: #f5f6fa;
+  --surface: #ffffff;
+  --text: #17243d;
+  --border: #e5e7eb;
+  --sidebar: #101d36;
+}
+
+[data-theme="dark"] {
+  --primary: #d8b66a;
+  --background: #0b1220;
+  --surface: #17243a;
+  --text: #f1f5f9;
+  --border: #334155;
+  --sidebar: #080e1b;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.card,
+.table,
+.form-control,
+.form-select {
+  background-color: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+[data-theme="dark"] .table {
+  --bs-table-bg: var(--surface);
+  --bs-table-color: var(--text);
+  --bs-table-border-color: var(--border);
+}
+
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] input,
+[dir="rtl"] textarea {
+  text-align: right;
+}
+
+/* =========================================
+   REMOVE OUTER WEBSITE SPACING
+========================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  box-sizing: border-box;
+}
+
+/* Remove default spacing from main website wrapper */
+#root {
+  overflow-x: clip;
+}
+
+/* Public page full width */
+.public-layout,
+.public-page,
+.public-main,
+.public-header,
+.public-footer {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Services page */
+.services-page {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Services hero */
+.services-hero {
+  width: 100% !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* Avoid unwanted horizontal gaps */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

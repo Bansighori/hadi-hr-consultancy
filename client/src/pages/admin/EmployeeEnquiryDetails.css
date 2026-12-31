@@ -1,0 +1,428 @@
+.add-enquiry-page {
+  width: 100%;
+  min-height: 100vh;
+  max-width: none;
+  margin: 0;
+  padding: 28px 40px 50px;
+  box-sizing: border-box;
+  background: #f7f8fc;
+  color: #26364d;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ==========================================
+   BACK BUTTON
+========================================== */
+
+.add-enquiry-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  margin-bottom: 25px;
+  color: #65758e;
+  background: transparent;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.add-enquiry-back:hover {
+  color: #b38b42;
+  transform: translateX(-3px);
+}
+
+/* ==========================================
+   PAGE HEADING
+========================================== */
+
+.add-enquiry-heading {
+  margin-bottom: 26px;
+}
+
+.add-enquiry-eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: #b38b42;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.add-enquiry-heading h1 {
+  margin: 0;
+  color: #17243b;
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -0.6px;
+}
+
+.add-enquiry-heading p {
+  margin: 8px 0 0;
+  color: #7c8799;
+  font-size: 13px;
+}
+
+/* ==========================================
+   MAIN DETAILS CARD
+========================================== */
+
+.add-enquiry-form {
+  display: block;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0;
+  padding: 26px 28px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e9edf3;
+  border-top: 3px solid #c4a15e;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(25, 42, 70, 0.045);
+  animation: employeeDetailsEnter 0.55s ease both;
+}
+
+/* ==========================================
+   CARD HEADING
+========================================== */
+
+.add-enquiry-form h3 {
+  margin: 0 0 23px;
+  padding: 0 0 19px;
+  color: #263650;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   DETAILS GRID
+========================================== */
+
+.add-enquiry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px 16px;
+  width: 100%;
+}
+
+/* Individual detail boxes */
+
+.add-enquiry-grid .add-field {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  min-height: 65px;
+  gap: 9px;
+  padding: 13px 15px;
+  box-sizing: border-box;
+  background: #fafbfd;
+  border: 1px solid #edf0f4;
+  border-radius: 8px;
+  transition: background 0.25s ease, border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.add-enquiry-grid .add-field:hover {
+  background: #ffffff;
+  border-color: #e2d7c2;
+  transform: translateY(-2px);
+}
+
+/* Labels */
+
+.add-field label {
+  margin: 0;
+  color: #8993a2;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Detail values */
+
+.add-field input,
+.add-field select,
+.add-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: auto;
+  padding: 0;
+  box-sizing: border-box;
+  color: #263650;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  outline: none;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.6;
+}
+
+.add-field input:focus,
+.add-field select:focus,
+.add-field textarea:focus {
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.add-field input:read-only,
+.add-field textarea:read-only {
+  color: #263650;
+  background: transparent;
+  cursor: default;
+}
+
+/* ==========================================
+   FULL-WIDTH ADDITIONAL INFORMATION
+========================================== */
+
+.add-full-field {
+  width: 100%;
+  margin-top: 16px;
+  padding: 18px;
+  box-sizing: border-box;
+  background: #fafbfd;
+  border: 1px solid #edf0f4;
+  border-radius: 8px;
+}
+
+.add-full-field label {
+  color: #8993a2;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.add-full-field textarea {
+  width: 100%;
+  min-height: 95px;
+  margin-top: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+  color: #526078;
+  background: #ffffff;
+  border: 1px solid #edf0f4;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.8;
+  resize: vertical;
+}
+
+/* ==========================================
+   RESUME SECTION
+========================================== */
+
+.add-resume-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 13px;
+  box-sizing: border-box;
+  color: #526b91;
+  background: #f5f8fc;
+  border: 1px solid #e1e8f1;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.add-resume-link:hover {
+  color: #263d5d;
+  background: #edf3fa;
+  border-color: #cbd8e8;
+}
+
+/* ==========================================
+   MANAGEMENT SECTION
+========================================== */
+
+.add-enquiry-three-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  width: 100%;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid #edf0f5;
+}
+
+.add-enquiry-three-columns .add-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 14px;
+  background: #fafbfd;
+  border: 1px solid #edf0f4;
+  border-radius: 8px;
+}
+
+.add-enquiry-three-columns .add-field input,
+.add-enquiry-three-columns .add-field select {
+  min-height: 38px;
+  padding: 8px 10px;
+  background: #ffffff;
+  border: 1px solid #e3e8ef;
+  border-radius: 6px;
+}
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.add-enquiry-error {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  color: #8b5360;
+  background: #fbf5f6;
+  border: 1px solid #eadde1;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.add-enquiry-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 23px;
+  padding-top: 19px;
+  border-top: 1px solid #edf0f5;
+}
+
+.add-enquiry-save,
+.add-enquiry-cancel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 19px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.add-enquiry-save {
+  color: #ffffff;
+  background: #1d304c;
+  border: 1px solid #1d304c;
+}
+
+.add-enquiry-save:hover:not(:disabled) {
+  background: #293f60;
+  border-color: #293f60;
+  transform: translateY(-2px);
+}
+
+.add-enquiry-cancel {
+  color: #536176;
+  background: #ffffff;
+  border: 1px solid #dfe4ec;
+}
+
+.add-enquiry-cancel:hover:not(:disabled) {
+  background: #f3f5f8;
+}
+
+.add-enquiry-save:disabled,
+.add-enquiry-cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes employeeDetailsEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.add-saving-spinner {
+  animation: employeeSpin 1s linear infinite;
+}
+
+@keyframes employeeSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+  .add-enquiry-page {
+    padding: 24px;
+  }
+
+  .add-enquiry-three-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .add-enquiry-page {
+    padding: 18px 14px 35px;
+  }
+
+  .add-enquiry-heading h1 {
+    font-size: 24px;
+  }
+
+  .add-enquiry-form {
+    padding: 19px;
+  }
+
+  .add-enquiry-grid,
+  .add-enquiry-three-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .add-enquiry-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .add-enquiry-save,
+  .add-enquiry-cancel {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .add-enquiry-page *,
+  .add-enquiry-page *::before,
+  .add-enquiry-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

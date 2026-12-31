@@ -1,0 +1,667 @@
+/* ==========================================================
+   JAPAN VISIT VISA
+   HADI HR CONSULTANCY — EUROPE PAGE DESIGN
+========================================================== */
+
+.japan-visit-page {
+  --japan-bg: #f2f4f5;
+  --japan-card: #ffffff;
+  --japan-navy: #17283e;
+  --japan-gold: #b99b5b;
+  --japan-muted: #77818b;
+  --japan-border: #dfe3e6;
+
+  min-height: 100vh;
+  padding: 30px 0 65px;
+  background: var(--japan-bg);
+  color: var(--japan-navy);
+  font-family: inherit;
+}
+
+.japan-visit-container {
+  width: min(1360px, calc(100% - 84px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(390px, 0.95fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.japan-visit-left {
+  min-width: 0;
+}
+
+/* INTRO */
+
+.japan-visit-intro {
+  margin-bottom: 40px;
+}
+
+.japan-visit-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--japan-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.japan-visit-intro h1 {
+  margin: 0 0 12px;
+  color: var(--japan-navy);
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.japan-visit-intro p {
+  max-width: 850px;
+  margin: 0;
+  color: var(--japan-navy);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+/* MAIN CONTENT CARDS */
+
+.japan-visit-content-card,
+.japan-visit-process-card,
+.japan-visit-faq-card {
+  width: 100%;
+  margin-bottom: 24px;
+  padding: 27px 29px;
+  background: var(--japan-card);
+  border: 1px solid var(--japan-border);
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(23, 40, 62, 0.035);
+}
+
+.japan-visit-section h2,
+.japan-visit-process-card > h2,
+.japan-visit-faq-card > h2 {
+  margin: 0 0 17px;
+  color: var(--japan-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+/* LISTS */
+
+.japan-visit-list {
+  margin: 0;
+  padding: 0 0 0 27px;
+  list-style: none;
+}
+
+.japan-visit-list li {
+  position: relative;
+  margin-bottom: 14px;
+  padding-left: 1px;
+  color: var(--japan-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.japan-visit-list li:last-child {
+  margin-bottom: 0;
+}
+
+.japan-visit-list li::before {
+  position: absolute;
+  top: 0;
+  left: -25px;
+  content: "•";
+  color: var(--japan-gold);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* DIVIDER */
+
+.japan-visit-divider {
+  height: 1px;
+  margin: 25px 0;
+  background: var(--japan-border);
+}
+
+/* NOTE */
+
+.japan-visit-note {
+  margin-top: 22px;
+  padding: 15px 17px;
+  background: #f8f6ef;
+  border-left: 2px solid var(--japan-gold);
+  border-radius: 6px;
+  color: #737b83;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* APPLICATION PROCESS */
+
+.japan-visit-process-card {
+  padding-top: 27px;
+  padding-bottom: 29px;
+}
+
+.japan-visit-process-card > h2 {
+  margin-bottom: 21px;
+}
+
+.japan-visit-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.japan-visit-timeline-item {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: start;
+  gap: 15px;
+}
+
+.japan-visit-step-number {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #d7c79e;
+  border-radius: 50%;
+  background: #faf8f1;
+  color: var(--japan-gold);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.japan-visit-step-content h3 {
+  margin: 2px 0 7px;
+  color: var(--japan-navy);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.japan-visit-step-content p {
+  margin: 0;
+  color: var(--japan-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* FAQ */
+
+.japan-visit-faq-card {
+  margin-bottom: 0;
+}
+
+.japan-visit-faq-card > h2 {
+  margin-bottom: 17px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--japan-border);
+}
+
+.japan-visit-faq-item {
+  padding: 15px 0 17px;
+  border-bottom: 1px solid var(--japan-border);
+}
+
+.japan-visit-faq-item:first-child {
+  padding-top: 0;
+}
+
+.japan-visit-faq-item:last-child {
+  border-bottom: none;
+}
+
+.japan-visit-faq-item h3 {
+  margin: 0 0 7px;
+  color: var(--japan-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.japan-visit-faq-item p {
+  margin: 0;
+  color: var(--japan-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.japan-visit-bottom-disclaimer {
+  margin: 18px 0 0;
+  color: var(--japan-muted);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+/* ==========================================================
+   RIGHT ENQUIRY CARD
+========================================================== */
+
+.japan-visit-right {
+  min-width: 0;
+  position: relative;
+}
+
+.japan-visit-form-card {
+  position: sticky;
+  top: 115px;
+  width: 100%;
+  padding: 27px 29px 28px;
+  background: var(--japan-card);
+  border: 1px solid var(--japan-border);
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgba(23, 40, 62, 0.035);
+}
+
+/* FORM HEADING */
+
+.japan-visit-form-card .service-enquiry-heading {
+  margin: 0 0 21px;
+  padding: 0;
+}
+
+.japan-visit-form-card .service-enquiry-kicker {
+  display: none;
+}
+
+.japan-visit-form-card .service-enquiry-heading h2 {
+  margin: 0;
+  color: var(--japan-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.japan-visit-form-card .service-enquiry-heading p {
+  display: none;
+}
+
+/* REMOVE INNER FORM CARD */
+
+.japan-visit-form-card .service-enquiry-card {
+  position: static;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* FORM STRUCTURE */
+
+.japan-visit-form-card .service-enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0;
+}
+
+.japan-visit-form-card .service-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  margin: 0;
+}
+
+.japan-visit-form-card .service-form-field label {
+  margin: 0;
+  color: var(--japan-navy);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* FORM INPUTS */
+
+.japan-visit-form-card .service-form-field input,
+.japan-visit-form-card .service-form-field textarea {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px;
+  color: var(--japan-navy);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.japan-visit-form-card .service-form-field input {
+  height: 45px;
+  padding: 0 13px;
+}
+
+.japan-visit-form-card .service-form-field textarea {
+  min-height: 125px;
+  padding: 12px 13px;
+  resize: vertical;
+}
+
+.japan-visit-form-card .service-form-field input:focus,
+.japan-visit-form-card .service-form-field textarea:focus {
+  border-color: var(--japan-gold);
+  box-shadow: 0 0 0 3px rgba(185, 155, 91, 0.10);
+}
+
+/* PHONE INPUT */
+
+.japan-visit-form-card .react-tel-input {
+  width: 100%;
+}
+
+.japan-visit-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 45px;
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px;
+  color: var(--japan-navy);
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.japan-visit-form-card .react-tel-input .form-control:focus {
+  border-color: var(--japan-gold);
+  box-shadow: 0 0 0 3px rgba(185, 155, 91, 0.10);
+}
+
+.japan-visit-form-card .react-tel-input .flag-dropdown {
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px 0 0 8px;
+}
+
+.japan-visit-form-card .react-tel-input .selected-flag {
+  border-radius: 8px 0 0 8px;
+}
+
+.japan-visit-form-card .react-tel-input .country-list {
+  max-height: 230px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 8px;
+  font-size: 13px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--japan-gold) #eeeeee;
+}
+
+.japan-visit-form-card .react-tel-input .country-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.japan-visit-form-card .react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: var(--japan-gold);
+  border-radius: 10px;
+}
+
+/* SUBMIT BUTTON */
+
+.japan-visit-form-card .service-form-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 47px;
+  margin-top: 2px;
+  padding: 0 20px;
+  background: var(--japan-navy);
+  border: none;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.japan-visit-form-card .service-form-submit:hover:not(:disabled) {
+  background: #263f5b;
+  transform: translateY(-1px);
+}
+
+.japan-visit-form-card .service-form-disclaimer {
+  display: block;
+  margin-top: 13px;
+  color: var(--japan-muted);
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   WHATSAPP SECTION
+========================================================== */
+
+.japan-visit-whatsapp {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--japan-border);
+}
+
+.japan-visit-whatsapp > h2 {
+  margin: 0 0 13px;
+  color: var(--japan-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.japan-visit-whatsapp-group {
+  margin-bottom: 15px;
+}
+
+.japan-visit-whatsapp-group h3 {
+  margin: 0 0 8px;
+  color: var(--japan-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.japan-visit-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-bottom: 8px;
+  color: var(--japan-navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.japan-visit-whatsapp-group a svg {
+  width: 17px;
+  height: 17px;
+  color: #28bd83;
+  stroke-width: 2;
+}
+
+.japan-visit-whatsapp-group a:hover {
+  color: var(--japan-gold);
+}
+
+/* ==========================================================
+   DARK THEME
+========================================================== */
+
+html[data-theme="dark"] .japan-visit-page {
+  --japan-bg: #0d1b2a;
+  --japan-card: #172a3e;
+  --japan-navy: #e9edf2;
+  --japan-muted: #a9b5c1;
+  --japan-border: #34485b;
+  background: var(--japan-bg);
+}
+
+html[data-theme="dark"] .japan-visit-note {
+  background: #24364a;
+  color: #c2cbd4;
+}
+
+html[data-theme="dark"] .japan-visit-step-number {
+  background: #26394d;
+  border-color: #9e895a;
+}
+
+html[data-theme="dark"] .japan-visit-form-card .service-form-field input,
+html[data-theme="dark"] .japan-visit-form-card .service-form-field textarea,
+html[data-theme="dark"] .japan-visit-form-card .react-tel-input .form-control {
+  background: #20364b;
+  border-color: #40556a;
+  color: #f0f2f5;
+}
+
+html[data-theme="dark"] .japan-visit-form-card .react-tel-input .flag-dropdown {
+  background: #20364b;
+  border-color: #40556a;
+}
+
+html[data-theme="dark"] .japan-visit-form-card .react-tel-input .country-list {
+  background: #172a3e;
+  color: #f0f2f5;
+}
+
+html[data-theme="dark"] .japan-visit-form-card .react-tel-input .country-list .country:hover,
+html[data-theme="dark"] .japan-visit-form-card .react-tel-input .country-list .country.highlight {
+  background: #294158;
+}
+
+html[data-theme="dark"] .japan-visit-form-card .service-form-submit {
+  background: #c5a65e;
+  color: #17283e;
+}
+
+/* ==========================================================
+   RTL
+========================================================== */
+
+[dir="rtl"] .japan-visit-list {
+  padding-left: 0;
+  padding-right: 27px;
+}
+
+[dir="rtl"] .japan-visit-list li {
+  padding-left: 0;
+  padding-right: 1px;
+}
+
+[dir="rtl"] .japan-visit-list li::before {
+  left: auto;
+  right: -25px;
+}
+
+[dir="rtl"] .japan-visit-timeline-item {
+  grid-template-columns: minmax(0, 1fr) 40px;
+}
+
+[dir="rtl"] .japan-visit-step-number {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+[dir="rtl"] .japan-visit-step-content {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+[dir="rtl"] .japan-visit-whatsapp-group a {
+  flex-direction: row-reverse;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 1050px) {
+  .japan-visit-container {
+    width: calc(100% - 48px);
+    grid-template-columns: minmax(0, 1.25fr) minmax(340px, 0.9fr);
+    gap: 25px;
+  }
+
+  .japan-visit-content-card,
+  .japan-visit-process-card,
+  .japan-visit-faq-card {
+    padding: 23px;
+  }
+
+  .japan-visit-form-card {
+    padding: 23px 20px;
+  }
+}
+
+@media (max-width: 850px) {
+  .japan-visit-container {
+    width: min(720px, calc(100% - 36px));
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .japan-visit-form-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .japan-visit-page {
+    padding: 22px 0 45px;
+  }
+
+  .japan-visit-container {
+    width: calc(100% - 28px);
+  }
+
+  .japan-visit-intro {
+    margin-bottom: 25px;
+  }
+
+  .japan-visit-intro h1 {
+    font-size: 30px;
+  }
+
+  .japan-visit-intro p {
+    font-size: 14px;
+  }
+
+  .japan-visit-content-card,
+  .japan-visit-process-card,
+  .japan-visit-faq-card {
+    padding: 20px 17px;
+    border-radius: 13px;
+  }
+
+  .japan-visit-section h2,
+  .japan-visit-process-card > h2,
+  .japan-visit-faq-card > h2 {
+    font-size: 21px;
+  }
+
+  .japan-visit-timeline-item {
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .japan-visit-step-number {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+  }
+
+  .japan-visit-form-card {
+    padding: 21px 17px;
+    border-radius: 14px;
+  }
+}

@@ -1,0 +1,658 @@
+/* ==========================================================
+   PRO SERVICES
+   HADI HR CONSULTANCY — PREMIUM NAVY & GOLD DESIGN
+========================================================== */
+
+.pro-services-page {
+  --pro-bg: #f2f4f5;
+  --pro-card: #ffffff;
+  --pro-navy: #17283e;
+  --pro-gold: #b99b5b;
+  --pro-muted: #77818b;
+  --pro-border: #dfe3e6;
+
+  min-height: 100vh;
+  padding: 30px 0 65px;
+  background: var(--pro-bg);
+  color: var(--pro-navy);
+  font-family: inherit;
+}
+
+.pro-services-container {
+  width: min(1360px, calc(100% - 84px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(390px, 0.95fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.pro-services-left,
+.pro-services-right {
+  min-width: 0;
+}
+
+/* INTRODUCTION */
+
+.pro-services-intro {
+  margin-bottom: 40px;
+}
+
+.pro-services-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--pro-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.pro-services-intro h1 {
+  margin: 0 0 12px;
+  color: var(--pro-navy);
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.pro-services-intro p {
+  max-width: 850px;
+  margin: 0;
+  color: var(--pro-navy);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+/* CONTENT CARDS */
+
+.pro-services-content-card,
+.pro-services-process-card,
+.pro-services-faq-card {
+  width: 100%;
+  margin-bottom: 24px;
+  padding: 27px 29px;
+  background: var(--pro-card);
+  border: 1px solid var(--pro-border);
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(23, 40, 62, 0.035);
+}
+
+.pro-services-section h2,
+.pro-services-process-card > h2,
+.pro-services-faq-card > h2 {
+  margin: 0 0 17px;
+  color: var(--pro-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+/* LISTS */
+
+.pro-services-list {
+  margin: 0;
+  padding: 0 0 0 27px;
+  list-style: none;
+}
+
+.pro-services-list li {
+  position: relative;
+  margin-bottom: 14px;
+  padding-left: 1px;
+  color: var(--pro-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.pro-services-list li:last-child {
+  margin-bottom: 0;
+}
+
+.pro-services-list li::before {
+  position: absolute;
+  top: 0;
+  left: -25px;
+  content: "•";
+  color: var(--pro-gold);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* DIVIDER */
+
+.pro-services-divider {
+  height: 1px;
+  margin: 25px 0;
+  background: var(--pro-border);
+}
+
+/* NOTE */
+
+.pro-services-note {
+  margin-top: 22px;
+  padding: 15px 17px;
+  background: #f8f6ef;
+  border-left: 2px solid var(--pro-gold);
+  border-radius: 6px;
+  color: #737b83;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* APPLICATION PROCESS */
+
+.pro-services-process-card {
+  padding-top: 27px;
+  padding-bottom: 29px;
+}
+
+.pro-services-process-card > h2 {
+  margin-bottom: 21px;
+}
+
+.pro-services-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.pro-services-timeline-item {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: start;
+  gap: 15px;
+}
+
+.pro-services-step-number {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #d7c79e;
+  border-radius: 50%;
+  background: #faf8f1;
+  color: var(--pro-gold);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.pro-services-step-content h3 {
+  margin: 2px 0 7px;
+  color: var(--pro-navy);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pro-services-step-content p {
+  margin: 0;
+  color: var(--pro-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* FAQ */
+
+.pro-services-faq-card {
+  margin-bottom: 0;
+}
+
+.pro-services-faq-card > h2 {
+  margin-bottom: 17px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--pro-border);
+}
+
+.pro-services-faq-item {
+  padding: 15px 0 17px;
+  border-bottom: 1px solid var(--pro-border);
+}
+
+.pro-services-faq-item:first-child {
+  padding-top: 0;
+}
+
+.pro-services-faq-item:last-child {
+  border-bottom: none;
+}
+
+.pro-services-faq-item h3 {
+  margin: 0 0 7px;
+  color: var(--pro-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.pro-services-faq-item p {
+  margin: 0;
+  color: var(--pro-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.pro-services-bottom-disclaimer {
+  margin: 18px 0 0;
+  color: var(--pro-muted);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+/* ==========================================================
+   ENQUIRY FORM
+========================================================== */
+
+.pro-services-form-card {
+  position: sticky;
+  top: 115px;
+  width: 100%;
+  padding: 27px 29px 28px;
+  background: var(--pro-card);
+  border: 1px solid var(--pro-border);
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgba(23, 40, 62, 0.035);
+}
+
+.pro-services-form-card .service-enquiry-heading {
+  margin: 0 0 21px;
+  padding: 0;
+}
+
+.pro-services-form-card .service-enquiry-kicker {
+  display: none;
+}
+
+.pro-services-form-card .service-enquiry-heading h2 {
+  margin: 0;
+  color: var(--pro-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.pro-services-form-card .service-enquiry-heading p {
+  display: none;
+}
+
+.pro-services-form-card .service-enquiry-card {
+  position: static;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.pro-services-form-card .service-enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0;
+}
+
+.pro-services-form-card .service-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  margin: 0;
+}
+
+.pro-services-form-card .service-form-field label {
+  margin: 0;
+  color: var(--pro-navy);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+
+.pro-services-form-card .service-form-field input,
+.pro-services-form-card .service-form-field textarea {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px;
+  color: var(--pro-navy);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pro-services-form-card .service-form-field input {
+  height: 45px;
+  padding: 0 13px;
+}
+
+.pro-services-form-card .service-form-field textarea {
+  min-height: 125px;
+  padding: 12px 13px;
+  resize: vertical;
+}
+
+.pro-services-form-card .service-form-field input:focus,
+.pro-services-form-card .service-form-field textarea:focus {
+  border-color: var(--pro-gold);
+  box-shadow: 0 0 0 3px rgba(185, 155, 91, 0.10);
+}
+
+/* PHONE INPUT */
+
+.pro-services-form-card .react-tel-input {
+  width: 100%;
+}
+
+.pro-services-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 45px;
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px;
+  color: var(--pro-navy);
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.pro-services-form-card .react-tel-input .form-control:focus {
+  border-color: var(--pro-gold);
+  box-shadow: 0 0 0 3px rgba(185, 155, 91, 0.10);
+}
+
+.pro-services-form-card .react-tel-input .flag-dropdown {
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px 0 0 8px;
+}
+
+.pro-services-form-card .react-tel-input .selected-flag {
+  border-radius: 8px 0 0 8px;
+}
+
+.pro-services-form-card .react-tel-input .country-list {
+  max-height: 230px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 8px;
+  font-size: 13px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--pro-gold) #eeeeee;
+}
+
+.pro-services-form-card .react-tel-input .country-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.pro-services-form-card .react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: var(--pro-gold);
+  border-radius: 10px;
+}
+
+/* SUBMIT BUTTON */
+
+.pro-services-form-card .service-form-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 47px;
+  margin-top: 2px;
+  padding: 0 20px;
+  background: var(--pro-navy);
+  border: none;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.pro-services-form-card .service-form-submit:hover:not(:disabled) {
+  background: #263f5b;
+  transform: translateY(-1px);
+}
+
+.pro-services-form-card .service-form-disclaimer {
+  display: block;
+  margin-top: 13px;
+  color: var(--pro-muted);
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   WHATSAPP
+========================================================== */
+
+.pro-services-whatsapp {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--pro-border);
+}
+
+.pro-services-whatsapp > h2 {
+  margin: 0 0 13px;
+  color: var(--pro-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.pro-services-whatsapp-group {
+  margin-bottom: 15px;
+}
+
+.pro-services-whatsapp-group h3 {
+  margin: 0 0 8px;
+  color: var(--pro-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pro-services-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-bottom: 8px;
+  color: var(--pro-navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pro-services-whatsapp-group a svg {
+  width: 17px;
+  height: 17px;
+  color: #28bd83;
+  stroke-width: 2;
+}
+
+.pro-services-whatsapp-group a:hover {
+  color: var(--pro-gold);
+}
+
+/* ==========================================================
+   DARK THEME
+========================================================== */
+
+html[data-theme="dark"] .pro-services-page {
+  --pro-bg: #0d1b2a;
+  --pro-card: #172a3e;
+  --pro-navy: #e9edf2;
+  --pro-muted: #a9b5c1;
+  --pro-border: #34485b;
+
+  background: var(--pro-bg);
+}
+
+html[data-theme="dark"] .pro-services-note {
+  background: #24364a;
+  color: #c2cbd4;
+}
+
+html[data-theme="dark"] .pro-services-step-number {
+  background: #26394d;
+  border-color: #9e895a;
+}
+
+html[data-theme="dark"] .pro-services-form-card .service-form-field input,
+html[data-theme="dark"] .pro-services-form-card .service-form-field textarea,
+html[data-theme="dark"] .pro-services-form-card .react-tel-input .form-control {
+  background: #20364b;
+  border-color: #40556a;
+  color: #f0f2f5;
+}
+
+html[data-theme="dark"] .pro-services-form-card .react-tel-input .flag-dropdown {
+  background: #20364b;
+  border-color: #40556a;
+}
+
+html[data-theme="dark"] .pro-services-form-card .react-tel-input .country-list {
+  background: #172a3e;
+  color: #f0f2f5;
+}
+
+html[data-theme="dark"] .pro-services-form-card .react-tel-input .country-list .country:hover,
+html[data-theme="dark"] .pro-services-form-card .react-tel-input .country-list .country.highlight {
+  background: #294158;
+}
+
+html[data-theme="dark"] .pro-services-form-card .service-form-submit {
+  background: #c5a65e;
+  color: #17283e;
+}
+
+/* ==========================================================
+   RTL
+========================================================== */
+
+[dir="rtl"] .pro-services-list {
+  padding-left: 0;
+  padding-right: 27px;
+}
+
+[dir="rtl"] .pro-services-list li {
+  padding-left: 0;
+  padding-right: 1px;
+}
+
+[dir="rtl"] .pro-services-list li::before {
+  left: auto;
+  right: -25px;
+}
+
+[dir="rtl"] .pro-services-timeline-item {
+  grid-template-columns: minmax(0, 1fr) 40px;
+}
+
+[dir="rtl"] .pro-services-step-number {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+[dir="rtl"] .pro-services-step-content {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+[dir="rtl"] .pro-services-whatsapp-group a {
+  flex-direction: row-reverse;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 1050px) {
+  .pro-services-container {
+    width: calc(100% - 48px);
+    grid-template-columns: minmax(0, 1.25fr) minmax(340px, 0.9fr);
+    gap: 25px;
+  }
+
+  .pro-services-content-card,
+  .pro-services-process-card,
+  .pro-services-faq-card {
+    padding: 23px;
+  }
+
+  .pro-services-form-card {
+    padding: 23px 20px;
+  }
+}
+
+@media (max-width: 850px) {
+  .pro-services-container {
+    width: min(720px, calc(100% - 36px));
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .pro-services-form-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .pro-services-page {
+    padding: 22px 0 45px;
+  }
+
+  .pro-services-container {
+    width: calc(100% - 28px);
+  }
+
+  .pro-services-intro {
+    margin-bottom: 25px;
+  }
+
+  .pro-services-intro h1 {
+    font-size: 30px;
+  }
+
+  .pro-services-intro p {
+    font-size: 14px;
+  }
+
+  .pro-services-content-card,
+  .pro-services-process-card,
+  .pro-services-faq-card {
+    padding: 20px 17px;
+    border-radius: 13px;
+  }
+
+  .pro-services-section h2,
+  .pro-services-process-card > h2,
+  .pro-services-faq-card > h2 {
+    font-size: 21px;
+  }
+
+  .pro-services-timeline-item {
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .pro-services-step-number {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+  }
+
+  .pro-services-form-card {
+    padding: 21px 17px;
+    border-radius: 14px;
+  }
+}

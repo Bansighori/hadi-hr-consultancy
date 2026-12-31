@@ -1,0 +1,229 @@
+
+/* ==========================================
+   HADI HR CONSULTANCY - LEGAL PAGES
+========================================== */
+
+.legal-page {
+  min-height: 100vh;
+  background: #f3f5f8;
+  color: #18263d;
+}
+
+.legal-container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* TITLE BANNER */
+/* TITLE BANNER - REDUCED HEIGHT */
+/* TITLE BANNER - REDUCED HEIGHT */
+
+.legal-hero {
+  background: #14213b;
+  color: #ffffff;
+  padding: 18px 0 20px;
+}
+
+.legal-eyebrow {
+  display: block;
+  color: #d2b16f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+.legal-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 2.5vw, 32px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* PAGE CONTENT */
+
+.legal-main {
+  padding: 55px 0 65px;
+  background: #f3f5f8;
+}
+
+.legal-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.legal-card {
+  background: #ffffff;
+  border: 1px solid #e0e4e9;
+  border-radius: 15px;
+  padding: 20px 24px;
+  box-shadow: 0 5px 18px rgba(18, 35, 58, 0.035);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.legal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 24px rgba(18, 35, 58, 0.07);
+}
+
+.legal-card h2 {
+  color: #27364c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+  margin: 0 0 9px;
+}
+
+.legal-card p {
+  color: #737d8b;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* EMAIL CARD */
+
+.legal-email-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 14px;
+  padding: 20px 24px;
+  background: #ffffff;
+  border: 1px solid #e0e4e9;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(18, 35, 58, 0.035);
+}
+
+.legal-email-address {
+  display: inline-block;
+  color: #29374d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.legal-email-address:hover {
+  color: #b18b45;
+}
+
+.legal-email-content p {
+  color: #78818d;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.legal-email-button {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  background: linear-gradient(135deg, #d7b66f, #c29d50);
+  color: #17243a;
+  border: 1px solid #c7a45c;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.legal-email-button:hover {
+  color: #17243a;
+  background: #e5c985;
+  transform: translateY(-2px);
+}
+
+/* BACK TO HOME */
+
+.legal-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 10px 18px;
+  color: #26364c;
+  background: transparent;
+  border: 1px solid #b99a5d;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.legal-back-button:hover {
+  color: #ffffff;
+  background: #17243b;
+  border-color: #17243b;
+}
+
+/* ARABIC */
+
+.legal-page[dir="rtl"] .legal-email-card {
+  text-align: right;
+}
+
+.legal-page[dir="rtl"] .legal-back-button svg {
+  transform: rotate(180deg);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .legal-container {
+    width: min(100% - 32px, 600px);
+  }
+
+   .legal-hero {
+    min-height: 120px;
+    padding: 20px 0;
+  }
+
+  .legal-main {
+    padding: 30px 0 42px;
+  }
+
+  .legal-card {
+    padding: 17px 18px;
+  }
+
+  .legal-card h2 {
+    font-size: 17px;
+  }
+
+  .legal-card p {
+    font-size: 13px;
+  }
+
+  .legal-email-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    padding: 18px;
+  }
+
+  .legal-email-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .legal-hero h1 {
+    font-size: 27px;
+  }
+
+  .legal-email-address {
+    font-size: 17px;
+  }
+}

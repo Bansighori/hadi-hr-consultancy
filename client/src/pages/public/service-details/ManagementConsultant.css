@@ -1,0 +1,527 @@
+
+/* =========================================================
+   MANAGEMENT CONSULTANT SERVICES
+   Clean two-column service detail layout
+========================================================= */
+
+.management-page {
+  --management-navy: #14243d;
+  --management-gold: #c6a15b;
+  --management-text: #26364b;
+  --management-muted: #68778a;
+  --management-bg: #f4f5f7;
+  --management-white: #ffffff;
+  --management-border: #dfe3e9;
+
+  width: 100%;
+  min-height: 100vh;
+  padding: 8px 0 70px;
+  background: var(--management-bg);
+  color: var(--management-text);
+  font-family: inherit;
+}
+
+.management-layout {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(390px, 0.9fr);
+  align-items: start;
+  gap: 34px;
+}
+
+.management-content {
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.management-intro {
+  margin-bottom: 28px;
+}
+
+.management-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #9b7538;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.management-intro h1 {
+  margin: 0 0 16px;
+  color: var(--management-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3vw, 43px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.management-intro > p {
+  max-width: 850px;
+  margin: 0;
+  color: var(--management-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Service image */
+
+.management-image {
+  width: 100%;
+  height: 260px;
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--management-border);
+  border-radius: 14px;
+  background: #e9edf2;
+}
+
+.management-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Content sections */
+
+.management-section {
+  margin-top: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--management-border);
+}
+
+.management-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.management-section-icon {
+  display: flex;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e4d5b5;
+  border-radius: 10px;
+  background: #f7f0e2;
+  color: #a47d3d;
+}
+
+.management-section-heading h2 {
+  margin: 0;
+  color: var(--management-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+/* Bullet lists */
+
+.management-list {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding-inline-start: 22px;
+}
+
+.management-list li {
+  padding-inline-start: 3px;
+  color: var(--management-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.management-list li::marker {
+  color: var(--management-gold);
+}
+
+/* Notes */
+
+.management-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 18px;
+  padding: 15px 16px;
+  border: 1px solid #e7dfce;
+  border-radius: 10px;
+  background: #faf7f0;
+  color: #8c713f;
+}
+
+.management-note svg {
+  flex: 0 0 19px;
+  margin-top: 2px;
+}
+
+.management-note p {
+  margin: 0;
+  color: #697487;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Application process */
+
+.management-process {
+  display: grid;
+  gap: 0;
+}
+
+.management-process-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 22px;
+}
+
+.management-step-number {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e4d5b5;
+  border-radius: 50%;
+  background: var(--management-white);
+  color: #a47d3d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.management-step-content {
+  flex: 1;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.management-step-content h3 {
+  margin: 0 0 5px;
+  color: var(--management-navy);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.management-step-content p {
+  margin: 0;
+  color: var(--management-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* FAQ */
+
+.management-faq {
+  border-bottom: 0;
+}
+
+.management-faq-list {
+  display: grid;
+}
+
+.management-faq-item {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--management-border);
+}
+
+.management-faq-item:first-child {
+  padding-top: 4px;
+}
+
+.management-faq-item h3 {
+  margin: 0 0 6px;
+  color: var(--management-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.management-faq-item p {
+  margin: 0;
+  color: var(--management-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* Disclaimer */
+
+.management-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 14px 15px;
+  border-radius: 9px;
+  background: #e9edf2;
+  color: var(--management-muted);
+}
+
+.management-disclaimer svg {
+  flex: 0 0 19px;
+  margin-top: 2px;
+  color: #718096;
+}
+
+.management-disclaimer p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Right sidebar */
+
+.management-sidebar {
+  position: sticky;
+  top: 120px;
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* Enquiry form */
+
+.management-sidebar .service-enquiry-card {
+  width: 100%;
+  margin: 0;
+}
+
+/* WhatsApp contacts */
+
+.management-whatsapp {
+  padding: 23px 24px;
+  border: 1px solid var(--management-border);
+  border-radius: 15px;
+  background: var(--management-white);
+  box-shadow: 0 8px 28px rgba(20, 36, 61, 0.045);
+}
+
+.management-whatsapp h3 {
+  margin: 0 0 17px;
+  color: var(--management-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.management-contact-group {
+  display: grid;
+  gap: 11px;
+  margin-top: 17px;
+}
+
+.management-contact-group > span {
+  color: var(--management-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.management-contact-group a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  color: var(--management-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.management-contact-group a svg {
+  color: #22b879;
+}
+
+.management-contact-group a:hover {
+  color: #a47d3d;
+}
+
+/* RTL */
+
+.management-page[dir="rtl"] {
+  text-align: right;
+}
+
+.management-page[dir="rtl"] .management-list {
+  padding-inline-start: 0;
+  padding-inline-end: 22px;
+}
+
+.management-page[dir="rtl"] .management-contact-group a {
+  direction: ltr;
+  justify-self: start;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .management-layout {
+    width: min(100% - 40px, 850px);
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .management-sidebar {
+    position: static;
+    grid-template-columns: 1fr;
+  }
+
+  .management-content {
+    padding-top: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .management-page {
+    padding-top: 12px;
+    padding-bottom: 45px;
+  }
+
+  .management-layout {
+    width: calc(100% - 30px);
+    gap: 22px;
+  }
+
+  .management-intro h1 {
+    font-size: 30px;
+  }
+
+  .management-intro > p,
+  .management-list li,
+  .management-step-content p,
+  .management-faq-item p {
+    font-size: 13px;
+  }
+
+  .management-section-heading h2 {
+    font-size: 21px;
+  }
+
+  .management-image {
+    height: 190px;
+  }
+
+  .management-whatsapp {
+    padding: 20px;
+  }
+}
+
+/* Dark theme */
+
+[data-theme="dark"] .management-page {
+  --management-bg: #101b2a;
+  --management-white: #17263a;
+  --management-text: #d9e1ec;
+  --management-muted: #a7b4c5;
+  --management-border: #304158;
+  --management-navy: #edf2f8;
+}
+
+[data-theme="dark"] .management-section-icon {
+  background: #29364a;
+  border-color: #675638;
+  color: #dfbd79;
+}
+
+[data-theme="dark"] .management-note {
+  background: #273346;
+  border-color: #4a4d4c;
+}
+
+[data-theme="dark"] .management-note p {
+  color: #c2ccda;
+}
+
+[data-theme="dark"] .management-step-number {
+  background: #17263a;
+  border-color: #8c744b;
+  color: #e2c17f;
+}
+
+[data-theme="dark"] .management-disclaimer {
+  background: #263449;
+  color: #c2ccda;
+}
+
+[data-theme="dark"] .management-disclaimer svg {
+  color: #c2ccda;
+}
+/* =========================================
+   MANAGEMENT ENQUIRY FORM — DARK MODE
+========================================= */
+
+html[data-theme="dark"] .management-page .service-enquiry-card {
+  background: #14243a;
+  border-color: #304159;
+  color: #f4f5f8;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card h2,
+html[data-theme="dark"] .management-page .service-enquiry-card h3,
+html[data-theme="dark"] .management-page .service-enquiry-card label {
+  color: #f4f5f8;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card p,
+html[data-theme="dark"] .management-page .service-enquiry-card small {
+  color: #aab7c8;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card input,
+html[data-theme="dark"] .management-page .service-enquiry-card select,
+html[data-theme="dark"] .management-page .service-enquiry-card textarea,
+html[data-theme="dark"] .management-page .service-enquiry-card .form-control {
+  background: #1b3049;
+  border-color: #3a4d65;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card input::placeholder,
+html[data-theme="dark"] .management-page .service-enquiry-card textarea::placeholder {
+  color: #91a0b3;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card input:focus,
+html[data-theme="dark"] .management-page .service-enquiry-card select:focus,
+html[data-theme="dark"] .management-page .service-enquiry-card textarea:focus {
+  background: #203750;
+  border-color: #c6a765;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card .flag-dropdown,
+html[data-theme="dark"] .management-page .service-enquiry-card .selected-flag {
+  background: #1b3049;
+  border-color: #3a4d65;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card .country-list {
+  background: #1b3049;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card .country-list .country:hover,
+html[data-theme="dark"] .management-page .service-enquiry-card .country-list .country.highlight {
+  background: #30445d;
+}
+
+html[data-theme="dark"] .management-page .service-enquiry-card .service-form-submit {
+  background: #c6a765;
+  color: #14243a;
+  border-color: #c6a765;
+}

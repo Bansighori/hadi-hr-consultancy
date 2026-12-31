@@ -1,0 +1,586 @@
+
+/* =========================================================
+   DOCUMENT CLEARANCE
+   Premium Navy + Gold Theme
+   Matches PRO Services layout
+========================================================= */
+
+.document-clearance-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 26px 5% 70px;
+  background: #f4f5f7;
+  color: #17243a;
+  box-sizing: border-box;
+}
+
+.document-clearance-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(390px, 0.95fr);
+  gap: 32px;
+  align-items: start;
+}
+
+/* LEFT CONTENT */
+
+.document-clearance-left {
+  min-width: 0;
+}
+
+.document-clearance-intro {
+  margin-bottom: 24px;
+}
+
+.document-clearance-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #9a8147;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.document-clearance-intro h1 {
+  margin: 0 0 15px;
+  color: #17243a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(29px, 3vw, 38px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.document-clearance-intro > p {
+  max-width: 850px;
+  margin: 0;
+  color: #26354a;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+/* CONTENT CARD */
+
+.document-clearance-content-card,
+.document-clearance-process-card,
+.document-clearance-faq-card {
+  width: 100%;
+  margin-bottom: 22px;
+  padding: 27px 30px;
+  background: #ffffff;
+  border: 1px solid #dce0e5;
+  border-radius: 17px;
+  box-shadow: 0 5px 22px rgba(20, 35, 55, 0.035);
+  box-sizing: border-box;
+}
+
+.document-clearance-section h2,
+.document-clearance-process-card > h2,
+.document-clearance-faq-card > h2 {
+  margin: 0 0 17px;
+  color: #17243a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.document-clearance-list {
+  margin: 0;
+  padding-left: 25px;
+  list-style-type: disc;
+}
+
+.document-clearance-list li {
+  padding-left: 3px;
+  margin-bottom: 7px;
+  color: #566474;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.document-clearance-list li::marker {
+  color: #b49a5b;
+}
+
+.document-clearance-divider {
+  height: 1px;
+  margin: 23px 0;
+  background: #dfe2e6;
+}
+
+/* INFORMATION NOTE */
+
+.document-clearance-note {
+  margin-top: 20px;
+  padding: 15px 18px;
+  background: #f8f6ee;
+  border-left: 3px solid #b69c5c;
+  border-radius: 7px;
+  color: #68717b;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* APPLICATION PROCESS */
+
+.document-clearance-process-card {
+  padding: 27px 30px 30px;
+}
+
+.document-clearance-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.document-clearance-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.document-clearance-step-number {
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #c8b47e;
+  border-radius: 50%;
+  background: #faf8f1;
+  color: #9d854c;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.document-clearance-step-content {
+  flex: 1;
+  padding-top: 2px;
+}
+
+.document-clearance-step-content h3 {
+  margin: 0 0 7px;
+  color: #17243a;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.document-clearance-step-content p {
+  margin: 0;
+  color: #697582;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* FAQ */
+
+.document-clearance-faq-card {
+  padding: 27px 30px;
+}
+
+.document-clearance-faq-card > h2 {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dfe2e6;
+}
+
+.document-clearance-faq-item {
+  padding: 16px 0;
+  border-bottom: 1px solid #dfe2e6;
+}
+
+.document-clearance-faq-item:last-child {
+  border-bottom: none;
+}
+
+.document-clearance-faq-item h3 {
+  margin: 0 0 7px;
+  color: #17243a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.document-clearance-faq-item p {
+  margin: 0;
+  color: #566474;
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.document-clearance-bottom-disclaimer {
+  margin: 20px 0 0;
+  color: #89919b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* RIGHT ENQUIRY FORM */
+
+.document-clearance-right {
+  min-width: 0;
+  position: sticky;
+  top: 125px;
+}
+
+.document-clearance-form-card {
+  width: 100%;
+  padding: 27px 25px;
+  background: #ffffff;
+  border: 1px solid #dce0e5;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(20, 35, 55, 0.045);
+  box-sizing: border-box;
+}
+
+/* Shared enquiry form adjustments */
+
+.document-clearance-form-card .service-enquiry-card {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.document-clearance-form-card .service-enquiry-heading {
+  margin-bottom: 18px;
+}
+
+.document-clearance-form-card .service-enquiry-heading h2 {
+  margin: 0;
+  color: #17243a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.document-clearance-form-card .service-enquiry-heading p {
+  color: #7b8490;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.document-clearance-form-card label {
+  color: #26354a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.document-clearance-form-card input,
+.document-clearance-form-card select,
+.document-clearance-form-card textarea {
+  width: 100%;
+  min-height: 47px;
+  border: 1px solid #d9dee5;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #17243a;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.document-clearance-form-card textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.document-clearance-form-card input:focus,
+.document-clearance-form-card select:focus,
+.document-clearance-form-card textarea:focus {
+  outline: none;
+  border-color: #b79b58;
+  box-shadow: 0 0 0 3px rgba(183, 155, 88, 0.10);
+}
+
+/* PHONE INPUT */
+
+.document-clearance-form-card .react-tel-input {
+  width: 100%;
+}
+
+.document-clearance-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 47px;
+  background: #ffffff;
+  color: #17243a;
+  border: 1px solid #d9dee5;
+  border-radius: 8px;
+}
+
+.document-clearance-form-card .react-tel-input .flag-dropdown {
+  background: #ffffff;
+  border: 1px solid #d9dee5;
+  border-radius: 8px 0 0 8px;
+}
+
+.document-clearance-form-card .react-tel-input .selected-flag {
+  background: transparent;
+}
+
+/* SUBMIT BUTTON */
+
+.document-clearance-form-card button[type="submit"] {
+  min-height: 48px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #c9ad68, #b99a50);
+  color: #17243a;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.document-clearance-form-card button[type="submit"]:hover {
+  background: #ad914c;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(173, 145, 76, 0.2);
+}
+
+/* WHATSAPP */
+
+.document-clearance-whatsapp {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e3e7;
+}
+
+.document-clearance-whatsapp > h2 {
+  margin: 0 0 14px;
+  color: #17243a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.document-clearance-whatsapp-group {
+  margin-bottom: 17px;
+}
+
+.document-clearance-whatsapp-group h3 {
+  margin: 0 0 9px;
+  color: #9b854e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.document-clearance-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-bottom: 9px;
+  color: #17243a;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.document-clearance-whatsapp-group a:hover {
+  color: #ae9250;
+}
+
+.document-clearance-whatsapp-group a svg {
+  width: 17px;
+  height: 17px;
+  color: #25c878;
+  stroke-width: 2.2;
+}
+
+/* DARK THEME */
+
+html[data-theme="dark"] .document-clearance-page,
+body[data-theme="dark"] .document-clearance-page {
+  background: #101a2a;
+  color: #e8edf4;
+}
+
+html[data-theme="dark"] .document-clearance-intro h1,
+body[data-theme="dark"] .document-clearance-intro h1,
+html[data-theme="dark"] .document-clearance-section h2,
+body[data-theme="dark"] .document-clearance-section h2,
+html[data-theme="dark"] .document-clearance-process-card > h2,
+body[data-theme="dark"] .document-clearance-process-card > h2,
+html[data-theme="dark"] .document-clearance-faq-card > h2,
+body[data-theme="dark"] .document-clearance-faq-card > h2,
+html[data-theme="dark"] .document-clearance-step-content h3,
+body[data-theme="dark"] .document-clearance-step-content h3,
+html[data-theme="dark"] .document-clearance-faq-item h3,
+body[data-theme="dark"] .document-clearance-faq-item h3 {
+  color: #f0eadb;
+}
+
+html[data-theme="dark"] .document-clearance-intro > p,
+body[data-theme="dark"] .document-clearance-intro > p {
+  color: #c3ccd8;
+}
+
+html[data-theme="dark"] .document-clearance-content-card,
+html[data-theme="dark"] .document-clearance-process-card,
+html[data-theme="dark"] .document-clearance-faq-card,
+html[data-theme="dark"] .document-clearance-form-card,
+body[data-theme="dark"] .document-clearance-content-card,
+body[data-theme="dark"] .document-clearance-process-card,
+body[data-theme="dark"] .document-clearance-faq-card,
+body[data-theme="dark"] .document-clearance-form-card {
+  background: #19263a;
+  border-color: #344258;
+}
+
+html[data-theme="dark"] .document-clearance-list li,
+body[data-theme="dark"] .document-clearance-list li,
+html[data-theme="dark"] .document-clearance-step-content p,
+body[data-theme="dark"] .document-clearance-step-content p,
+html[data-theme="dark"] .document-clearance-faq-item p,
+body[data-theme="dark"] .document-clearance-faq-item p {
+  color: #bdc7d4;
+}
+
+html[data-theme="dark"] .document-clearance-note,
+body[data-theme="dark"] .document-clearance-note {
+  background: #253044;
+  color: #cbd2dc;
+}
+
+html[data-theme="dark"] .document-clearance-divider,
+html[data-theme="dark"] .document-clearance-faq-item,
+html[data-theme="dark"] .document-clearance-faq-card > h2,
+body[data-theme="dark"] .document-clearance-divider,
+body[data-theme="dark"] .document-clearance-faq-item,
+body[data-theme="dark"] .document-clearance-faq-card > h2 {
+  border-color: #39465a;
+}
+
+html[data-theme="dark"] .document-clearance-form-card input,
+html[data-theme="dark"] .document-clearance-form-card select,
+html[data-theme="dark"] .document-clearance-form-card textarea,
+body[data-theme="dark"] .document-clearance-form-card input,
+body[data-theme="dark"] .document-clearance-form-card select,
+body[data-theme="dark"] .document-clearance-form-card textarea {
+  background: #202e42;
+  color: #edf1f6;
+  border-color: #45536a;
+}
+
+html[data-theme="dark"] .document-clearance-form-card label,
+body[data-theme="dark"] .document-clearance-form-card label,
+html[data-theme="dark"] .document-clearance-whatsapp > h2,
+body[data-theme="dark"] .document-clearance-whatsapp > h2,
+html[data-theme="dark"] .document-clearance-whatsapp-group a,
+body[data-theme="dark"] .document-clearance-whatsapp-group a {
+  color: #e4eaf2;
+}
+
+html[data-theme="dark"] .document-clearance-form-card .react-tel-input .form-control,
+body[data-theme="dark"] .document-clearance-form-card .react-tel-input .form-control {
+  background: #202e42;
+  color: #edf1f6;
+  border-color: #45536a;
+}
+
+html[data-theme="dark"] .document-clearance-form-card .react-tel-input .flag-dropdown,
+body[data-theme="dark"] .document-clearance-form-card .react-tel-input .flag-dropdown {
+  background: #202e42;
+  border-color: #45536a;
+}
+
+html[data-theme="dark"] .document-clearance-whatsapp,
+body[data-theme="dark"] .document-clearance-whatsapp {
+  border-color: #39465a;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .document-clearance-container {
+    grid-template-columns: minmax(0, 1.15fr) minmax(340px, 0.9fr);
+    gap: 22px;
+  }
+
+  .document-clearance-content-card,
+  .document-clearance-process-card,
+  .document-clearance-faq-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 850px) {
+  .document-clearance-page {
+    padding: 25px 20px 55px;
+  }
+
+  .document-clearance-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .document-clearance-right {
+    position: static;
+  }
+
+  .document-clearance-form-card {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 550px) {
+  .document-clearance-page {
+    padding: 20px 14px 45px;
+  }
+
+  .document-clearance-intro h1 {
+    font-size: 29px;
+  }
+
+  .document-clearance-intro > p {
+    font-size: 14px;
+  }
+
+  .document-clearance-content-card,
+  .document-clearance-process-card,
+  .document-clearance-faq-card,
+  .document-clearance-form-card {
+    padding: 20px 17px;
+    border-radius: 13px;
+  }
+
+  .document-clearance-section h2,
+  .document-clearance-process-card > h2,
+  .document-clearance-faq-card > h2 {
+    font-size: 20px;
+  }
+
+  .document-clearance-list li {
+    font-size: 14px;
+  }
+
+  .document-clearance-timeline-item {
+    gap: 12px;
+  }
+
+  .document-clearance-step-number {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .document-clearance-step-content h3 {
+    font-size: 14px;
+  }
+
+  .document-clearance-step-content p,
+  .document-clearance-faq-item p {
+    font-size: 13.5px;
+  }
+}

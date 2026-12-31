@@ -1,0 +1,147 @@
+
+.candidate-form-page {
+  padding: 24px;
+  color: #172033;
+}
+
+.candidate-back-link {
+  border: none;
+  background: transparent;
+  color: #2473c8;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 15px;
+  padding: 0;
+}
+
+.candidate-form-heading {
+  margin-bottom: 10px;
+}
+
+.candidate-form-heading h2 {
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.candidate-form-card {
+  background: #fff;
+  border: 1px solid #e1e3e8;
+  border-radius: 9px;
+  padding: 18px;
+}
+
+.candidate-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 16px;
+}
+
+.candidate-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.candidate-form-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #344054;
+}
+
+.candidate-form-field input,
+.candidate-form-field select,
+.candidate-form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #d8dce4;
+  border-radius: 7px;
+  background: #f8f9fb;
+  color: #344054;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+}
+
+.candidate-form-field input,
+.candidate-form-field select {
+  height: 40px;
+}
+
+.candidate-form-field textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.candidate-form-field input:focus,
+.candidate-form-field select:focus,
+.candidate-form-field textarea:focus {
+  border-color: #c9a451;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(201, 164, 81, 0.12);
+}
+
+.candidate-full-width {
+  grid-column: 1 / -1;
+}
+
+.candidate-form-footer {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.candidate-save-btn,
+.candidate-cancel-btn {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.candidate-save-btn {
+  background: #c9a451;
+  color: #172033;
+}
+
+.candidate-save-btn:hover {
+  background: #b8933e;
+}
+
+.candidate-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.candidate-cancel-btn {
+  background: #edf0f4;
+  color: #344054;
+}
+
+.candidate-form-error {
+  background: #fde8e8;
+  color: #bd3434;
+  padding: 11px 14px;
+  border-radius: 7px;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 650px) {
+  .candidate-form-page {
+    padding: 14px;
+  }
+
+  .candidate-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .candidate-full-width {
+    grid-column: auto;
+  }
+}

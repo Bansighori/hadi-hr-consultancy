@@ -1,0 +1,1272 @@
+
+/* =========================================================
+   HADI HR CONSULTANCY — FOR EMPLOYERS
+   Premium Animated Theme
+   Original hero image preserved
+   English + Arabic | Light + Dark | Responsive
+========================================================= */
+
+.for-employers-page {
+  --navy: #10213b;
+  --navy-light: #193653;
+  --gold: #c49a55;
+  --gold-light: #e5c990;
+  --text: #10213b;
+  --muted: #7b8795;
+  --surface: #ffffff;
+  --surface-soft: #f7f8fa;
+  --border: #e8ebf0;
+
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+}
+
+.employers-container {
+  width: min(1200px, calc(100% - 100px));
+  margin: 0 auto;
+}
+
+/* =========================================================
+   ANIMATION KEYFRAMES
+========================================================= */
+
+@keyframes employersFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes employersFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes employersSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes employersSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes employersFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-13px); }
+}
+
+@keyframes employersGlow {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes employersShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes employersImageZoom {
+  from { transform: scale(1.13); }
+  to { transform: scale(1); }
+}
+
+@keyframes employersRing {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+@keyframes employersTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes employersGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes employersBorderGlow {
+  0%, 100% { box-shadow: 0 0 0 rgba(196, 154, 85, 0); }
+  50% { box-shadow: 0 0 22px rgba(196, 154, 85, 0.2); }
+}
+
+@keyframes employersOrbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.employers-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 410px;
+  display: flex;
+  align-items: center;
+  padding: 95px 0;
+  overflow: hidden;
+
+  /* Original image URL preserved */
+  background-image:
+    linear-gradient(
+      105deg,
+      rgba(8, 20, 38, 0.48) 0%,
+      rgba(8, 20, 38, 0.27) 55%,
+      rgba(8, 20, 38, 0.16) 100%
+    ),
+    url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+  background-position: center 45%;
+  background-repeat: no-repeat;
+
+  animation: employersImageZoom 1.8s ease-out both;
+}
+
+/* Animated light sweep */
+.employers-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    110deg,
+    transparent 15%,
+    rgba(255, 255, 255, 0.12) 48%,
+    transparent 78%
+  );
+
+  background-size: 220% 100%;
+  animation: employersShimmer 9s ease-in-out infinite;
+}
+
+/* Soft animated gold glow */
+.employers-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 380px;
+  height: 380px;
+  right: 5%;
+  top: -180px;
+  border-radius: 50%;
+  border: 1px solid rgba(229, 201, 144, 0.2);
+  box-shadow:
+    0 0 50px rgba(229, 201, 144, 0.09),
+    inset 0 0 50px rgba(229, 201, 144, 0.07);
+  animation: employersFloat 8s ease-in-out infinite;
+}
+
+.employers-hero .employers-container {
+  position: relative;
+  z-index: 2;
+}
+
+.employers-hero .employers-container > div {
+  animation: employersFadeUp 1s ease both;
+}
+
+.employers-eyebrow,
+.employers-section-eyebrow {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 17px;
+  color: #e5c990;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  animation: employersTextReveal 0.9s ease both;
+}
+
+.employers-eyebrow::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 35px;
+  height: 2px;
+  background: var(--gold-light);
+  animation: employersGradient 4s ease infinite;
+  background-size: 200% 200%;
+}
+
+.employers-hero h1 {
+  max-width: 850px;
+  margin: 0 0 22px;
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 850;
+  line-height: 1.16;
+  letter-spacing: -1.5px;
+  text-shadow: 0 4px 25px rgba(0, 0, 0, 0.25);
+  animation: employersTextReveal 1.1s 0.15s ease both;
+}
+
+.employers-hero p {
+  max-width: 680px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 14px;
+  line-height: 2;
+  animation: employersTextReveal 1.2s 0.3s ease both;
+}
+
+/* =========================================================
+   SERVICES SECTION
+========================================================= */
+
+.employers-services {
+  position: relative;
+  padding: 100px 0;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 5% 15%,
+      rgba(196, 154, 85, 0.08),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 95% 85%,
+      rgba(25, 54, 83, 0.06),
+      transparent 30%
+    ),
+    #ffffff;
+}
+
+/* Background decorative circles */
+.employers-services::before,
+.employers-services::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 1px solid rgba(196, 154, 85, 0.12);
+  pointer-events: none;
+  animation: employersFloat 9s ease-in-out infinite;
+}
+
+.employers-services::before {
+  top: 45px;
+  left: -130px;
+}
+
+.employers-services::after {
+  bottom: 20px;
+  right: -130px;
+  animation-delay: -4s;
+}
+
+.employers-section-heading {
+  position: relative;
+  z-index: 1;
+  max-width: 750px;
+  margin: 0 auto 55px;
+  text-align: center;
+  animation: employersFadeUp 0.9s ease both;
+}
+
+.employers-section-heading > span {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #a67c3c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.employers-section-heading h2 {
+  margin: 0 0 17px;
+  color: var(--navy);
+  font-size: clamp(29px, 4vw, 43px);
+  font-weight: 850;
+  line-height: 1.25;
+}
+
+.employers-section-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* =========================================================
+   SERVICE CARDS
+========================================================= */
+
+.employers-service-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.employers-service-card {
+  position: relative;
+  isolation: isolate;
+  min-height: 225px;
+  padding: 30px 24px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e8ebf0;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(16, 33, 59, 0.035);
+  transition:
+    transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.5s ease,
+    border-color 0.4s ease;
+}
+
+/* Animated card highlight */
+.employers-service-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(196, 154, 85, 0.12),
+    transparent 55%
+  );
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+
+/* Gold top border */
+.employers-service-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #a67c3c, #e5c990);
+  transition: width 0.5s ease;
+}
+
+.employers-service-card:hover {
+  transform: translateY(-13px);
+  border-color: rgba(196, 154, 85, 0.65);
+  box-shadow: 0 22px 48px rgba(16, 33, 59, 0.11);
+}
+
+.employers-service-card:hover::before {
+  opacity: 1;
+}
+
+.employers-service-card:hover::after {
+  width: 100%;
+}
+
+.employers-service-icon {
+  position: relative;
+  width: 57px;
+  height: 57px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: #a67c3c;
+  background: linear-gradient(135deg, #f8f0e3, #eee1c9);
+  border: 1px solid rgba(196, 154, 85, 0.2);
+  border-radius: 12px;
+  transition:
+    transform 0.5s ease,
+    background 0.5s ease,
+    color 0.4s ease;
+}
+
+.employers-service-icon::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border: 1px solid rgba(196, 154, 85, 0.4);
+  border-radius: 15px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.employers-service-card:hover .employers-service-icon {
+  color: #ffffff;
+  background: linear-gradient(135deg, #a67c3c, #d8b575);
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.employers-service-card:hover .employers-service-icon::after {
+  opacity: 1;
+  animation: employersRing 1.3s ease-out infinite;
+}
+
+.employers-service-icon svg {
+  transition: transform 0.4s ease;
+}
+
+.employers-service-card:hover .employers-service-icon svg {
+  transform: scale(1.12);
+}
+
+.employers-service-card h3 {
+  margin: 0 0 13px;
+  color: var(--navy);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+.employers-service-card:hover h3 {
+  color: #a67c3c;
+}
+
+.employers-service-card p {
+  margin: 0;
+  color: #7b8795;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   ENQUIRY SECTION
+========================================================= */
+
+.employers-enquiry-section {
+  position: relative;
+  padding: 105px 0 110px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 0% 20%,
+      rgba(196, 154, 85, 0.11),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 100% 90%,
+      rgba(25, 54, 83, 0.07),
+      transparent 30%
+    ),
+    #f7f8fa;
+}
+
+/* Animated background decoration */
+.employers-enquiry-section::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  top: -180px;
+  right: -100px;
+  border: 1px solid rgba(196, 154, 85, 0.17);
+  border-radius: 50%;
+  animation: employersOrbit 35s linear infinite;
+  pointer-events: none;
+}
+
+.employers-enquiry-section::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  bottom: -120px;
+  left: -80px;
+  border: 1px solid rgba(196, 154, 85, 0.2);
+  border-radius: 50%;
+  animation: employersFloat 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.employers-enquiry-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 65px;
+}
+
+/* =========================================================
+   LEFT ENQUIRY CONTENT
+========================================================= */
+
+.employers-enquiry-content {
+  padding-top: 25px;
+  animation: employersSlideLeft 0.9s ease both;
+}
+
+.employers-enquiry-content h2 {
+  max-width: 490px;
+  margin: 0 0 22px;
+  color: var(--navy);
+  font-size: clamp(30px, 3vw, 43px);
+  font-weight: 850;
+  line-height: 1.25;
+}
+
+.employers-enquiry-content > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.employers-enquiry-points {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 38px;
+}
+
+.employers-enquiry-points > div {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 15px;
+  color: #536173;
+  font-size: 12px;
+  line-height: 1.7;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(232, 235, 240, 0.8);
+  border-radius: 8px;
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.employers-enquiry-points > div:hover {
+  transform: translateX(9px);
+  border-color: rgba(196, 154, 85, 0.55);
+  box-shadow: 0 9px 25px rgba(16, 33, 59, 0.06);
+}
+
+.employers-enquiry-points svg {
+  flex-shrink: 0;
+  color: #a67c3c;
+  transition: transform 0.4s ease;
+}
+
+.employers-enquiry-points > div:hover svg {
+  transform: scale(1.2) rotate(-8deg);
+}
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.employers-form-card {
+  position: relative;
+  padding: 39px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e8ebf0;
+  border-radius: 12px;
+  box-shadow: 0 20px 55px rgba(16, 33, 59, 0.075);
+  animation: employersSlideRight 1s ease both;
+  transition:
+    box-shadow 0.5s ease,
+    transform 0.5s ease;
+}
+
+.employers-form-card:hover {
+  box-shadow: 0 28px 65px rgba(16, 33, 59, 0.11);
+  transform: translateY(-4px);
+}
+
+.employers-form-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #a67c3c,
+    #e5c990,
+    #c49a55,
+    #a67c3c
+  );
+  background-size: 250% 100%;
+  animation: employersShimmer 5s linear infinite;
+}
+
+.employers-form-card::after {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: rgba(196, 154, 85, 0.055);
+  pointer-events: none;
+}
+
+.employers-form-heading {
+  position: relative;
+  margin-bottom: 30px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid #e8ebf0;
+}
+
+.employers-form-heading h2 {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 24px;
+  font-weight: 850;
+}
+
+.employers-form-heading p {
+  margin: 0;
+  color: #8792a0;
+  font-size: 11px;
+}
+
+/* =========================================================
+   FORM FIELDS
+========================================================= */
+
+.employers-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 21px;
+}
+
+.employers-form-field label {
+  color: var(--navy);
+  font-size: 11px;
+  font-weight: 800;
+  transition: color 0.3s ease;
+}
+
+.employers-form-field:focus-within label {
+  color: #a67c3c;
+}
+
+.employers-input {
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid #e3e7ed;
+  border-radius: 6px;
+  background: #fafbfc;
+  color: #b18a4c;
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease,
+    transform 0.35s ease;
+}
+
+.employers-input:hover {
+  border-color: rgba(196, 154, 85, 0.55);
+  background: #ffffff;
+}
+
+.employers-input:focus-within {
+  border-color: #c49a55;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(196, 154, 85, 0.12);
+  transform: translateY(-2px);
+}
+
+.employers-input svg {
+  flex-shrink: 0;
+  transition: transform 0.35s ease;
+}
+
+.employers-input:focus-within svg {
+  transform: scale(1.13);
+}
+
+.employers-input input {
+  width: 100%;
+  height: 48px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--navy);
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.employers-input input::placeholder {
+  color: #a3acb8;
+}
+
+.employers-form-field > input,
+.employers-form-field select,
+.employers-form-field textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e3e7ed;
+  border-radius: 6px;
+  outline: none;
+  background: #fafbfc;
+  color: #536173;
+  font-family: inherit;
+  font-size: 12px;
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease,
+    transform 0.35s ease;
+}
+
+.employers-form-field > input,
+.employers-form-field select {
+  min-height: 50px;
+}
+
+.employers-form-field textarea {
+  min-height: 130px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.employers-form-field > input:hover,
+.employers-form-field select:hover,
+.employers-form-field textarea:hover {
+  border-color: rgba(196, 154, 85, 0.55);
+}
+
+.employers-form-field > input:focus,
+.employers-form-field select:focus,
+.employers-form-field textarea:focus {
+  border-color: #c49a55;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(196, 154, 85, 0.12);
+  transform: translateY(-2px);
+}
+
+.employers-form-field textarea::placeholder {
+  color: #a3acb8;
+}
+
+.employers-two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+/* =========================================================
+   STATUS MESSAGE
+========================================================= */
+
+.employers-status {
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  color: #8c6328;
+  background: #fcf5e8;
+  border-left: 3px solid #c49a55;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.7;
+  animation: employersFadeUp 0.5s ease both;
+}
+
+.employers-status.success {
+  padding: 14px;
+  margin-bottom: 16px;
+  color: #176b3a;
+  background: #e7f7ed;
+  border: 1px solid #a9dfba;
+  border-left: 4px solid #2c9b58;
+  border-radius: 6px;
+  animation: employersFadeUp 0.5s ease both;
+}
+
+.employers-status.error {
+  padding: 14px;
+  margin-bottom: 16px;
+  color: #a12626;
+  background: #fff0f0;
+  border: 1px solid #efb5b5;
+  border-left: 4px solid #c83d3d;
+  border-radius: 6px;
+  animation: employersFadeUp 0.5s ease both;
+}
+
+/* =========================================================
+   SUBMIT BUTTON
+========================================================= */
+
+.employers-submit {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 13px 20px;
+  overflow: hidden;
+  color: #10213b;
+  background: linear-gradient(110deg, #d8b575, #e8cb95, #c49a55);
+  background-size: 200% 100%;
+  border: 1px solid #d8b575;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 850;
+  font-family: inherit;
+  cursor: pointer;
+  transition:
+    color 0.4s ease,
+    background 0.4s ease,
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.employers-submit::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(110deg, #10213b, #193653);
+  transform: translateX(-101%);
+  transition: transform 0.45s ease;
+}
+
+.employers-submit:hover {
+  color: #ffffff;
+  border-color: #10213b;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(16, 33, 59, 0.2);
+}
+
+.employers-submit:hover::before {
+  transform: translateX(0);
+}
+
+.employers-submit svg {
+  transition: transform 0.4s ease;
+}
+
+.employers-submit:hover svg {
+  transform: translate(4px, -2px);
+}
+
+.employers-submit:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.employers-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.employers-privacy {
+  margin: 17px 0 0;
+  color: #929ba7;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+html[data-theme="dark"] .for-employers-page {
+  --navy: #f4f5f8;
+  --text: #f4f5f8;
+  --muted: #a4afbd;
+  --surface: #0b1524;
+  --surface-soft: #0e1b2c;
+  --border: #26364a;
+
+  background: #0b1524;
+  color: #f4f5f8;
+}
+
+html[data-theme="dark"] .employers-services {
+  background:
+    radial-gradient(circle at 5% 15%, rgba(196, 154, 85, 0.07), transparent 27%),
+    radial-gradient(circle at 95% 85%, rgba(80, 125, 170, 0.08), transparent 30%),
+    #0b1524;
+}
+
+html[data-theme="dark"] .employers-section-heading h2,
+html[data-theme="dark"] .employers-enquiry-content h2,
+html[data-theme="dark"] .employers-service-card h3,
+html[data-theme="dark"] .employers-form-heading h2,
+html[data-theme="dark"] .employers-form-field label {
+  color: #f4f5f8;
+}
+
+html[data-theme="dark"] .employers-section-heading p,
+html[data-theme="dark"] .employers-enquiry-content > p,
+html[data-theme="dark"] .employers-service-card p {
+  color: #a4afbd;
+}
+
+html[data-theme="dark"] .employers-service-card {
+  background: linear-gradient(145deg, #14243a, #111f32);
+  border-color: #26364a;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+html[data-theme="dark"] .employers-service-card:hover {
+  border-color: #b18a4c;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] .employers-service-icon {
+  background: #26364a;
+  color: #e1bc7b;
+  border-color: #3a4c62;
+}
+
+html[data-theme="dark"] .employers-enquiry-section {
+  background:
+    radial-gradient(circle at 0% 20%, rgba(196, 154, 85, 0.07), transparent 30%),
+    #0e1b2c;
+}
+
+html[data-theme="dark"] .employers-enquiry-points > div {
+  color: #b8c2d0;
+  background: #14243a;
+  border-color: #26364a;
+}
+
+html[data-theme="dark"] .employers-form-card {
+  background: #111f32;
+  border-color: #26364a;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .employers-form-heading {
+  border-color: #354359;
+}
+
+html[data-theme="dark"] .employers-form-heading p {
+  color: #a4afbd;
+}
+
+html[data-theme="dark"] .employers-input,
+html[data-theme="dark"] .employers-form-field > input,
+html[data-theme="dark"] .employers-form-field select,
+html[data-theme="dark"] .employers-form-field textarea {
+  background: #172a43;
+  border-color: #354359;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .employers-input input {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .employers-input input::placeholder,
+html[data-theme="dark"] .employers-form-field textarea::placeholder {
+  color: #9ba9bb;
+}
+
+html[data-theme="dark"] .employers-input:focus-within,
+html[data-theme="dark"] .employers-form-field > input:focus,
+html[data-theme="dark"] .employers-form-field select:focus,
+html[data-theme="dark"] .employers-form-field textarea:focus {
+  background: #1a304c;
+  border-color: #d8b575;
+}
+
+html[data-theme="dark"] .employers-status {
+  background: #332b1e;
+  color: #e8c58a;
+}
+
+html[data-theme="dark"] .employers-status.success {
+  background: #143524;
+  color: #9be2b2;
+  border-color: #286e45;
+}
+
+html[data-theme="dark"] .employers-status.error {
+  background: #3b2025;
+  color: #ffb7b7;
+  border-color: #8f3c45;
+}
+
+html[data-theme="dark"] .employers-privacy {
+  color: #a4afbd;
+}
+
+/* =========================================================
+   ARABIC / RTL SUPPORT
+========================================================= */
+
+.for-employers-page main[dir="rtl"] {
+  text-align: right;
+}
+
+.for-employers-page main[dir="rtl"] .employers-enquiry-points > div {
+  flex-direction: row-reverse;
+}
+
+.for-employers-page main[dir="rtl"] .employers-status {
+  border-left: 0;
+  border-right: 3px solid #c49a55;
+}
+
+.employers-arabic {
+  text-align: right;
+  direction: rtl;
+}
+
+.employers-arabic .employers-hero h1,
+.employers-arabic .employers-hero p {
+  text-align: right;
+}
+
+.employers-arabic .employers-eyebrow,
+.employers-arabic .employers-section-eyebrow {
+  letter-spacing: 0;
+}
+
+.employers-arabic .employers-section-heading {
+  text-align: center;
+}
+
+.employers-arabic .employers-enquiry-content h2,
+.employers-arabic .employers-enquiry-content > p {
+  text-align: right;
+}
+
+.employers-arabic .employers-enquiry-points > div {
+  flex-direction: row;
+  text-align: right;
+}
+
+.employers-arabic .employers-form-field label {
+  text-align: right;
+}
+
+.employers-arabic .employers-input {
+  flex-direction: row;
+}
+
+.employers-arabic .employers-input input,
+.employers-arabic .employers-form-field select,
+.employers-arabic .employers-form-field textarea,
+.employers-arabic .employers-form-field > input {
+  text-align: right;
+  direction: rtl;
+}
+
+.employers-arabic .employers-input input[type="email"],
+.employers-arabic .employers-input input[type="tel"] {
+  direction: ltr;
+  text-align: left;
+}
+
+.employers-arabic .employers-status {
+  border-left: 0;
+  border-right: 3px solid #c49a55;
+  text-align: right;
+}
+
+.employers-arabic .employers-privacy {
+  text-align: center;
+}
+
+.employers-arabic .employers-submit {
+  flex-direction: row;
+}
+
+/* =========================================================
+   TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+  .employers-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .employers-enquiry-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .employers-enquiry-content {
+    max-width: 750px;
+  }
+
+  .employers-form-card {
+    width: 100%;
+  }
+
+  .employers-hero {
+    min-height: 380px;
+  }
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 600px) {
+  .employers-container {
+    width: calc(100% - 38px);
+  }
+
+  .employers-hero {
+    min-height: 350px;
+    padding: 70px 0;
+    background-position: center center;
+  }
+
+  .employers-hero h1 {
+    font-size: clamp(34px, 8vw, 45px);
+    letter-spacing: -0.5px;
+  }
+
+  .employers-hero p {
+    font-size: 13px;
+  }
+
+  .employers-services {
+    padding: 70px 0;
+  }
+
+  .employers-section-heading {
+    margin-bottom: 38px;
+  }
+
+  .employers-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .employers-service-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .employers-service-card {
+    min-height: auto;
+    padding: 26px 22px;
+  }
+
+  .employers-service-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .employers-enquiry-section {
+    padding: 70px 0 80px;
+  }
+
+  .employers-enquiry-layout {
+    gap: 35px;
+  }
+
+  .employers-enquiry-content {
+    padding-top: 0;
+  }
+
+  .employers-enquiry-content h2 {
+    font-size: 30px;
+  }
+
+  .employers-enquiry-points {
+    gap: 13px;
+    margin-top: 25px;
+  }
+
+  .employers-form-card {
+    padding: 25px 18px;
+  }
+
+  .employers-form-heading h2 {
+    font-size: 21px;
+  }
+
+  .employers-two-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+/* =========================================================
+   EXTRA SMALL DEVICES
+========================================================= */
+
+@media (max-width: 380px) {
+  .employers-container {
+    width: calc(100% - 28px);
+  }
+
+  .employers-hero h1 {
+    font-size: 32px;
+  }
+
+  .employers-form-card {
+    padding: 22px 15px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .for-employers-page *,
+  .for-employers-page *::before,
+  .for-employers-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

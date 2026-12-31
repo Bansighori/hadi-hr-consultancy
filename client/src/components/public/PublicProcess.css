@@ -1,0 +1,883 @@
+/* ============================================================
+   HADI HR CONSULTANCY — PUBLIC PROCESS
+   Premium editorial process timeline
+   Replace the complete PublicProcess.css with this stylesheet.
+   Existing PublicProcess.js + Framer Motion remain compatible.
+============================================================ */
+
+.public-process {
+  --process-ink: #172940;
+  --process-ink-soft: #30435a;
+  --process-muted: #6f7b89;
+  --process-gold: #b99252;
+  --process-gold-light: #e8d3a8;
+  --process-line: rgba(185, 146, 82, .25);
+  --process-card: rgba(255, 255, 255, .78);
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: clamp(92px, 9vw, 136px) 0;
+  overflow: hidden;
+  color: var(--process-ink);
+  background:
+    radial-gradient(ellipse at 12% 20%, rgba(225, 205, 166, .34), transparent 30%),
+    radial-gradient(ellipse at 88% 74%, rgba(207, 221, 224, .42), transparent 32%),
+    radial-gradient(circle at 52% 48%, rgba(232, 211, 168, .17), transparent 24%),
+    radial-gradient(circle, rgba(185, 146, 82, .13) 1px, transparent 1.8px),
+    linear-gradient(125deg, #f7f3eb 0%, #fffdf8 48%, #f4f6f3 100%);
+  background-size: 155% 155%, 165% 165%, 145% 145%, 82px 82px, 190% 190%;
+  background-position: 0% 0%, 100% 100%, 50% 45%, 0 0, 0% 50%;
+  animation: process-background-drift 22s ease-in-out infinite alternate,
+             process-particle-drift 34s linear infinite;
+}
+
+/* Decorative orbital rings */
+.public-process::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -330px;
+  right: -190px;
+  width: 600px;
+  height: 600px;
+  border: 1px solid rgba(185, 146, 82, .15);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 38px rgba(185, 146, 82, .026),
+    0 0 0 82px rgba(185, 146, 82, .019),
+    0 0 0 130px rgba(185, 146, 82, .012);
+  animation: process-orbit 48s linear infinite;
+  pointer-events: none;
+}
+
+.public-process::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  bottom: -260px;
+  left: -190px;
+  width: 570px;
+  height: 570px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(210, 186, 143, .2), transparent 68%);
+  filter: blur(10px);
+  animation: process-glow-drift 14s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.public-process-container {
+  position: relative;
+  z-index: 1;
+  width: min(1280px, calc(100% - 100px));
+  margin: 0 auto;
+}
+
+/* ============================================================
+   SECTION HEADING
+============================================================ */
+
+.process-heading {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto 67px;
+  text-align: center;
+}
+
+.process-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 21px;
+  color: #a78043;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 3.2px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.process-eyebrow span {
+  position: relative;
+  display: inline-block;
+  width: 31px;
+  height: 1px;
+  background: linear-gradient(90deg, #bd9859, rgba(189, 152, 89, .2));
+  transform-origin: center;
+  animation: process-eyebrow-line 3.2s ease-in-out infinite;
+}
+
+.process-heading h2 {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 22px;
+  color: #172940;
+  font-size: clamp(34px, 4vw, 51px);
+  font-weight: 790;
+  letter-spacing: -1.7px;
+  line-height: 1.14;
+  text-wrap: balance;
+}
+
+.process-heading h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -13px;
+  width: 76px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, #bd9859, transparent);
+  transform: translateX(-50%) scaleX(.65);
+  transform-origin: center;
+  animation: process-heading-rule 4s ease-in-out infinite;
+}
+
+.process-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #758190;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* ============================================================
+   PROCESS CARDS GRID
+============================================================ */
+
+.process-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+}
+
+/* Horizontal progress rail behind cards */
+.process-steps::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 52px;
+  left: 7%;
+  right: 7%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(185, 146, 82, .45) 12%,
+    rgba(185, 146, 82, .45) 88%,
+    transparent
+  );
+  transform-origin: left center;
+  animation: process-rail-glow 5s ease-in-out infinite;
+}
+
+/* Individual step */
+.process-step {
+  position: relative;
+  min-width: 0;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  padding: 27px 24px 25px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(190, 174, 145, .32);
+  border-radius: 7px;
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.96), rgba(255,253,248,.82));
+  box-shadow:
+    0 12px 34px rgba(24, 39, 59, .045),
+    inset 0 1px 0 rgba(255,255,255,.9);
+  transition:
+    border-color .45s ease,
+    box-shadow .5s ease,
+    background .5s ease,
+    transform .5s cubic-bezier(.2,.7,.2,1);
+}
+
+/* Soft highlight at the top of each card */
+.process-step::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  right: -100px;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(222, 197, 151, .2), transparent 70%);
+  opacity: .7;
+  transition: transform .7s ease, opacity .7s ease;
+}
+
+/* Animated fine sweep */
+.process-step::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: -60%;
+  left: -75%;
+  width: 42%;
+  height: 220%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.58), transparent);
+  transform: rotate(22deg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.process-step:hover {
+  border-color: rgba(185, 146, 82, .72);
+  background: linear-gradient(145deg, #fffefa, #fbf6ec);
+  box-shadow:
+    0 24px 55px rgba(24, 39, 59, .105),
+    0 5px 14px rgba(185, 146, 82, .07),
+    inset 0 1px 0 rgba(255,255,255,.95);
+}
+
+.process-step:hover::before {
+  transform: scale(1.45) translate(-8px, 8px);
+  opacity: 1;
+}
+
+.process-step:hover::after {
+  opacity: 1;
+  animation: process-card-sheen 1s ease forwards;
+}
+
+/* Card top row */
+.process-step-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 37px;
+}
+
+.process-step-number {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #a5adba;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 2.3px;
+  font-variant-numeric: tabular-nums;
+  transition: color .4s ease, letter-spacing .4s ease;
+}
+
+.process-step-number::after {
+  content: "";
+  display: inline-block;
+  width: 25px;
+  height: 1px;
+  background: rgba(185, 146, 82, .5);
+  transition: width .4s ease;
+}
+
+.process-step:hover .process-step-number {
+  color: #a77f40;
+  letter-spacing: 2.8px;
+}
+
+.process-step:hover .process-step-number::after {
+  width: 39px;
+}
+
+/* Icon tile */
+.process-step-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  overflow: hidden;
+  color: #ae874b;
+  border: 1px solid rgba(185, 146, 82, .3);
+  border-radius: 7px;
+  background: linear-gradient(145deg, #fffefa, #f2eadb);
+  box-shadow: 0 6px 17px rgba(33, 44, 58, .045);
+  transition:
+    color .45s ease,
+    background .45s ease,
+    border-color .45s ease,
+    box-shadow .45s ease,
+    transform .45s cubic-bezier(.2,.7,.2,1);
+}
+
+.process-step-icon::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(185, 146, 82, .18);
+  border-radius: 4px;
+  transform: scale(.85);
+  opacity: 0;
+  transition: transform .45s ease, opacity .45s ease;
+}
+
+.process-step-icon svg {
+  position: relative;
+  z-index: 1;
+  transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+
+.process-step:hover .process-step-icon {
+  color: #fff;
+  border-color: #b99252;
+  background: linear-gradient(145deg, #c9a568, #a77d42);
+  box-shadow: 0 12px 25px rgba(185, 146, 82, .24);
+  transform: translateY(-5px) rotate(-3deg);
+}
+
+.process-step:hover .process-step-icon::before {
+  border-color: rgba(255,255,255,.35);
+  transform: scale(1);
+  opacity: 1;
+}
+
+.process-step:hover .process-step-icon svg {
+  transform: scale(1.12) rotate(5deg);
+}
+
+/* Card text */
+.process-step h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  color: #1c3049;
+  font-size: 17px;
+  font-weight: 780;
+  line-height: 1.45;
+  letter-spacing: -.25px;
+  transition: color .35s ease, transform .35s ease;
+}
+
+.process-step:hover h3 {
+  color: #9d773e;
+  transform: translateX(2px);
+}
+
+.process-step p {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 22px;
+  color: #778392;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Bottom progress accent */
+.process-step-line {
+  position: relative;
+  z-index: 1;
+  width: 38px;
+  height: 2px;
+  flex: 0 0 2px;
+  margin-top: auto;
+  overflow: hidden;
+  background: rgba(185, 146, 82, .25);
+  transition: width .5s cubic-bezier(.2,.7,.2,1), background .4s ease;
+}
+
+.process-step-line::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #a77d42, #e6ca91);
+  transform: translateX(-105%);
+  transition: transform .5s ease;
+}
+
+.process-step:hover .process-step-line {
+  width: 82px;
+  background: rgba(185, 146, 82, .18);
+}
+
+.process-step:hover .process-step-line::after {
+  transform: translateX(0);
+}
+
+/* Existing connector is display:none in the JS layout; keep it hidden. */
+.process-connector {
+  display: none;
+}
+
+/* ============================================================
+   NOTE / DISCLAIMER PANEL
+============================================================ */
+
+.process-note {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 34px;
+  padding: 20px 24px;
+  overflow: hidden;
+  border: 1px solid rgba(185, 146, 82, .27);
+  border-radius: 6px;
+  background:
+    linear-gradient(105deg, rgba(250,246,237,.95), rgba(255,253,248,.88));
+  box-shadow: 0 10px 28px rgba(24,39,59,.035);
+}
+
+.process-note::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  background: linear-gradient(180deg, #e4cb98, #a77d42, #e4cb98);
+  background-size: 100% 200%;
+  animation: process-note-accent 5s linear infinite;
+}
+
+.process-note::after {
+  content: "";
+  position: absolute;
+  top: -70%;
+  left: -35%;
+  width: 22%;
+  height: 240%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.5), transparent);
+  transform: rotate(20deg);
+  animation: process-note-sheen 9s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.process-note-icon {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  color: #a77d42;
+  border: 1px solid rgba(185,146,82,.24);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #fffefa, #eee2cb);
+  box-shadow: 0 5px 14px rgba(33,44,58,.05);
+}
+
+.process-note-icon svg {
+  animation: process-note-icon-pulse 4s ease-in-out infinite;
+}
+
+.process-note p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #737f8d;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+/* ============================================================
+   RTL / ARABIC
+============================================================ */
+
+.process-rtl .process-heading {
+  text-align: center;
+}
+
+.process-rtl .process-eyebrow {
+  letter-spacing: .8px;
+}
+
+.process-rtl .process-step {
+  text-align: right;
+}
+
+.process-rtl .process-step-top {
+  flex-direction: row-reverse;
+}
+
+.process-rtl .process-step-number {
+  flex-direction: row-reverse;
+  letter-spacing: .8px;
+}
+
+.process-rtl .process-step-number::after {
+  display: none;
+}
+
+.process-rtl .process-step:hover h3 {
+  transform: translateX(-2px);
+}
+
+.process-rtl .process-step-line {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+.process-rtl .process-note {
+  text-align: right;
+}
+
+.process-rtl .process-note::before {
+  right: 0;
+  left: auto;
+}
+
+.process-rtl .process-note::after {
+  left: auto;
+  right: -35%;
+}
+
+/* ============================================================
+   DARK THEME
+============================================================ */
+
+html[data-theme="dark"] .public-process {
+  color: #f1f2f4;
+  background:
+    radial-gradient(ellipse at 12% 20%, rgba(185,146,82,.16), transparent 30%),
+    radial-gradient(ellipse at 88% 74%, rgba(91,119,148,.2), transparent 32%),
+    radial-gradient(circle at 52% 48%, rgba(185,146,82,.075), transparent 24%),
+    radial-gradient(circle, rgba(223,189,125,.11) 1px, transparent 1.8px),
+    linear-gradient(125deg, #101b2b 0%, #14243a 50%, #101c2c 100%);
+  background-size: 155% 155%, 165% 165%, 145% 145%, 82px 82px, 190% 190%;
+  background-position: 0% 0%, 100% 100%, 50% 45%, 0 0, 0% 50%;
+  animation: process-background-drift 22s ease-in-out infinite alternate,
+             process-particle-drift 34s linear infinite;
+}
+
+html[data-theme="dark"] .public-process::before {
+  border-color: rgba(218,190,139,.12);
+  box-shadow:
+    0 0 0 38px rgba(218,190,139,.02),
+    0 0 0 82px rgba(218,190,139,.015),
+    0 0 0 130px rgba(218,190,139,.01);
+}
+
+html[data-theme="dark"] .process-heading h2 {
+  color: #f2f3f5;
+}
+
+html[data-theme="dark"] .process-heading p {
+  color: #aab5c3;
+}
+
+html[data-theme="dark"] .process-eyebrow {
+  color: #dfbd7d;
+}
+
+html[data-theme="dark"] .process-steps::before {
+  background: linear-gradient(90deg, transparent, rgba(223,189,125,.32), transparent);
+}
+
+html[data-theme="dark"] .process-step {
+  border-color: rgba(154,172,194,.16);
+  background: linear-gradient(145deg, rgba(28,45,66,.96), rgba(20,35,54,.96));
+  box-shadow: 0 12px 34px rgba(0,0,0,.14), inset 0 1px 0 rgba(255,255,255,.025);
+}
+
+html[data-theme="dark"] .process-step::before {
+  background: radial-gradient(circle, rgba(205,171,112,.12), transparent 70%);
+}
+
+html[data-theme="dark"] .process-step:hover {
+  border-color: rgba(223,189,125,.6);
+  background: linear-gradient(145deg, #20344d, #182b42);
+  box-shadow: 0 24px 55px rgba(0,0,0,.24), 0 5px 14px rgba(185,146,82,.08);
+}
+
+html[data-theme="dark"] .process-step-number {
+  color: #91a0b2;
+}
+
+html[data-theme="dark"] .process-step:hover .process-step-number {
+  color: #e0bd7e;
+}
+
+html[data-theme="dark"] .process-step-icon {
+  color: #e1bc7b;
+  border-color: rgba(225,188,123,.25);
+  background: linear-gradient(145deg, #24364c, #1b2b40);
+}
+
+html[data-theme="dark"] .process-step:hover .process-step-icon {
+  color: #172940;
+  border-color: #e1bc7b;
+  background: linear-gradient(145deg, #e5c98d, #c39a58);
+}
+
+html[data-theme="dark"] .process-step h3 {
+  color: #f0f2f5;
+}
+
+html[data-theme="dark"] .process-step:hover h3 {
+  color: #e2c184;
+}
+
+html[data-theme="dark"] .process-step p {
+  color: #aab6c5;
+}
+
+html[data-theme="dark"] .process-step-line {
+  background: rgba(223,189,125,.2);
+}
+
+html[data-theme="dark"] .process-note {
+  border-color: rgba(223,189,125,.2);
+  background: linear-gradient(105deg, rgba(27,43,63,.96), rgba(21,36,55,.94));
+  box-shadow: 0 10px 28px rgba(0,0,0,.12);
+}
+
+html[data-theme="dark"] .process-note-icon {
+  color: #e1bc7b;
+  border-color: rgba(225,188,123,.25);
+  background: linear-gradient(145deg, #263a52, #1c2e44);
+}
+
+html[data-theme="dark"] .process-note p {
+  color: #aab6c5;
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1100px) {
+  .public-process-container {
+    width: min(100% - 64px, 1050px);
+  }
+
+  .process-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .process-steps::before {
+    display: none;
+  }
+
+  .process-step {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .public-process {
+    padding: 82px 0;
+  }
+
+  .public-process-container {
+    width: calc(100% - 42px);
+  }
+
+  .process-heading {
+    margin-bottom: 42px;
+  }
+
+  .process-heading h2 {
+    font-size: clamp(32px, 5.5vw, 40px);
+  }
+
+  .process-heading p {
+    font-size: 12px;
+  }
+
+  .process-steps {
+    gap: 16px;
+  }
+
+  .process-step {
+    min-height: 270px;
+    padding: 23px 19px;
+  }
+
+  .process-step-top {
+    margin-bottom: 28px;
+  }
+
+  .process-step h3 {
+    font-size: 16px;
+  }
+
+  .process-step p {
+    font-size: 11px;
+  }
+
+  .process-note {
+    margin-top: 25px;
+    padding: 18px;
+  }
+}
+
+@media (max-width: 520px) {
+  .public-process {
+    padding: 68px 0;
+  }
+
+  .public-process-container {
+    width: calc(100% - 34px);
+  }
+
+  .process-heading {
+    margin-bottom: 34px;
+  }
+
+  .process-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.4px;
+  }
+
+  .process-heading h2 {
+    font-size: clamp(29px, 8vw, 36px);
+    letter-spacing: -1px;
+  }
+
+  .process-heading p {
+    font-size: 12px;
+    line-height: 1.85;
+  }
+
+  .process-steps {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .process-step {
+    min-height: 0;
+    padding: 23px 22px 22px;
+  }
+
+  .process-step-top {
+    margin-bottom: 22px;
+  }
+
+  .process-step-icon {
+    flex-basis: 50px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .process-step h3 {
+    font-size: 17px;
+  }
+
+  .process-step p {
+    margin-bottom: 20px;
+    font-size: 12px;
+  }
+
+  .process-note {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .process-note-icon {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .process-note p {
+    font-size: 10px;
+  }
+}
+
+/* ============================================================
+   MOTION
+============================================================ */
+
+@keyframes process-background-drift {
+  0% {
+    background-position: 0% 0%, 100% 100%, 50% 45%, 0 0, 0% 50%;
+  }
+  100% {
+    background-position: 12% 8%, 88% 92%, 58% 54%, 82px 82px, 100% 50%;
+  }
+}
+
+/* Tiny champagne particles drift continuously across the section. */
+@keyframes process-particle-drift {
+  from { background-position: 0% 0%, 100% 100%, 50% 45%, 0 0, 0% 50%; }
+  to   { background-position: 12% 8%, 88% 92%, 58% 54%, 164px 164px, 100% 50%; }
+}
+
+@keyframes process-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes process-glow-drift {
+  from { transform: translate3d(0,0,0) scale(.92); opacity: .55; }
+  to { transform: translate3d(28px,-22px,0) scale(1.08); opacity: 1; }
+}
+
+@keyframes process-eyebrow-line {
+  0%, 100% { opacity: .65; transform: scaleX(.72); }
+  50% { opacity: 1; transform: scaleX(1.12); }
+}
+
+@keyframes process-heading-rule {
+  0%, 100% { transform: translateX(-50%) scaleX(.65); opacity: .65; }
+  50% { transform: translateX(-50%) scaleX(1.15); opacity: 1; }
+}
+
+@keyframes process-rail-glow {
+  0%, 100% { opacity: .45; }
+  50% { opacity: 1; }
+}
+
+@keyframes process-card-sheen {
+  0% { left: -75%; }
+  100% { left: 145%; }
+}
+
+@keyframes process-note-accent {
+  from { background-position: 0 0; }
+  to { background-position: 0 200%; }
+}
+
+@keyframes process-note-sheen {
+  0%, 22% { left: -35%; opacity: 0; }
+  35% { opacity: .7; }
+  58% { left: 125%; opacity: .25; }
+  59%, 100% { left: 125%; opacity: 0; }
+}
+
+@keyframes process-note-icon-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+/* Respect reduced-motion accessibility settings. */
+@media (prefers-reduced-motion: reduce) {
+  .public-process,
+  .public-process::before,
+  .public-process::after,
+  .process-eyebrow span,
+  .process-heading h2::after,
+  .process-steps::before,
+  .process-step::after,
+  .process-note::after,
+  .process-note::before,
+  .process-note-icon svg {
+    animation: none !important;
+  }
+
+  .process-step,
+  .process-step::before,
+  .process-step-icon,
+  .process-step-icon svg,
+  .process-step-number,
+  .process-step-number::after,
+  .process-step-line,
+  .process-step-line::after {
+    transition: none !important;
+  }
+}

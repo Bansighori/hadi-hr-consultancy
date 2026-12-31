@@ -1,0 +1,759 @@
+/* =========================================
+   SERVICE DETAILS - COMMON STYLES
+========================================= */
+
+.service-details-page {
+  min-height: 100vh;
+  background: #f7f5f0;
+  color: #202b3b;
+  overflow: hidden;
+}
+
+.service-details-loading {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #26364b;
+  font-size: 15px;
+}
+
+.service-loading-icon {
+  animation: serviceSpin 1s linear infinite;
+  color: #b58b52;
+}
+
+@keyframes serviceSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.service-details-message {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.service-details-message h2 {
+  font-size: clamp(22px, 3vw, 34px);
+  color: #26364b;
+}
+
+.service-back-link {
+  color: #a4773f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.service-back-link:hover {
+  text-decoration: underline;
+}
+
+.service-detail-container {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.service-detail-bottom-link {
+  padding-top: 20px;
+  padding-bottom: 60px;
+}
+
+.service-detail-bottom-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #9a713f;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.25s ease;
+}
+
+.service-detail-bottom-link a:hover {
+  gap: 15px;
+}
+
+/* =========================================
+   COMMON ENQUIRY FORM
+========================================= */
+
+.service-enquiry-card {
+  position: sticky;
+  top: 110px;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e8e0d4;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(34, 43, 57, 0.08);
+}
+
+.service-enquiry-heading {
+  margin-bottom: 28px;
+}
+
+.service-enquiry-kicker {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #a77b45;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.service-enquiry-heading h2 {
+  margin: 0 0 10px;
+  color: #24344a;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.service-enquiry-heading p {
+  margin: 0;
+  color: #777b83;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.service-enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.service-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-form-field label {
+  color: #344052;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.service-form-field input,
+.service-form-field select,
+.service-form-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #dedbd4;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfaf8;
+  color: #26364b;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-form-field textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.service-form-field input:focus,
+.service-form-field select:focus,
+.service-form-field textarea:focus {
+  border-color: #b58b52;
+  box-shadow: 0 0 0 3px rgba(181, 139, 82, 0.12);
+}
+
+.service-form-field input[readonly] {
+  background: #f0eee9;
+  color: #777b83;
+  cursor: not-allowed;
+}
+
+.service-form-field input::placeholder,
+.service-form-field textarea::placeholder {
+  color: #a5a5a5;
+}
+
+.service-form-field small {
+  color: #858585;
+  font-size: 12px;
+}
+
+.service-form-field .react-tel-input {
+  width: 100%;
+}
+
+.service-form-field .react-tel-input .form-control {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #dedbd4;
+  border-radius: 9px;
+  background: #fbfaf8;
+  color: #26364b;
+  font-size: 14px;
+}
+
+.service-form-field .react-tel-input .form-control:focus {
+  border-color: #b58b52;
+  box-shadow: 0 0 0 3px rgba(181, 139, 82, 0.12);
+}
+
+.service-form-field .react-tel-input .flag-dropdown {
+  border: 1px solid #dedbd4;
+  border-radius: 9px 0 0 9px;
+  background: #f4f1eb;
+}
+
+.service-form-field .react-tel-input .selected-flag {
+  border-radius: 9px 0 0 9px;
+  background: transparent;
+}
+
+.service-form-status {
+  padding: 13px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.service-form-status.success {
+  border: 1px solid #b8ddc6;
+  background: #edf8f0;
+  color: #27623c;
+}
+
+.service-form-status.error {
+  border: 1px solid #edc2bd;
+  background: #fff1ef;
+  color: #a33c32;
+}
+
+.service-form-submit {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: none;
+  border-radius: 9px;
+  background: #26364b;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.service-form-submit:hover:not(:disabled) {
+  background: #a77b45;
+  transform: translateY(-2px);
+}
+
+.service-form-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.service-form-disclaimer {
+  margin: 0;
+  color: #858585;
+  font-size: 11px;
+  line-height: 1.7;
+}
+/* =========================================
+   COUNTRY DROPDOWN — SLIM SCROLLBAR
+========================================= */
+
+.react-tel-input .country-list {
+  max-height: 230px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+
+  scrollbar-width: thin !important;
+  scrollbar-color: #c5ad70 #f5f5f5 !important;
+}
+
+/* Chrome, Edge and Safari */
+.react-tel-input .country-list::-webkit-scrollbar {
+  width: 5px !important;
+}
+
+.react-tel-input .country-list::-webkit-scrollbar-track {
+  background: #f5f5f5 !important;
+  border-radius: 10px;
+}
+
+.react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: #c5ad70 !important;
+  border-radius: 10px;
+  border: none !important;
+}
+
+.react-tel-input .country-list::-webkit-scrollbar-thumb:hover {
+  background: #a88c4e !important;
+}
+
+/* Remove scrollbar arrow buttons */
+.react-tel-input .country-list::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Dark theme */
+html[data-theme="dark"] .react-tel-input .country-list {
+  scrollbar-color: #b9a16b #1b2d40 !important;
+}
+
+html[data-theme="dark"] .react-tel-input .country-list::-webkit-scrollbar-track {
+  background: #1b2d40 !important;
+}
+
+html[data-theme="dark"] .react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: #b9a16b !important;
+}
+/* =========================================
+   COUNTRY SELECT - CUSTOM SLIM SCROLLBAR
+========================================= */
+
+.service-country__menu-list {
+  max-height: 200px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+
+  scrollbar-width: thin !important;
+  scrollbar-color: #c5ad70 transparent !important;
+}
+
+/* Chrome / Edge / Safari */
+
+.service-country__menu-list::-webkit-scrollbar {
+  width: 4px !important;
+}
+
+.service-country__menu-list::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.service-country__menu-list::-webkit-scrollbar-thumb {
+  background: #c5ad70 !important;
+  border-radius: 20px !important;
+}
+
+.service-country__menu-list::-webkit-scrollbar-thumb:hover {
+  background: #a88c4e !important;
+}
+
+.service-country__menu-list::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+html[data-theme="dark"] .service-country__menu-list {
+  scrollbar-color: #b9a16b transparent !important;
+}
+
+html[data-theme="dark"] .service-country__menu-list::-webkit-scrollbar-thumb {
+  background: #b9a16b !important;
+}
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .service-enquiry-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-detail-container {
+    width: min(100% - 32px, 1180px);
+  }
+
+  .service-enquiry-card {
+    padding: 22px 18px;
+    border-radius: 14px;
+  }
+
+  .service-enquiry-heading h2 {
+    font-size: 22px;
+  }
+
+  .service-detail-bottom-link {
+    padding-bottom: 40px;
+  }
+}
+
+/* =========================================
+   ARABIC / RTL SUPPORT
+========================================= */
+
+[dir="rtl"] .service-enquiry-card {
+  text-align: right;
+}
+
+[dir="rtl"] .service-form-field {
+  text-align: right;
+}
+
+[dir="rtl"] .service-form-field .react-tel-input {
+  direction: ltr;
+  text-align: left;
+}
+
+[dir="rtl"] .service-form-submit {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .service-detail-bottom-link a {
+  flex-direction: row-reverse;
+}
+
+/* Prevent browser autofill popup from affecting country dropdown */
+
+.service-country__input input {
+  autocomplete: off;
+}
+
+.service-country__menu {
+  z-index: 99999 !important;
+}
+
+.service-country__menu-list {
+  max-height: 200px !important;
+  overflow-y: auto !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: #c5ad70 transparent !important;
+}
+
+.service-country__menu-list::-webkit-scrollbar {
+  width: 4px !important;
+}
+
+.service-country__menu-list::-webkit-scrollbar-thumb {
+  background: #c5ad70 !important;
+  border-radius: 20px;
+}
+
+.service-country__menu-list::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+/* =========================================
+   SERVICE COUNTRY DROPDOWN — DARK THEME
+========================================= */
+
+html[data-theme="dark"] .service-enquiry-card .service-country__control {
+  background: #1b3049 !important;
+  border: 1px solid #3a506a !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__control:hover {
+  border-color: #d8b575 !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__single-value,
+html[data-theme="dark"] .service-enquiry-card .service-country__input-container {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__placeholder {
+  color: #aab8c9 !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__indicator {
+  color: #d8b575 !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__menu {
+  background: #172a43 !important;
+  border: 1px solid #3a506a !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35) !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__menu-list {
+  background: #172a43 !important;
+  color: #ffffff !important;
+  scrollbar-width: thin;
+  scrollbar-color: #a9874d #172a43;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__option {
+  background: #172a43 !important;
+  color: #e8edf4 !important;
+  cursor: pointer;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__option:hover,
+html[data-theme="dark"] .service-enquiry-card .service-country__option--focused {
+  background: #263d58 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .service-country__option--selected {
+  background: #34445a !important;
+  color: #e5c990 !important;
+}
+
+/* Search input inside dropdown */
+html[data-theme="dark"] .service-enquiry-card .service-country__input {
+  color: #ffffff !important;
+}
+
+/* Light theme */
+html[data-theme="light"] .service-enquiry-card .service-country__control,
+html[data-theme="light"] .service-enquiry-card .service-country__menu,
+html[data-theme="light"] .service-enquiry-card .service-country__menu-list,
+html[data-theme="light"] .service-enquiry-card .service-country__option {
+  background-color: #ffffff !important;
+  color: #26344a !important;
+}
+/* =========================================
+   FIX COUNTRY SEARCH INPUT — REACT SELECT
+========================================= */
+
+.service-enquiry-card .service-country__control {
+  display: flex !important;
+  align-items: center !important;
+  min-height: 48px !important;
+}
+
+.service-enquiry-card .service-country__value-container {
+  display: flex !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+  padding: 8px 14px !important;
+  overflow: visible !important;
+}
+
+.service-enquiry-card .service-country__input-container {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  min-width: 30px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.service-enquiry-card .service-country__input-container input {
+  width: 100% !important;
+  min-width: 30px !important;
+  height: auto !important;
+  min-height: 20px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 14px !important;
+}
+
+.service-enquiry-card .service-country__input-container input:focus {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.service-enquiry-card .service-country__indicators {
+  flex-shrink: 0 !important;
+}
+
+/* Fix React Select search input inside Country field */
+
+.service-enquiry-card .country-select input,
+.service-enquiry-card .country-select__input input {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  width: auto !important;
+  font: inherit !important;
+}
+
+.service-enquiry-card .country-select input:focus {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+/* Fix unwanted inner search box in Country dropdown */
+
+.service-enquiry-card .service-country__input-container,
+.service-enquiry-card .service-country__input-container input,
+.service-enquiry-card .service-country__input {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+/* Keep the country dropdown control normal */
+
+.service-enquiry-card .service-country__control {
+  box-shadow: none !important;
+}
+
+/* Remove unwanted focus border from search input */
+
+.service-enquiry-card .service-country__input-container input:focus {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+/* =========================================
+   COUNTRY SELECT — CLEAN SINGLE INPUT
+========================================= */
+
+.service-enquiry-card .service-country__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  background: #203750 !important;
+  border: 1px solid #435b75 !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+  cursor: text !important;
+  padding: 0 10px 0 13px !important;
+}
+
+.service-enquiry-card .service-country__control:hover {
+  border-color: #c5a45e !important;
+}
+
+.service-enquiry-card .service-country__control--is-focused {
+  border-color: #c5a45e !important;
+  box-shadow: 0 0 0 2px rgba(197, 164, 94, 0.12) !important;
+}
+
+/* Selected country text */
+
+.service-enquiry-card .service-country__single-value {
+  color: #f5f2eb !important;
+  font-size: 14px !important;
+  margin: 0 !important;
+}
+
+/* Hide the search input visually when not searching */
+
+.service-enquiry-card .service-country__input-container {
+  padding: 0 !important;
+  margin: 0 !important;
+  color: #f5f2eb !important;
+}
+
+.service-enquiry-card .service-country__input-container input {
+  color: #f5f2eb !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+}
+
+/* Dropdown arrow separator */
+
+.service-enquiry-card .service-country__indicator-separator {
+  background: #60748a !important;
+  width: 1px !important;
+  margin: 7px 8px !important;
+}
+
+/* Dropdown arrow */
+
+.service-enquiry-card .service-country__dropdown-indicator {
+  color: #d5b66f !important;
+  padding: 7px !important;
+}
+
+.service-enquiry-card .service-country__dropdown-indicator:hover {
+  color: #f0d28c !important;
+}
+
+/* Country options menu */
+
+.service-enquiry-card .service-country__menu {
+  background: #172b43 !important;
+  border: 1px solid #435b75 !important;
+  border-radius: 9px !important;
+  overflow: hidden !important;
+  z-index: 9999 !important;
+}
+
+.service-enquiry-card .service-country__option {
+  background: transparent !important;
+  color: #e8edf5 !important;
+  font-size: 13px !important;
+  padding: 10px 13px !important;
+}
+
+.service-enquiry-card .service-country__option--is-focused {
+  background: #294661 !important;
+}
+
+.service-enquiry-card .service-country__option--is-selected {
+  background: #344c65 !important;
+  color: #ffffff !important;
+}
+
+/* Light theme */
+
+[data-theme="light"] .service-enquiry-card .service-country__control {
+  background: #ffffff !important;
+  border-color: #d6dce5 !important;
+}
+
+[data-theme="light"] .service-enquiry-card .service-country__single-value {
+  color: #26364b !important;
+}
+
+[data-theme="light"] .service-enquiry-card .service-country__input-container input {
+  color: #26364b !important;
+}
+
+[data-theme="light"] .service-enquiry-card .service-country__menu {
+  background: #ffffff !important;
+  border-color: #d6dce5 !important;
+}
+
+[data-theme="light"] .service-enquiry-card .service-country__option {
+  color: #26364b !important;
+}
+
+[data-theme="light"] .service-enquiry-card .service-country__option--is-focused {
+  background: #edf0f5 !important;
+}
+
+[data-theme="light"] .service-enquiry-card .service-country__option--is-selected {
+  background: #e2e8f0 !important;
+  color: #14243d !important;
+}

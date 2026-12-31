@@ -1,0 +1,853 @@
+
+/* =========================================================
+   WHITE PASSPORT ASSISTANCE
+   Premium Navy + Gold Design
+   Clean Country Select + Responsive Layout
+========================================================= */
+
+.white-passport-page {
+  --wp-bg: #f4f5f7;
+  --wp-card: #ffffff;
+  --wp-text: #17263d;
+  --wp-muted: #68717e;
+  --wp-border: #dce0e5;
+  --wp-gold: #c6a45b;
+  --wp-gold-light: #f8f4e9;
+
+  min-height: 100vh;
+  background: var(--wp-bg);
+  color: var(--wp-text);
+  padding: 30px 0 65px;
+  font-family: inherit;
+}
+
+.white-passport-page *,
+.white-passport-page *::before,
+.white-passport-page *::after {
+  box-sizing: border-box;
+}
+
+.white-passport-container {
+  width: min(1290px, calc(100% - 60px));
+  margin: 0 auto;
+}
+
+.white-passport-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(390px, 0.95fr);
+  gap: 38px;
+  align-items: start;
+}
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.white-passport-left {
+  min-width: 0;
+}
+
+.white-passport-intro {
+  margin-bottom: 26px;
+}
+
+.white-passport-eyebrow {
+  display: block;
+  color: #92743a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.white-passport-title {
+  color: var(--wp-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 0 0 14px;
+}
+
+.white-passport-description {
+  color: var(--wp-text);
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 850px;
+}
+
+/* =========================================================
+   CONTENT CARDS
+========================================================= */
+
+.white-passport-content-card,
+.white-passport-process-card,
+.white-passport-faq-card {
+  background: var(--wp-card);
+  border: 1px solid var(--wp-border);
+  border-radius: 13px;
+  padding: 25px 26px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 18px rgba(20, 35, 55, 0.035);
+}
+
+.white-passport-section {
+  margin-bottom: 0;
+}
+
+.white-passport-section h2,
+.white-passport-process-card > h2,
+.white-passport-faq-card > h2 {
+  color: var(--wp-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 400;
+  margin: 0 0 14px;
+}
+
+.white-passport-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.white-passport-list li {
+  position: relative;
+  color: var(--wp-text);
+  font-size: 14px;
+  line-height: 1.75;
+  padding-left: 22px;
+  margin-bottom: 5px;
+}
+
+.white-passport-list li::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--wp-gold);
+}
+
+.white-passport-divider {
+  height: 1px;
+  background: var(--wp-border);
+  margin: 19px 0;
+}
+
+/* NOTE */
+
+.white-passport-note {
+  background: var(--wp-gold-light);
+  border-left: 3px solid var(--wp-gold);
+  border-radius: 5px;
+  padding: 13px 16px;
+  color: var(--wp-muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 15px;
+}
+
+/* =========================================================
+   APPLICATION PROCESS
+========================================================= */
+
+.white-passport-process-card > h2 {
+  margin-bottom: 20px;
+}
+
+.white-passport-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.white-passport-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.white-passport-step-number {
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #d5c394;
+  background: #fbf8ef;
+  border-radius: 50%;
+  color: #a58a4d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.white-passport-step-content {
+  padding-top: 2px;
+}
+
+.white-passport-step-content h3 {
+  color: var(--wp-text);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0 0 5px;
+}
+
+.white-passport-step-content p {
+  color: var(--wp-muted);
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* =========================================================
+   FAQ
+========================================================= */
+
+.white-passport-faq-card > h2 {
+  margin-bottom: 14px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--wp-border);
+}
+
+.white-passport-faq-item {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--wp-border);
+}
+
+.white-passport-faq-item:last-child {
+  border-bottom: none;
+}
+
+.white-passport-faq-item h3 {
+  color: var(--wp-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-weight: 400;
+  margin: 0 0 7px;
+}
+
+.white-passport-faq-item p {
+  color: var(--wp-muted);
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.white-passport-disclaimer {
+  color: var(--wp-muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 18px 0 0;
+}
+
+/* =========================================================
+   RIGHT ENQUIRY FORM
+========================================================= */
+
+.white-passport-right {
+  min-width: 0;
+  position: sticky;
+  top: 125px;
+}
+
+.white-passport-form-card {
+  background: var(--wp-card);
+  border: 1px solid var(--wp-border);
+  border-radius: 18px;
+  padding: 27px 25px;
+  box-shadow: 0 8px 28px rgba(20, 35, 55, 0.045);
+}
+
+/* Shared form */
+
+.white-passport-page .service-enquiry-card {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+}
+
+.white-passport-page .service-enquiry-heading {
+  margin: 0 0 17px;
+}
+
+.white-passport-page .service-enquiry-heading h2 {
+  color: var(--wp-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.white-passport-page .service-enquiry-heading p {
+  color: var(--wp-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.white-passport-page .service-enquiry-card label {
+  display: block;
+  color: var(--wp-text);
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 7px;
+}
+
+.white-passport-page .service-enquiry-card input,
+.white-passport-page .service-enquiry-card select,
+.white-passport-page .service-enquiry-card textarea {
+  width: 100%;
+  min-height: 39px;
+  background: var(--wp-card);
+  color: var(--wp-text);
+  border: 1px solid var(--wp-border);
+  border-radius: 7px;
+  padding: 9px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.white-passport-page .service-enquiry-card input:focus,
+.white-passport-page .service-enquiry-card select:focus,
+.white-passport-page .service-enquiry-card textarea:focus {
+  border-color: var(--wp-gold);
+  box-shadow: 0 0 0 3px rgba(198, 164, 91, 0.12);
+}
+
+.white-passport-page .service-enquiry-card textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.white-passport-page .service-enquiry-card input::placeholder,
+.white-passport-page .service-enquiry-card textarea::placeholder {
+  color: #969ba3;
+}
+
+.white-passport-page .service-enquiry-card button[type="submit"] {
+  width: 100%;
+  min-height: 46px;
+  background: var(--wp-gold);
+  color: #172238;
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.white-passport-page .service-enquiry-card button[type="submit"]:hover {
+  background: #b18f48;
+  transform: translateY(-1px);
+}
+/* =========================================
+   WHITE PASSPORT — COUNTRY FIELD FINAL FIX
+   Remove black search-input rectangle
+========================================= */
+/* =========================================
+   COUNTRY SELECT — VISIBLE SEARCH INPUT
+========================================= */
+
+.white-passport-page .service-country__control {
+  min-height: 39px !important;
+  height: 39px !important;
+  display: flex !important;
+  align-items: center !important;
+  background: var(--wp-card) !important;
+  border: 1px solid var(--wp-border) !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+}
+
+.white-passport-page .service-country__value-container {
+  display: flex !important;
+  align-items: center !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+  padding: 0 12px !important;
+  overflow: visible !important;
+}
+
+.white-passport-page .service-country__single-value {
+  color: var(--wp-text) !important;
+  font-size: 13px !important;
+}
+
+.white-passport-page .service-country__input-container {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 2px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+.white-passport-page .service-country__input-container input {
+  width: 100% !important;
+  min-width: 2px !important;
+  height: 24px !important;
+  min-height: 24px !important;
+  opacity: 1 !important;
+  color: var(--wp-text) !important;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  caret-color: var(--wp-gold) !important;
+}
+
+.white-passport-page .service-country__input-container input:focus {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.white-passport-page .service-country__indicators {
+  height: 37px !important;
+  flex-shrink: 0 !important;
+}
+
+.white-passport-page .service-country__indicator-separator {
+  background: var(--wp-border) !important;
+}
+
+.white-passport-page .service-country__dropdown-indicator {
+  color: var(--wp-gold) !important;
+  padding: 0 11px !important;
+}
+
+/* Dropdown options */
+.white-passport-page .service-country__menu {
+  z-index: 9999 !important;
+  background: var(--wp-card) !important;
+  border: 1px solid var(--wp-border) !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+
+.white-passport-page .service-country__menu-list {
+  max-height: 220px !important;
+  padding: 4px !important;
+}
+
+.white-passport-page .service-country__option {
+  color: var(--wp-text) !important;
+  background: transparent !important;
+  font-size: 13px !important;
+  padding: 9px 12px !important;
+  cursor: pointer !important;
+}
+
+.white-passport-page .service-country__option--is-focused,
+.white-passport-page .service-country__option--is-selected {
+  background: var(--wp-gold-light) !important;
+  color: var(--wp-text) !important;
+}
+
+/* Dark theme */
+html[data-theme="dark"] .white-passport-page .service-country__input-container input {
+  color: #edf1f7 !important;
+  caret-color: #c5a45e !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__control {
+  background: #111d30 !important;
+  border-color: #3a4b62 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__menu {
+  background: #172438 !important;
+  border-color: #3a4b62 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__option {
+  color: #edf1f7 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__option--is-focused,
+html[data-theme="dark"] .white-passport-page .service-country__option--is-selected {
+  background: #263b54 !important;
+}
+
+/* =========================================================
+   PHONE INPUT
+========================================================= */
+
+.white-passport-page .react-tel-input {
+  width: 100%;
+}
+
+.white-passport-page .react-tel-input .form-control {
+  width: 100% !important;
+  height: 42px !important;
+  background: var(--wp-card) !important;
+  color: var(--wp-text) !important;
+  border: 1px solid var(--wp-border) !important;
+  border-radius: 7px !important;
+}
+
+.white-passport-page .react-tel-input .flag-dropdown {
+  background: var(--wp-card) !important;
+  border: 1px solid var(--wp-border) !important;
+  border-radius: 7px 0 0 7px !important;
+}
+
+.white-passport-page .react-tel-input .selected-flag {
+  background: transparent !important;
+}
+
+.white-passport-page .react-tel-input .country-list {
+  z-index: 99999 !important;
+  background: var(--wp-card) !important;
+  color: var(--wp-text) !important;
+  max-height: 230px;
+  overflow-y: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  scrollbar-width: thin;
+}
+
+.white-passport-page .react-tel-input .country-list .country:hover,
+.white-passport-page .react-tel-input .country-list .country.highlight {
+  background: var(--wp-gold-light) !important;
+}
+
+/* =========================================================
+   WHATSAPP
+========================================================= */
+
+.white-passport-whatsapp {
+  border-top: 1px solid var(--wp-border);
+  margin-top: 22px;
+  padding-top: 18px;
+}
+
+.white-passport-whatsapp h3 {
+  color: var(--wp-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.white-passport-whatsapp-group {
+  margin-bottom: 14px;
+}
+
+.white-passport-whatsapp-group span {
+  display: block;
+  color: var(--wp-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.white-passport-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--wp-text);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 9px 0;
+}
+
+.white-passport-whatsapp-group a:hover {
+  color: #159b62;
+}
+
+.white-passport-whatsapp-group a svg {
+  color: #20bd78;
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   DARK THEME
+========================================================= */
+
+html[data-theme="dark"] .white-passport-page,
+[data-theme="dark"] .white-passport-page {
+  --wp-bg: #101b2b;
+  --wp-card: #172438;
+  --wp-text: #e8edf5;
+  --wp-muted: #aab5c4;
+  --wp-border: #304057;
+  --wp-gold: #c5a45e;
+  --wp-gold-light: #263044;
+}
+
+html[data-theme="dark"] .white-passport-page .service-enquiry-card input,
+html[data-theme="dark"] .white-passport-page .service-enquiry-card textarea,
+html[data-theme="dark"] .white-passport-page .service-enquiry-card select {
+  background: #111d30 !important;
+  color: #edf1f7 !important;
+  border-color: #3a4b62 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .react-tel-input .form-control,
+html[data-theme="dark"] .white-passport-page .react-tel-input .flag-dropdown {
+  background: #111d30 !important;
+  color: #edf1f7 !important;
+  border-color: #3a4b62 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .react-tel-input .country-list {
+  background: #172438 !important;
+  color: #edf1f7 !important;
+}
+
+/* Dark country select */
+
+html[data-theme="dark"] .white-passport-page .service-country__control {
+  background: #1c3048 !important;
+  border-color: #3a5069 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__single-value,
+html[data-theme="dark"] .white-passport-page .service-country__input-container input {
+  color: #edf1f7 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__menu {
+  background: #172438 !important;
+  border-color: #3a5069 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__option {
+  color: #edf1f7 !important;
+}
+
+html[data-theme="dark"] .white-passport-page .service-country__option--is-focused,
+html[data-theme="dark"] .white-passport-page .service-country__option--is-selected {
+  background: #263b54 !important;
+  color: #ffffff !important;
+}
+
+/* =========================================================
+   LIGHT THEME
+========================================================= */
+
+html[data-theme="light"] .white-passport-page .service-country__control {
+  background: #ffffff !important;
+  border-color: #dce0e5 !important;
+}
+
+html[data-theme="light"] .white-passport-page .service-country__single-value,
+html[data-theme="light"] .white-passport-page .service-country__input-container input {
+  color: #17263d !important;
+}
+
+html[data-theme="light"] .white-passport-page .service-country__menu {
+  background: #ffffff !important;
+  border-color: #dce0e5 !important;
+}
+
+html[data-theme="light"] .white-passport-page .service-country__option {
+  color: #17263d !important;
+}
+
+html[data-theme="light"] .white-passport-page .service-country__option--is-focused,
+html[data-theme="light"] .white-passport-page .service-country__option--is-selected {
+  background: #f8f4e9 !important;
+  color: #17263d !important;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1050px) {
+  .white-passport-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 0.85fr);
+    gap: 24px;
+  }
+
+  .white-passport-container {
+    width: min(100% - 40px, 900px);
+  }
+}
+
+@media (max-width: 800px) {
+  .white-passport-page {
+    padding: 25px 0 45px;
+  }
+
+  .white-passport-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .white-passport-right {
+    position: static;
+  }
+
+  .white-passport-form-card {
+    padding: 23px 19px;
+  }
+}
+
+@media (max-width: 520px) {
+  .white-passport-container {
+    width: calc(100% - 30px);
+  }
+
+  .white-passport-title {
+    font-size: 28px;
+  }
+
+  .white-passport-description {
+    font-size: 14px;
+  }
+
+  .white-passport-content-card,
+  .white-passport-process-card,
+  .white-passport-faq-card {
+    padding: 20px 16px;
+  }
+
+  .white-passport-section h2,
+  .white-passport-process-card > h2,
+  .white-passport-faq-card > h2 {
+    font-size: 19px;
+  }
+
+  .white-passport-form-card {
+    padding: 20px 15px;
+    border-radius: 13px;
+  }
+
+  .white-passport-timeline-item {
+    gap: 11px;
+  }
+
+  .white-passport-step-number {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+}
+/* =========================================
+   FIX: REMOVE BLACK BOX FROM COUNTRY SEARCH
+========================================= */
+
+.white-passport-page .service-country__input-container,
+.white-passport-page .service-country__input-container > div {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.white-passport-page .service-country__input-container input,
+.white-passport-page .service-country__input {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+  color: var(--wp-text) !important;
+  -webkit-text-fill-color: var(--wp-text) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  height: 24px !important;
+  min-height: 24px !important;
+  font-size: 13px !important;
+  caret-color: var(--wp-gold) !important;
+}
+
+.white-passport-page .service-country__input-container input:focus {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+html[data-theme="dark"] .white-passport-page
+.service-country__input-container input {
+  color: #edf1f7 !important;
+  -webkit-text-fill-color: #edf1f7 !important;
+}
+/* =========================================
+   FINAL FIX — COUNTRY SEARCH BLACK BOX
+========================================= */
+
+.white-passport-page .service-enquiry-card .country-select
+.service-country__input-container {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.white-passport-page .service-enquiry-card .country-select
+.service-country__input-container input,
+.white-passport-page .service-enquiry-card .country-select
+input.service-country__input {
+  width: 100% !important;
+  min-width: 2px !important;
+  height: 24px !important;
+  min-height: 24px !important;
+
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+
+  color: var(--wp-text) !important;
+  -webkit-text-fill-color: var(--wp-text) !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  font-size: 13px !important;
+  caret-color: var(--wp-gold) !important;
+  appearance: none !important;
+}
+
+.white-passport-page .service-enquiry-card .country-select
+.service-country__input-container input:focus {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .white-passport-page
+.service-enquiry-card .country-select
+.service-country__input-container input {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #edf1f7 !important;
+  -webkit-text-fill-color: #edf1f7 !important;
+}

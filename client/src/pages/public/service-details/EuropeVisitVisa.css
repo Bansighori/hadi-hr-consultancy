@@ -1,0 +1,990 @@
+
+/* =====================================================
+   EUROPE / SCHENGEN VISIT VISA
+   HADI HR CONSULTANCY
+   PREMIUM NAVY + GOLD DESIGN
+===================================================== */
+
+/* =====================================================
+   THEME VARIABLES
+===================================================== */
+
+.europe-visit-page {
+  --ev-bg: #f3f4f6;
+  --ev-card: #ffffff;
+  --ev-card-soft: #faf9f6;
+  --ev-text: #172438;
+  --ev-heading: #172438;
+  --ev-muted: #647184;
+  --ev-border: #dce1e8;
+  --ev-gold: #b99a58;
+  --ev-gold-soft: rgba(185, 154, 88, 0.10);
+  --ev-input: #ffffff;
+  --ev-shadow: 0 12px 35px rgba(24, 38, 56, 0.055);
+
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--ev-bg);
+  color: var(--ev-text);
+  box-sizing: border-box;
+}
+
+html[data-theme="dark"] .europe-visit-page {
+  --ev-bg: #0d1b2b;
+  --ev-card: #152a42;
+  --ev-card-soft: #1a3049;
+  --ev-text: #e9eef4;
+  --ev-heading: #f5f5f3;
+  --ev-muted: #aab9ca;
+  --ev-border: #344a60;
+  --ev-gold: #c5a45e;
+  --ev-gold-soft: rgba(197, 164, 94, 0.10);
+  --ev-input: #203a55;
+  --ev-shadow: 0 15px 40px rgba(0, 0, 0, 0.20);
+}
+
+.europe-visit-page *,
+.europe-visit-page *::before,
+.europe-visit-page *::after {
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   MAIN LAYOUT
+===================================================== */
+
+.europe-visit-main {
+  width: 100%;
+  min-height: 100vh;
+  padding: 38px 0 75px;
+
+  background:
+    radial-gradient(
+      circle at 5% 5%,
+      rgba(185, 154, 88, 0.055),
+      transparent 28%
+    ),
+    var(--ev-bg);
+}
+
+.europe-visit-container {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.europe-visit-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.45fr)
+    minmax(350px, 0.95fr);
+
+  align-items: start;
+  gap: 35px;
+}
+
+.europe-visit-left {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  min-width: 0;
+}
+
+.europe-visit-right {
+  min-width: 0;
+}
+
+/* =====================================================
+   INTRODUCTION
+===================================================== */
+
+.europe-visit-intro {
+  width: 100%;
+  padding: 0;
+  margin-bottom: 2px;
+}
+
+.europe-visit-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+
+  color: var(--ev-gold);
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.europe-visit-title {
+  max-width: 850px;
+  margin: 0 0 17px;
+
+  color: var(--ev-heading);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 3.5vw, 46px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.europe-visit-description {
+  max-width: 850px;
+  margin: 0;
+
+  color: var(--ev-muted);
+
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =====================================================
+   CONTENT CARDS
+===================================================== */
+
+.europe-visit-content-card {
+  position: relative;
+
+  min-width: 0;
+  padding: 27px 28px;
+
+  background: var(--ev-card);
+
+  border: 1px solid var(--ev-border);
+  border-radius: 15px;
+
+  box-shadow: var(--ev-shadow);
+
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.europe-visit-content-card:hover {
+  border-color: rgba(185, 154, 88, 0.48);
+  transform: translateY(-2px);
+  box-shadow: 0 17px 38px rgba(24, 38, 56, 0.075);
+}
+
+html[data-theme="dark"] .europe-visit-content-card:hover {
+  box-shadow: 0 17px 38px rgba(0, 0, 0, 0.18);
+}
+
+.europe-visit-content-card > h2,
+.europe-visit-section > h2 {
+  margin: 0 0 17px;
+
+  color: var(--ev-heading);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.europe-visit-section {
+  min-width: 0;
+}
+
+/* =====================================================
+   LISTS
+===================================================== */
+
+.europe-visit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+
+  margin: 0;
+  padding: 0 0 0 23px;
+}
+
+.europe-visit-list li {
+  padding-left: 4px;
+
+  color: var(--ev-muted);
+
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.europe-visit-list li::marker {
+  color: var(--ev-gold);
+}
+
+/* =====================================================
+   DIVIDER
+===================================================== */
+
+.europe-visit-divider {
+  width: 100%;
+  height: 1px;
+
+  margin: 25px 0;
+
+  background: var(--ev-border);
+}
+
+/* =====================================================
+   REQUIREMENTS NOTE
+===================================================== */
+
+.europe-visit-note {
+  position: relative;
+
+  margin-top: 20px;
+  padding: 15px 17px;
+
+  background: var(--ev-gold-soft);
+
+  border-left: 3px solid var(--ev-gold);
+  border-radius: 6px;
+
+  color: var(--ev-muted);
+
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+/* =====================================================
+   APPLICATION PROCESS
+===================================================== */
+
+.europe-visit-process-card {
+  padding: 27px 28px;
+}
+
+.europe-visit-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  margin-top: 22px;
+}
+
+.europe-visit-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.europe-visit-step-number {
+  display: flex;
+  flex: 0 0 38px;
+
+  width: 38px;
+  height: 38px;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(185, 154, 88, 0.65);
+  border-radius: 50%;
+
+  background: var(--ev-gold-soft);
+
+  color: var(--ev-gold);
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.europe-visit-step-content {
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.europe-visit-step-content h3 {
+  margin: 0 0 5px;
+
+  color: var(--ev-heading);
+
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.europe-visit-step-content p {
+  margin: 0;
+
+  color: var(--ev-muted);
+
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =====================================================
+   FAQ
+===================================================== */
+
+.europe-visit-faq-list {
+  border-top: 1px solid var(--ev-border);
+}
+
+.europe-visit-faq-item {
+  padding: 17px 0;
+  border-bottom: 1px solid var(--ev-border);
+}
+
+.europe-visit-faq-item h3 {
+  margin: 0 0 7px;
+
+  color: var(--ev-heading);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.europe-visit-faq-item p {
+  margin: 0;
+
+  color: var(--ev-muted);
+
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.europe-visit-disclaimer {
+  margin: 19px 0 0;
+
+  color: var(--ev-muted);
+
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+/* =====================================================
+   RIGHT ENQUIRY FORM
+===================================================== */
+
+.europe-visit-form-card {
+  position: sticky;
+  top: 105px;
+
+  min-width: 0;
+  padding: 29px;
+
+  background: var(--ev-card);
+
+  border: 1px solid var(--ev-border);
+  border-radius: 17px;
+
+  box-shadow: var(--ev-shadow);
+}
+
+/* Remove default inner card styling */
+
+.europe-visit-form-card .service-enquiry-card {
+  position: static;
+
+  width: 100%;
+  padding: 0;
+  margin: 0;
+
+  background: transparent;
+
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Form heading */
+
+.europe-visit-form-card .service-enquiry-heading {
+  margin-bottom: 21px;
+}
+
+.europe-visit-form-card .service-enquiry-kicker {
+  display: inline-block;
+
+  margin-bottom: 11px;
+
+  color: var(--ev-gold);
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.europe-visit-form-card .service-enquiry-heading h2 {
+  margin: 0 0 10px;
+
+  color: var(--ev-heading);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.europe-visit-form-card .service-enquiry-heading p {
+  margin: 0;
+
+  color: var(--ev-muted);
+
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* Form spacing */
+
+.europe-visit-form-card .service-enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.europe-visit-form-card .service-form-field {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+
+  margin: 0 0 15px;
+  padding: 0;
+}
+
+.europe-visit-form-card .service-form-field label {
+  display: block;
+
+  margin: 0 0 2px;
+
+  color: var(--ev-text);
+
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Input fields */
+
+.europe-visit-form-card .service-form-field input,
+.europe-visit-form-card .service-form-field select,
+.europe-visit-form-card .service-form-field textarea {
+  width: 100%;
+  min-height: 46px;
+
+  padding: 11px 13px;
+
+  background: var(--ev-input);
+
+  border: 1px solid var(--ev-border);
+  border-radius: 9px;
+
+  color: var(--ev-text);
+
+  font-family: inherit;
+  font-size: 13px;
+
+  outline: none;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.europe-visit-form-card .service-form-field textarea {
+  min-height: 115px;
+  resize: vertical;
+}
+
+.europe-visit-form-card .service-form-field input::placeholder,
+.europe-visit-form-card .service-form-field textarea::placeholder {
+  color: var(--ev-muted);
+  opacity: 0.8;
+}
+
+.europe-visit-form-card .service-form-field input:focus,
+.europe-visit-form-card .service-form-field select:focus,
+.europe-visit-form-card .service-form-field textarea:focus {
+  border-color: var(--ev-gold);
+
+  box-shadow: 0 0 0 3px rgba(185, 154, 88, 0.12);
+}
+
+.europe-visit-form-card .service-form-field input[readonly] {
+  background: var(--ev-card-soft);
+  color: var(--ev-muted);
+  cursor: default;
+}
+
+.europe-visit-form-card .service-form-field small {
+  margin-top: 2px;
+
+  color: var(--ev-muted);
+
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   REACT SELECT - COUNTRY DROPDOWN
+===================================================== */
+
+.europe-visit-form-card .service-country__control {
+  min-height: 46px;
+
+  background: var(--ev-input);
+
+  border: 1px solid var(--ev-border);
+  border-radius: 9px;
+
+  box-shadow: none;
+}
+
+.europe-visit-form-card .service-country__control:hover {
+  border-color: var(--ev-gold);
+}
+
+.europe-visit-form-card .service-country__control--is-focused {
+  border-color: var(--ev-gold);
+  box-shadow: 0 0 0 3px rgba(185, 154, 88, 0.12);
+}
+
+.europe-visit-form-card .service-country__single-value,
+.europe-visit-form-card .service-country__input-container {
+  color: var(--ev-text);
+  font-size: 13px;
+}
+
+.europe-visit-form-card .service-country__placeholder {
+  color: var(--ev-muted);
+  font-size: 13px;
+}
+
+.europe-visit-form-card .service-country__menu {
+  z-index: 1000;
+
+  overflow: hidden;
+
+  background: var(--ev-card);
+
+  border: 1px solid var(--ev-border);
+  border-radius: 9px;
+
+  box-shadow: 0 12px 30px rgba(20, 35, 55, 0.15);
+}
+
+.europe-visit-form-card .service-country__menu-list {
+  max-height: 220px;
+  padding: 4px;
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--ev-gold) var(--ev-card-soft);
+}
+
+.europe-visit-form-card .service-country__option {
+  padding: 9px 12px;
+
+  background: var(--ev-card);
+
+  color: var(--ev-text);
+
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.europe-visit-form-card .service-country__option--is-focused {
+  background: var(--ev-gold-soft);
+}
+
+.europe-visit-form-card .service-country__option--is-selected {
+  background: var(--ev-gold);
+  color: #ffffff;
+}
+
+/* =====================================================
+   PHONE INPUT
+===================================================== */
+
+.europe-visit-form-card .react-tel-input {
+  width: 100%;
+}
+
+.europe-visit-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 46px;
+
+  padding-left: 58px;
+
+  background: var(--ev-input) !important;
+
+  border: 1px solid var(--ev-border) !important;
+  border-radius: 9px !important;
+
+  color: var(--ev-text) !important;
+
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.europe-visit-form-card .react-tel-input .form-control:focus {
+  background: var(--ev-input) !important;
+
+  border-color: var(--ev-gold) !important;
+
+  box-shadow: 0 0 0 3px rgba(185, 154, 88, 0.12) !important;
+}
+
+.europe-visit-form-card .react-tel-input .flag-dropdown {
+  background: var(--ev-input) !important;
+
+  border: 1px solid var(--ev-border) !important;
+  border-radius: 9px 0 0 9px !important;
+}
+
+.europe-visit-form-card .react-tel-input .selected-flag {
+  background: transparent !important;
+  border-radius: 9px 0 0 9px !important;
+}
+
+.europe-visit-form-card .react-tel-input .selected-flag:hover {
+  background: var(--ev-gold-soft) !important;
+}
+
+.europe-visit-form-card .react-tel-input .country-list {
+  max-height: 220px !important;
+  overflow-y: auto !important;
+
+  background: var(--ev-card) !important;
+
+  border: 1px solid var(--ev-border) !important;
+
+  color: var(--ev-text) !important;
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--ev-gold) var(--ev-card-soft);
+}
+
+.europe-visit-form-card .react-tel-input .country-list .country {
+  background: var(--ev-card) !important;
+  color: var(--ev-text) !important;
+}
+
+.europe-visit-form-card .react-tel-input .country-list .country:hover,
+.europe-visit-form-card .react-tel-input .country-list .country.highlight {
+  background: var(--ev-gold-soft) !important;
+}
+
+/* Slim scrollbar */
+
+.europe-visit-form-card .react-tel-input .country-list::-webkit-scrollbar,
+.europe-visit-form-card .service-country__menu-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.europe-visit-form-card .react-tel-input .country-list::-webkit-scrollbar-thumb,
+.europe-visit-form-card .service-country__menu-list::-webkit-scrollbar-thumb {
+  background: var(--ev-gold);
+  border-radius: 10px;
+}
+
+/* =====================================================
+   FORM STATUS
+===================================================== */
+
+.europe-visit-form-card .service-form-status {
+  margin: 5px 0 14px;
+  padding: 12px 14px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.europe-visit-form-card .service-form-status.success {
+  background: #edf8f0;
+  border: 1px solid #b8ddc6;
+  color: #27623c;
+}
+
+.europe-visit-form-card .service-form-status.error {
+  background: #fff1ef;
+  border: 1px solid #edc2bd;
+  color: #a33c32;
+}
+
+/* =====================================================
+   SUBMIT BUTTON
+===================================================== */
+
+.europe-visit-form-card .service-form-submit {
+  width: 100%;
+  min-height: 49px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+
+  margin-top: 3px;
+
+  background: #26364b;
+
+  border: 1px solid #26364b;
+  border-radius: 9px;
+
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.europe-visit-form-card .service-form-submit:hover:not(:disabled) {
+  background: var(--ev-gold);
+  border-color: var(--ev-gold);
+  transform: translateY(-2px);
+}
+
+.europe-visit-form-card .service-form-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================================
+   FORM DISCLAIMER
+===================================================== */
+
+.europe-visit-form-card .service-form-disclaimer {
+  margin: 13px 0 0;
+
+  color: var(--ev-muted);
+
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* =====================================================
+   WHATSAPP CONTACT
+===================================================== */
+
+.europe-visit-whatsapp {
+  margin-top: 25px;
+  padding-top: 21px;
+
+  border-top: 1px solid var(--ev-border);
+}
+
+.europe-visit-whatsapp > h3 {
+  margin: 0 0 14px;
+
+  color: var(--ev-heading);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.europe-visit-whatsapp-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+
+  margin-bottom: 17px;
+}
+
+.europe-visit-whatsapp-group h4 {
+  margin: 0 0 2px;
+
+  color: var(--ev-gold);
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.europe-visit-whatsapp-group a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--ev-text);
+
+  font-size: 13px;
+  font-weight: 650;
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.europe-visit-whatsapp-group a svg {
+  flex-shrink: 0;
+  color: #25c66f;
+}
+
+.europe-visit-whatsapp-group a:hover {
+  color: var(--ev-gold);
+  transform: translateX(3px);
+}
+
+/* =====================================================
+   DARK THEME
+===================================================== */
+
+html[data-theme="dark"] .europe-visit-form-card {
+  background: linear-gradient(145deg, #172c45, #12253b);
+  border-color: rgba(197, 164, 94, 0.25);
+}
+
+html[data-theme="dark"] .europe-visit-form-card .service-form-submit {
+  background: #c5a45e;
+  border-color: #c5a45e;
+  color: #102033;
+}
+
+html[data-theme="dark"] .europe-visit-form-card .service-form-submit:hover:not(:disabled) {
+  background: #d3b675;
+  border-color: #d3b675;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+  .europe-visit-container {
+    width: calc(100% - 44px);
+  }
+
+  .europe-visit-layout {
+    grid-template-columns:
+      minmax(0, 1.25fr)
+      minmax(320px, 0.95fr);
+
+    gap: 24px;
+  }
+
+  .europe-visit-form-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .europe-visit-main {
+    padding-top: 30px;
+  }
+
+  .europe-visit-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .europe-visit-right {
+    width: 100%;
+  }
+
+  .europe-visit-form-card {
+    position: static;
+    width: 100%;
+  }
+
+  .europe-visit-left {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .europe-visit-main {
+    padding: 25px 0 45px;
+  }
+
+  .europe-visit-container {
+    width: calc(100% - 30px);
+  }
+
+  .europe-visit-title {
+    font-size: 34px;
+  }
+
+  .europe-visit-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .europe-visit-content-card {
+    padding: 21px 18px;
+    border-radius: 12px;
+  }
+
+  .europe-visit-content-card > h2,
+  .europe-visit-section > h2 {
+    font-size: 21px;
+  }
+
+  .europe-visit-list li {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .europe-visit-form-card {
+    padding: 21px 17px;
+    border-radius: 13px;
+  }
+
+  .europe-visit-form-card .service-enquiry-heading h2 {
+    font-size: 22px;
+  }
+
+  .europe-visit-step-number {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .europe-visit-timeline-item {
+    gap: 12px;
+  }
+
+  .europe-visit-faq-item h3 {
+    font-size: 15px;
+  }
+}
+
+/* =====================================================
+   RTL SUPPORT
+===================================================== */
+
+[dir="rtl"] .europe-visit-list {
+  padding-left: 0;
+  padding-right: 23px;
+}
+
+[dir="rtl"] .europe-visit-note {
+  border-left: 0;
+  border-right: 3px solid var(--ev-gold);
+}
+
+[dir="rtl"] .europe-visit-timeline-item {
+  flex-direction: row;
+}
+
+[dir="rtl"] .europe-visit-whatsapp-group {
+  align-items: flex-start;
+}
+
+[dir="rtl"] .europe-visit-whatsapp-group a:hover {
+  transform: translateX(-3px);
+}
+
+[dir="rtl"] .europe-visit-form-card .react-tel-input {
+  direction: ltr;
+  text-align: left;
+}

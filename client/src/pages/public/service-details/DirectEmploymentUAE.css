@@ -1,0 +1,793 @@
+
+/* =========================================================
+   DIRECT EMPLOYMENT UAE
+   Layout matched to Management Consultant Services
+========================================================= */
+
+.direct-uae-page {
+  --uae-page: #f3f5f7;
+  --uae-text: #17243a;
+  --uae-muted: #737d8b;
+  --uae-card: #ffffff;
+  --uae-input: #ffffff;
+  --uae-border: rgba(23, 36, 58, 0.14);
+  --uae-navy: #101e35;
+  --uae-navy-soft: #1b2d49;
+  --uae-gold: #c5a45d;
+  --uae-gold-light: #dfc887;
+
+  width: 100%;
+  overflow: hidden;
+  color: var(--uae-text);
+  background: var(--uae-page);
+}
+
+.direct-uae-page *,
+.direct-uae-page *::before,
+.direct-uae-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   DARK THEME
+========================================================= */
+
+html[data-theme="dark"] .direct-uae-page,
+body[data-theme="dark"] .direct-uae-page,
+[data-theme="dark"] .direct-uae-page {
+  --uae-page: #0d1a2a;
+  --uae-text: #edf2f8;
+  --uae-muted: #aab7c8;
+  --uae-card: #14263d;
+  --uae-input: #1d334d;
+  --uae-border: rgba(218, 228, 241, 0.16);
+  --uae-navy: #0c192b;
+  --uae-navy-soft: #1d334d;
+
+  color: var(--uae-text);
+  background: var(--uae-page);
+}
+
+/* =========================================================
+   MAIN LAYOUT
+========================================================= */
+
+.direct-uae-page .direct-uae-main {
+  min-height: 100vh;
+  padding: 42px 0 75px;
+  background: var(--uae-page);
+}
+
+.direct-uae-page .direct-uae-container {
+  width: min(1410px, calc(100% - 100px));
+  margin: 0 auto;
+}
+
+.direct-uae-page .direct-uae-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(390px, 0.95fr);
+  align-items: start;
+  gap: 36px;
+}
+
+.direct-uae-page .direct-uae-left {
+  min-width: 0;
+}
+
+.direct-uae-page .direct-uae-right {
+  position: sticky;
+  top: 115px;
+  min-width: 0;
+}
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.direct-uae-page .direct-uae-intro {
+  margin-bottom: 27px;
+}
+
+.direct-uae-page .direct-uae-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+  color: var(--uae-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.direct-uae-page .direct-uae-intro h1 {
+  margin: 0 0 19px;
+  color: var(--uae-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 3.4vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.direct-uae-page .direct-uae-intro p {
+  max-width: 850px;
+  margin: 0;
+  color: var(--uae-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   SERVICE IMAGE
+========================================================= */
+
+.direct-uae-page .direct-uae-image-wrap {
+  width: 100%;
+  height: 270px;
+  margin-bottom: 31px;
+  overflow: hidden;
+  border: 1px solid var(--uae-border);
+  border-radius: 13px;
+  background: var(--uae-navy-soft);
+}
+
+.direct-uae-page .direct-uae-service-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.direct-uae-page .direct-uae-image-wrap:hover
+.direct-uae-service-image {
+  transform: scale(1.025);
+}
+
+/* =========================================================
+   CONTENT SECTIONS
+========================================================= */
+
+.direct-uae-page .direct-uae-section {
+  margin-bottom: 25px;
+  padding: 23px 25px;
+  border: 1px solid var(--uae-border);
+  border-radius: 15px;
+  background: var(--uae-card);
+  color: var(--uae-text);
+  box-shadow: 0 8px 25px rgba(20, 35, 55, 0.035);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.direct-uae-page .direct-uae-section:hover {
+  border-color: rgba(197, 164, 93, 0.55);
+  box-shadow: 0 12px 30px rgba(20, 35, 55, 0.07);
+  transform: translateY(-2px);
+}
+
+.direct-uae-page .direct-uae-section h2 {
+  margin: 0 0 14px;
+  color: var(--uae-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.direct-uae-page .direct-uae-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding-inline-start: 20px;
+}
+
+.direct-uae-page .direct-uae-list li {
+  padding-inline-start: 2px;
+  color: var(--uae-text);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.direct-uae-page .direct-uae-list li::marker {
+  color: var(--uae-gold);
+}
+
+.direct-uae-page .direct-uae-note {
+  margin: 15px 0 0;
+  color: var(--uae-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.direct-uae-page .direct-uae-highlight-section {
+  border-color: rgba(197, 164, 93, 0.65);
+}
+
+/* =========================================================
+   APPLICATION PROCESS
+========================================================= */
+
+.direct-uae-page .direct-uae-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.direct-uae-page .direct-uae-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.direct-uae-page .direct-uae-step-number {
+  display: flex;
+  flex: 0 0 35px;
+  width: 35px;
+  height: 35px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--uae-navy);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.direct-uae-page .direct-uae-step-content {
+  min-width: 0;
+}
+
+.direct-uae-page .direct-uae-step h3 {
+  margin: 1px 0 3px;
+  color: var(--uae-text);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.direct-uae-page .direct-uae-step p {
+  margin: 0;
+  color: var(--uae-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   FAQ
+========================================================= */
+
+.direct-uae-page .direct-uae-faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.direct-uae-page .direct-uae-faq-item {
+  padding: 15px 0;
+  border-top: 1px solid var(--uae-border);
+}
+
+.direct-uae-page .direct-uae-faq-item:first-child {
+  padding-top: 3px;
+  border-top: 0;
+}
+
+.direct-uae-page .direct-uae-faq-item h3 {
+  margin: 0 0 5px;
+  color: var(--uae-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.direct-uae-page .direct-uae-faq-item p {
+  margin: 0;
+  color: var(--uae-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.direct-uae-page .direct-uae-disclaimer {
+  padding-top: 13px;
+  border-top: 1px solid var(--uae-border);
+}
+
+/* =========================================================
+   ENQUIRY FORM CARD
+========================================================= */
+
+.direct-uae-page .direct-uae-form-card {
+  padding: 29px 30px;
+  border: 1px solid var(--uae-border);
+  border-radius: 19px;
+  background: var(--uae-card);
+  color: var(--uae-text);
+  box-shadow: 0 12px 35px rgba(20, 35, 55, 0.06);
+}
+
+/* Shared form component */
+.direct-uae-page .service-enquiry-card {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--uae-text);
+  box-shadow: none;
+}
+
+.direct-uae-page .service-enquiry-heading {
+  margin-bottom: 23px;
+}
+
+.direct-uae-page .service-enquiry-kicker {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--uae-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.direct-uae-page .service-enquiry-heading h2,
+.direct-uae-page .service-enquiry-card h2 {
+  margin: 0 0 10px;
+  color: var(--uae-text);
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.direct-uae-page .service-enquiry-heading p {
+  margin: 0;
+  color: var(--uae-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Form labels */
+.direct-uae-page .service-form-field {
+  margin-bottom: 18px;
+}
+
+.direct-uae-page .service-form-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--uae-text);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* Inputs */
+.direct-uae-page .service-form-field input,
+.direct-uae-page .service-form-field select,
+.direct-uae-page .service-form-field textarea {
+  width: 100%;
+  min-height: 49px;
+  padding: 12px 14px;
+  border: 1px solid var(--uae-border);
+  border-radius: 9px;
+  outline: none;
+  color: var(--uae-text);
+  background: var(--uae-input);
+  font-family: inherit;
+  font-size: 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.direct-uae-page .service-form-field textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.direct-uae-page .service-form-field input::placeholder,
+.direct-uae-page .service-form-field textarea::placeholder {
+  color: var(--uae-muted);
+  opacity: 0.85;
+}
+
+.direct-uae-page .service-form-field input:focus,
+.direct-uae-page .service-form-field select:focus,
+.direct-uae-page .service-form-field textarea:focus {
+  border-color: var(--uae-gold);
+  box-shadow: 0 0 0 3px rgba(197, 164, 93, 0.13);
+}
+
+.direct-uae-page .service-form-field select option {
+  color: var(--uae-text);
+  background: var(--uae-card);
+}
+
+/* Phone input */
+.direct-uae-page .react-tel-input {
+  width: 100%;
+}
+
+.direct-uae-page .react-tel-input .form-control {
+  width: 100% !important;
+  height: 49px !important;
+  color: var(--uae-text) !important;
+  background: var(--uae-input) !important;
+  border: 1px solid var(--uae-border) !important;
+  border-radius: 9px !important;
+  font-size: 14px !important;
+}
+
+.direct-uae-page .react-tel-input .flag-dropdown {
+  background: var(--uae-input) !important;
+  border: 1px solid var(--uae-border) !important;
+  border-radius: 9px 0 0 9px !important;
+}
+
+.direct-uae-page .react-tel-input .selected-flag {
+  background: transparent !important;
+}
+
+.direct-uae-page .react-tel-input .country-list {
+  z-index: 20;
+  color: var(--uae-text) !important;
+  background: var(--uae-card) !important;
+  border: 1px solid var(--uae-border) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.direct-uae-page .react-tel-input .country-list .country {
+  color: var(--uae-text) !important;
+}
+
+.direct-uae-page .react-tel-input .country-list .country:hover {
+  background: rgba(197, 164, 93, 0.14) !important;
+}
+
+.direct-uae-page .react-tel-input .country-list .country.highlight {
+  background: rgba(197, 164, 93, 0.2) !important;
+}
+
+/* Phone hint */
+.direct-uae-page .service-form-field small,
+.direct-uae-page .service-phone-hint {
+  color: var(--uae-muted);
+}
+
+/* Submit button */
+.direct-uae-page .service-form-submit {
+  min-height: 46px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--uae-gold);
+  color: #17243a;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.direct-uae-page .service-form-submit:hover {
+  background: var(--uae-gold-light);
+  transform: translateY(-1px);
+}
+
+.direct-uae-page .service-form-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Form status messages */
+.direct-uae-page .service-form-status {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   WHATSAPP DETAILS
+========================================================= */
+
+.direct-uae-page .direct-uae-whatsapp {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid var(--uae-border);
+}
+
+.direct-uae-page .direct-uae-whatsapp h3 {
+  margin: 0 0 13px;
+  color: var(--uae-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.direct-uae-page .direct-uae-whatsapp-group {
+  margin-top: 16px;
+}
+
+.direct-uae-page .direct-uae-whatsapp-group h4 {
+  margin: 0 0 9px;
+  color: var(--uae-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.direct-uae-page .direct-uae-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin: 9px 0;
+  color: var(--uae-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.direct-uae-page .direct-uae-whatsapp-group a svg {
+  flex-shrink: 0;
+  color: #20bd70;
+}
+
+.direct-uae-page .direct-uae-whatsapp-group a:hover {
+  color: var(--uae-gold);
+}
+
+/* =========================================================
+   DARK THEME FORM OVERRIDE
+========================================================= */
+
+html[data-theme="dark"] .direct-uae-page .service-form-field input,
+html[data-theme="dark"] .direct-uae-page .service-form-field select,
+html[data-theme="dark"] .direct-uae-page .service-form-field textarea,
+body[data-theme="dark"] .direct-uae-page .service-form-field input,
+body[data-theme="dark"] .direct-uae-page .service-form-field select,
+body[data-theme="dark"] .direct-uae-page .service-form-field textarea,
+[data-theme="dark"] .direct-uae-page .service-form-field input,
+[data-theme="dark"] .direct-uae-page .service-form-field select,
+[data-theme="dark"] .direct-uae-page .service-form-field textarea {
+  color: #edf2f8 !important;
+  background: #1d334d !important;
+  border-color: rgba(218, 228, 241, 0.2) !important;
+}
+
+html[data-theme="dark"] .direct-uae-page .service-form-field input::placeholder,
+html[data-theme="dark"] .direct-uae-page .service-form-field textarea::placeholder,
+[data-theme="dark"] .direct-uae-page .service-form-field input::placeholder,
+[data-theme="dark"] .direct-uae-page .service-form-field textarea::placeholder {
+  color: #9eafc2 !important;
+}
+
+html[data-theme="dark"] .direct-uae-page .react-tel-input .form-control,
+[data-theme="dark"] .direct-uae-page .react-tel-input .form-control {
+  color: #edf2f8 !important;
+  background: #1d334d !important;
+}
+
+html[data-theme="dark"] .direct-uae-page .react-tel-input .flag-dropdown,
+[data-theme="dark"] .direct-uae-page .react-tel-input .flag-dropdown {
+  background: #1d334d !important;
+}
+
+html[data-theme="dark"] .direct-uae-page .react-tel-input .country-list,
+[data-theme="dark"] .direct-uae-page .react-tel-input .country-list {
+  color: #edf2f8 !important;
+  background: #14263d !important;
+}
+
+/* =========================================================
+   RTL
+========================================================= */
+
+.direct-uae-page[dir="rtl"] {
+  text-align: right;
+}
+
+.direct-uae-page[dir="rtl"] .direct-uae-step {
+  flex-direction: row;
+}
+
+.direct-uae-page[dir="rtl"] .direct-uae-list {
+  padding-inline-start: 20px;
+}
+
+.direct-uae-page[dir="rtl"] .direct-uae-whatsapp-group a {
+  flex-direction: row;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+  .direct-uae-page .direct-uae-container {
+    width: min(100% - 60px, 1000px);
+  }
+
+  .direct-uae-page .direct-uae-layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(340px, 0.9fr);
+    gap: 25px;
+  }
+
+  .direct-uae-page .direct-uae-form-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .direct-uae-page .direct-uae-main {
+    padding-top: 32px;
+  }
+
+  .direct-uae-page .direct-uae-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .direct-uae-page .direct-uae-right {
+    position: static;
+    grid-row: 1;
+  }
+
+  .direct-uae-page .direct-uae-left {
+    grid-row: 2;
+  }
+
+  .direct-uae-page .direct-uae-image-wrap {
+    height: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .direct-uae-page .direct-uae-main {
+    padding: 27px 0 45px;
+  }
+
+  .direct-uae-page .direct-uae-container {
+    width: calc(100% - 32px);
+  }
+
+  .direct-uae-page .direct-uae-layout {
+    gap: 22px;
+  }
+
+  .direct-uae-page .direct-uae-form-card {
+    padding: 21px 18px;
+    border-radius: 14px;
+  }
+
+  .direct-uae-page .direct-uae-intro h1 {
+    font-size: 32px;
+  }
+
+  .direct-uae-page .direct-uae-intro p {
+    font-size: 14px;
+  }
+
+  .direct-uae-page .direct-uae-image-wrap {
+    height: 210px;
+    margin-bottom: 23px;
+  }
+
+  .direct-uae-page .direct-uae-section {
+    margin-bottom: 18px;
+    padding: 20px 18px;
+    border-radius: 13px;
+  }
+
+  .direct-uae-page .direct-uae-section h2 {
+    font-size: 20px;
+  }
+
+  .direct-uae-page .service-enquiry-heading h2,
+  .direct-uae-page .service-enquiry-card h2 {
+    font-size: 22px;
+  }
+}
+
+/* =========================================
+   PHONE COUNTRY DROPDOWN — DARK THEME FIX
+========================================= */
+
+.service-enquiry-card .react-tel-input {
+  width: 100%;
+}
+
+.service-enquiry-card .react-tel-input .form-control {
+  width: 100%;
+  height: 50px;
+  background: var(--input-bg, #1d344d) !important;
+  color: var(--text-primary, #ffffff) !important;
+  border: 1px solid var(--input-border, #3b526b) !important;
+  border-radius: 9px;
+}
+
+.service-enquiry-card .react-tel-input .form-control:focus {
+  border-color: #c6a45c !important;
+  box-shadow: 0 0 0 2px rgba(198, 164, 92, 0.15);
+}
+
+.service-enquiry-card .react-tel-input .selected-flag {
+  background: transparent !important;
+  border-radius: 9px 0 0 9px;
+}
+
+.service-enquiry-card .react-tel-input .selected-flag:hover,
+.service-enquiry-card .react-tel-input .selected-flag:focus {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list {
+  background: #172b43 !important;
+  color: #f5f5f5 !important;
+  border: 1px solid #40536a !important;
+  border-radius: 10px;
+  width: 300px;
+  max-width: min(300px, calc(100vw - 40px));
+  max-height: 240px;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  z-index: 9999 !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.service-enquiry-card .react-tel-input .country-list .search {
+  background: #172b43 !important;
+  padding: 10px !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list .search-box {
+  width: 100% !important;
+  height: 38px !important;
+  margin: 0 !important;
+  padding: 8px 12px !important;
+  background: #203951 !important;
+  color: #ffffff !important;
+  border: 1px solid #52667d !important;
+  border-radius: 7px !important;
+  outline: none !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list .search-box::placeholder {
+  color: #aab8c8 !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list .country {
+  padding: 9px 12px !important;
+  color: #f5f5f5 !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list .country:hover {
+  background: #29435d !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list .country.highlight {
+  background: #344b60 !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list .dial-code {
+  color: #aab8c8 !important;
+}
+
+.service-enquiry-card .react-tel-input .country-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.service-enquiry-card .react-tel-input .country-list::-webkit-scrollbar-track {
+  background: #172b43;
+}
+
+.service-enquiry-card .react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: #52667d;
+  border-radius: 10px;
+}

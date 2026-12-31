@@ -1,0 +1,27 @@
+
+:root {
+  --primary: #142b45;
+  --primary-light: #203e5e;
+  --accent: #c5a46d;
+  --accent-light: #dfc99e;
+
+  --background: #f7f6f2;
+  --surface: #ffffff;
+  --text: #202c39;
+  --text-muted: #7b8794;
+  --border: #e7e8eb;
+
+  --success: #239b75;
+  --warning: #d99a35;
+  --danger: #d9534f;
+
+  --sidebar-width: 260px;
+  --header-height: 76px;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+  --shadow: 0 8px 30px rgba(20, 43, 69, 0.07);
+  --transition: 0.3s ease;
+}

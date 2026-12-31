@@ -1,0 +1,1597 @@
+
+/* =========================================================
+   HADI HR CONSULTANCY — FOR EMPLOYEES
+   PREMIUM NAVY + SOFT GOLD ANIMATED DESIGN
+   Existing JS classes and functionality preserved
+========================================================= */
+
+.for-employees-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background: #ffffff;
+  color: #10213b;
+  position: relative;
+  isolation: isolate;
+}
+
+.employees-container {
+  width: min(1200px, calc(100% - 100px));
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+/* =========================================
+   FOR EMPLOYEES — HERO SECTION
+   Clear image + readable text + premium look
+========================================= */
+
+.employees-hero {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+
+  /* Keep your original image URL */
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(8, 20, 35, 0.68) 0%,
+      rgba(8, 20, 35, 0.42) 48%,
+      rgba(8, 20, 35, 0.18) 100%
+    ),
+    url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+  background-position: center 48%;
+  background-repeat: no-repeat;
+}
+
+/* Subtle animated lighting */
+.employees-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.08) 50%,
+    transparent 75%
+  );
+  background-size: 200% 100%;
+  animation: employeeHeroShimmer 9s ease-in-out infinite;
+}
+
+.employees-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes employeeHeroShimmer {
+  0% {
+    background-position: 150% 0;
+  }
+  100% {
+    background-position: -150% 0;
+  }
+}
+
+/* Hero content */
+.employees-hero h1 {
+  color: #fff;
+  font-size: clamp(38px, 4.2vw, 66px);
+  line-height: 1.16;
+  font-weight: 800;
+  max-width: 900px;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.28);
+  animation: employeeTextReveal 1s ease both;
+}
+
+.employees-hero p {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 780px;
+  animation: employeeTextReveal 1.2s ease both;
+}
+
+.employees-hero .eyebrow,
+.employees-hero .section-label {
+  color: #e4c887;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+@keyframes employeeTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .employees-hero {
+    min-height: 340px;
+    background-position: center;
+  }
+
+  .employees-hero h1 {
+    font-size: clamp(34px, 8vw, 46px);
+  }
+
+  .employees-hero p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .employees-hero::before,
+  .employees-hero h1,
+  .employees-hero p {
+    animation: none;
+  }
+}
+/* =========================================================
+   BENEFITS SECTION
+========================================================= */
+
+.employees-benefits {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0;
+  background:
+    radial-gradient(
+      circle at 5% 15%,
+      rgba(216, 181, 117, 0.10),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 95% 85%,
+      rgba(16, 33, 59, 0.04),
+      transparent 30%
+    ),
+    #ffffff;
+}
+
+.employees-benefits::before,
+.employees-benefits::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(196, 154, 85, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: employeesFloat 14s ease-in-out infinite alternate;
+}
+
+.employees-benefits::before {
+  top: -180px;
+  left: -130px;
+}
+
+.employees-benefits::after {
+  bottom: -200px;
+  right: -120px;
+  animation-delay: -6s;
+}
+
+.employees-section-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+  animation: employeesFadeUp 0.9s both;
+}
+
+.employees-section-heading > span {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #a67c3c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.employees-section-heading h2 {
+  margin: 0 0 15px;
+  color: #10213b;
+  font-size: clamp(29px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.employees-section-heading h2::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 16px auto 0;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #d8b575, #a67c3c);
+  animation: employeesLine 1.2s 0.3s both;
+}
+
+.employees-section-heading p {
+  margin: 0;
+  color: #7b8795;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   BENEFIT CARDS
+========================================================= */
+
+.employees-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.employees-benefit-card {
+  position: relative;
+  overflow: hidden;
+  padding: 32px 25px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e8ebf0;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(16, 33, 59, 0.035);
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+
+.employees-benefit-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d8b575,
+    #a67c3c,
+    transparent
+  );
+  transition: left 0.65s ease;
+}
+
+.employees-benefit-card::after {
+  content: "";
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  right: -75px;
+  bottom: -75px;
+  border: 1px solid rgba(196, 154, 85, 0.15);
+  border-radius: 50%;
+  transition: transform 0.6s ease;
+}
+
+.employees-benefit-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(196, 154, 85, 0.6);
+  box-shadow: 0 22px 45px rgba(16, 33, 59, 0.10);
+}
+
+.employees-benefit-card:hover::before {
+  left: 100%;
+}
+
+.employees-benefit-card:hover::after {
+  transform: scale(2.1);
+}
+
+.employees-benefit-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 23px;
+  color: #a67c3c;
+  background: linear-gradient(135deg, #f7f0e4, #eee2cd);
+  border-radius: 12px;
+  box-shadow: 0 7px 18px rgba(166, 124, 60, 0.10);
+  transition:
+    transform 0.45s ease,
+    background 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.employees-benefit-card:hover .employees-benefit-icon {
+  transform: translateY(-6px) rotate(-6deg);
+  background: #10213b;
+  color: #e3c58e;
+  box-shadow: 0 12px 25px rgba(16, 33, 59, 0.18);
+}
+
+.employees-benefit-card h3 {
+  margin: 0 0 12px;
+  color: #10213b;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+.employees-benefit-card:hover h3 {
+  color: #a67c3c;
+}
+
+.employees-benefit-card p {
+  margin: 0;
+  color: #7b8795;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   ENQUIRY SECTION
+========================================================= */
+
+.employees-enquiry-section {
+  position: relative;
+  overflow: hidden;
+  padding: 105px 0 115px;
+  background:
+    radial-gradient(
+      circle at 5% 20%,
+      rgba(216, 181, 117, 0.10),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(16, 33, 59, 0.055),
+      transparent 30%
+    ),
+    #f6f7fa;
+}
+
+.employees-enquiry-section::before {
+  content: "";
+  position: absolute;
+  top: -150px;
+  right: -120px;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(196, 154, 85, 0.16);
+  border-radius: 50%;
+  animation: employeesFloat 16s ease-in-out infinite alternate;
+}
+
+.employees-enquiry-section::after {
+  content: "";
+  position: absolute;
+  bottom: -170px;
+  left: -130px;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(196, 154, 85, 0.13);
+  border-radius: 50%;
+  animation: employeesFloat 18s ease-in-out infinite alternate-reverse;
+}
+
+.employees-enquiry-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.employees-enquiry-content {
+  padding-top: 20px;
+  animation: employeesFadeLeft 1s both;
+}
+
+.employees-enquiry-content h2 {
+  max-width: 480px;
+  margin: 0 0 22px;
+  color: #10213b;
+  font-size: clamp(29px, 3vw, 42px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.employees-enquiry-content h2::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 3px;
+  margin-top: 17px;
+  background: linear-gradient(90deg, #d8b575, transparent);
+  border-radius: 5px;
+}
+
+.employees-enquiry-content > p {
+  margin: 0;
+  color: #7b8795;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.employees-enquiry-points {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 38px;
+}
+
+.employees-enquiry-points > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 15px;
+  color: #536173;
+  font-size: 12px;
+  line-height: 1.7;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(232, 235, 240, 0.8);
+  border-radius: 8px;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.employees-enquiry-points > div:hover {
+  transform: translateX(7px);
+  border-color: rgba(196, 154, 85, 0.55);
+  box-shadow: 0 9px 22px rgba(16, 33, 59, 0.06);
+}
+
+.employees-enquiry-points svg {
+  flex-shrink: 0;
+  color: #a67c3c;
+  transition: transform 0.35s ease;
+}
+
+.employees-enquiry-points > div:hover svg {
+  transform: scale(1.18) rotate(-8deg);
+}
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.employees-form-card {
+  position: relative;
+  overflow: hidden;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e8ebf0;
+  border-radius: 12px;
+  box-shadow: 0 18px 50px rgba(16, 33, 59, 0.075);
+  animation: employeesFormEnter 1s 0.15s both;
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+
+.employees-form-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d8b575,
+    #a67c3c,
+    #d8b575,
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: employeesGoldLine 5s linear infinite;
+}
+
+.employees-form-card::after {
+  content: "";
+  position: absolute;
+  top: -95px;
+  right: -95px;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(196, 154, 85, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: employeesFloat 13s ease-in-out infinite alternate;
+}
+
+.employees-form-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(196, 154, 85, 0.45);
+  box-shadow: 0 25px 60px rgba(16, 33, 59, 0.11);
+}
+
+.employees-form-heading {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 30px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid #e8ebf0;
+}
+
+.employees-form-heading h2 {
+  margin: 0 0 10px;
+  color: #10213b;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.employees-form-heading p {
+  margin: 0;
+  color: #8792a0;
+  font-size: 11px;
+}
+
+/* =========================================================
+   FORM FIELDS
+========================================================= */
+
+.employees-form-field {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 21px;
+  animation: employeesFieldEnter 0.65s both;
+}
+
+.employees-form-field label {
+  color: #10213b;
+  font-size: 11px;
+  font-weight: 800;
+  transition: color 0.3s ease;
+}
+
+.employees-form-field:focus-within label {
+  color: #a67c3c;
+}
+
+.employees-input {
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 14px;
+  border: 1px solid #e3e7ed;
+  border-radius: 7px;
+  background: #fafbfc;
+  color: #b18a4c;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.employees-input:hover {
+  border-color: #c49a55;
+  background: #fffdf9;
+}
+
+.employees-input:focus-within {
+  border-color: #c49a55;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(196, 154, 85, 0.12);
+  transform: translateY(-2px);
+}
+
+.employees-input svg {
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.employees-input:focus-within svg {
+  transform: scale(1.15);
+}
+
+.employees-input input {
+  width: 100%;
+  height: 48px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #10213b;
+  font-size: 12px;
+}
+
+.employees-input input::placeholder {
+  color: #a3acb8;
+}
+
+.employees-form-field > input,
+.employees-form-field select,
+.employees-form-field textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e3e7ed;
+  border-radius: 7px;
+  outline: none;
+  background: #fafbfc;
+  color: #536173;
+  font-family: inherit;
+  font-size: 12px;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.employees-form-field > input,
+.employees-form-field select {
+  min-height: 50px;
+}
+
+.employees-form-field textarea {
+  min-height: 125px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.employees-form-field > input:hover,
+.employees-form-field select:hover,
+.employees-form-field textarea:hover {
+  border-color: #c49a55;
+}
+
+.employees-form-field > input:focus,
+.employees-form-field select:focus,
+.employees-form-field textarea:focus {
+  border-color: #c49a55;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(196, 154, 85, 0.11);
+  transform: translateY(-2px);
+}
+
+.employees-form-field textarea::placeholder {
+  color: #a3acb8;
+}
+
+.employees-two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+/* Resume upload field */
+
+.employees-form-field input[type="file"] {
+  position: relative;
+  cursor: pointer;
+  padding: 14px;
+  background: #faf7f0;
+  border: 1px dashed #c49a55;
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.employees-form-field input[type="file"]:hover {
+  background: #f6eddd;
+  border-color: #a67c3c;
+  box-shadow: 0 8px 22px rgba(166, 124, 60, 0.10);
+}
+
+.employees-form-field input[type="file"]::file-selector-button {
+  padding: 9px 14px;
+  margin-right: 12px;
+  color: #ffffff;
+  background: #10213b;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.employees-form-field input[type="file"]::file-selector-button:hover {
+  background: #a67c3c;
+}
+
+.employees-form-field small {
+  color: #8792a0;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   TWO COLUMN FORM
+========================================================= */
+
+.employees-two-columns .employees-form-field {
+  min-width: 0;
+}
+
+/* =========================================================
+   STATUS MESSAGES
+========================================================= */
+
+.employees-status {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  color: #8c6328;
+  background: #fcf5e8;
+  border-left: 3px solid #c49a55;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.7;
+  animation: employeesStatusIn 0.45s ease both;
+}
+
+.employees-status.success {
+  color: #176b3a;
+  background: #e7f7ed;
+  border: 1px solid #a9dfba;
+  border-left: 3px solid #3b9870;
+}
+
+.employees-status.error {
+  color: #a12626;
+  background: #fff0f0;
+  border: 1px solid #efb5b5;
+  border-left: 3px solid #c65b54;
+}
+
+/* =========================================================
+   SUBMIT BUTTON
+========================================================= */
+
+.employees-submit {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  width: 100%;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 20px;
+  color: #10213b;
+  background: linear-gradient(110deg, #d8b575, #e6c994);
+  border: 1px solid #d8b575;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(166, 124, 60, 0.16);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.employees-submit::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -110%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 0.7s ease;
+}
+
+.employees-submit:hover:not(:disabled) {
+  transform: translateY(-4px);
+  color: #ffffff;
+  background: #10213b;
+  border-color: #10213b;
+  box-shadow: 0 14px 30px rgba(16, 33, 59, 0.22);
+}
+
+.employees-submit:hover:not(:disabled)::before {
+  left: 145%;
+}
+
+.employees-submit:active:not(:disabled) {
+  transform: translateY(-1px) scale(0.99);
+}
+
+.employees-submit svg {
+  transition: transform 0.35s ease;
+}
+
+.employees-submit:hover svg {
+  transform: translateX(5px);
+}
+
+.employees-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.employees-privacy {
+  margin: 17px 0 0;
+  color: #929ba7;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =========================================================
+   RTL / ARABIC
+========================================================= */
+
+.for-employees-page main[dir="rtl"] {
+  text-align: right;
+}
+
+.for-employees-page main[dir="rtl"] .employees-enquiry-points > div {
+  flex-direction: row-reverse;
+}
+
+.for-employees-page main[dir="rtl"] .employees-status {
+  border-left: 0;
+  border-right: 3px solid #c49a55;
+}
+
+.for-employees-page.employees-arabic {
+  font-family: "Noto Sans Arabic", "Tahoma", sans-serif;
+}
+
+.for-employees-page.employees-arabic main {
+  text-align: right;
+}
+
+.for-employees-page.employees-arabic .employees-hero h1,
+.for-employees-page.employees-arabic .employees-hero p {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+.for-employees-page.employees-arabic .employees-eyebrow,
+.for-employees-page.employees-arabic .employees-section-eyebrow,
+.for-employees-page.employees-arabic .employees-section-heading > span {
+  letter-spacing: 0;
+}
+
+.for-employees-page.employees-arabic .employees-benefit-card,
+.for-employees-page.employees-arabic .employees-enquiry-content,
+.for-employees-page.employees-arabic .employees-form-heading,
+.for-employees-page.employees-arabic .employees-form-field {
+  text-align: right;
+}
+
+.for-employees-page.employees-arabic .employees-input {
+  flex-direction: row;
+}
+
+.for-employees-page.employees-arabic .employees-input input,
+.for-employees-page.employees-arabic .employees-form-field > input,
+.for-employees-page.employees-arabic .employees-form-field select,
+.for-employees-page.employees-arabic .employees-form-field textarea {
+  text-align: right;
+  direction: rtl;
+}
+
+.for-employees-page.employees-arabic .employees-input input[type="email"],
+.for-employees-page.employees-arabic .employees-input input[type="tel"] {
+  direction: ltr;
+  text-align: left;
+}
+
+.for-employees-page.employees-arabic .employees-status {
+  border-left: 0;
+  border-right: 3px solid #c49a55;
+}
+
+.for-employees-page.employees-arabic .employees-privacy {
+  text-align: center;
+}
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+html[data-theme="dark"] .for-employees-page {
+  background: #0b1524;
+  color: #f4f5f8;
+}
+
+html[data-theme="dark"] .employees-benefits {
+  background:
+    radial-gradient(circle at 5% 15%, rgba(216,181,117,.06), transparent 27%),
+    #0b1524;
+}
+
+html[data-theme="dark"] .employees-section-heading h2,
+html[data-theme="dark"] .employees-enquiry-content h2,
+html[data-theme="dark"] .employees-benefit-card h3,
+html[data-theme="dark"] .employees-form-heading h2,
+html[data-theme="dark"] .employees-form-field label {
+  color: #f4f5f8;
+}
+
+html[data-theme="dark"] .employees-section-heading p,
+html[data-theme="dark"] .employees-enquiry-content > p,
+html[data-theme="dark"] .employees-benefit-card p {
+  color: #a4afbd;
+}
+
+html[data-theme="dark"] .employees-benefit-card {
+  background: #111f32;
+  border-color: #26364a;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+html[data-theme="dark"] .employees-benefit-card:hover {
+  border-color: #b18a4c;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] .employees-benefit-icon {
+  background: #26364a;
+  color: #e1bc7b;
+}
+
+html[data-theme="dark"] .employees-benefit-card:hover .employees-benefit-icon {
+  background: #d8b575;
+  color: #10213b;
+}
+
+html[data-theme="dark"] .employees-enquiry-section {
+  background:
+    radial-gradient(circle at 5% 20%, rgba(216,181,117,.06), transparent 28%),
+    #0e1b2c;
+}
+
+html[data-theme="dark"] .employees-enquiry-points > div {
+  color: #b8c2d0;
+  background: #13243a;
+  border-color: #26364a;
+}
+
+html[data-theme="dark"] .employees-form-card {
+  background: #111f32;
+  border-color: #26364a;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .employees-form-heading {
+  border-color: #354359;
+}
+
+html[data-theme="dark"] .employees-input,
+html[data-theme="dark"] .employees-form-field > input,
+html[data-theme="dark"] .employees-form-field select,
+html[data-theme="dark"] .employees-form-field textarea {
+  background: #172a43;
+  border-color: #354359;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .employees-input input {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .employees-input:hover,
+html[data-theme="dark"] .employees-form-field > input:hover,
+html[data-theme="dark"] .employees-form-field select:hover,
+html[data-theme="dark"] .employees-form-field textarea:hover {
+  border-color: #c49a55;
+  background: #1b304b;
+}
+
+html[data-theme="dark"] .employees-input:focus-within,
+html[data-theme="dark"] .employees-form-field > input:focus,
+html[data-theme="dark"] .employees-form-field select:focus,
+html[data-theme="dark"] .employees-form-field textarea:focus {
+  background: #1b304b;
+  box-shadow: 0 0 0 4px rgba(216, 181, 117, 0.12);
+}
+
+html[data-theme="dark"] .employees-form-field input[type="file"] {
+  background: #1b304b;
+  border-color: #9f814f;
+}
+
+html[data-theme="dark"] .employees-form-field input[type="file"]::file-selector-button {
+  background: #d8b575;
+  color: #10213b;
+}
+
+html[data-theme="dark"] .employees-form-heading p,
+html[data-theme="dark"] .employees-form-field small,
+html[data-theme="dark"] .employees-privacy {
+  color: #9baabd;
+}
+
+html[data-theme="dark"] .employees-status {
+  background: #332b1e;
+  color: #e8c58a;
+}
+
+html[data-theme="dark"] .employees-status.success {
+  background: #173328;
+  color: #a8e0c1;
+}
+
+html[data-theme="dark"] .employees-status.error {
+  background: #3a2425;
+  color: #f0b4ae;
+}
+
+/* =========================================================
+   ANIMATION KEYFRAMES
+========================================================= */
+
+@keyframes employeesFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes employeesFadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes employeesFormEnter {
+  from {
+    opacity: 0;
+    transform: translateY(35px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes employeesFieldEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes employeesHeroImage {
+  from {
+    background-position: 45% 45%;
+  }
+  to {
+    background-position: 55% 55%;
+  }
+}
+
+@keyframes employeesOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes employeesFloat {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(30px, -25px, 0);
+  }
+}
+
+@keyframes employeesLine {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes employeesGoldLine {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes employeesStatusIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+  .employees-benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .employees-enquiry-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .employees-enquiry-content {
+    max-width: 750px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .employees-container {
+    width: calc(100% - 38px);
+  }
+
+  .employees-hero {
+    padding: 75px 0;
+    background-position: center;
+  }
+
+  .employees-hero h1 {
+    font-size: 35px;
+  }
+
+  .employees-hero p {
+    font-size: 12px;
+  }
+
+  .employees-benefits {
+    padding: 70px 0;
+  }
+
+  .employees-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .employees-benefit-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .employees-benefit-card {
+    padding: 26px 22px;
+  }
+
+  .employees-enquiry-section {
+    padding: 70px 0 80px;
+  }
+
+  .employees-enquiry-layout {
+    gap: 35px;
+  }
+
+  .employees-form-card {
+    padding: 26px 18px;
+  }
+
+  .employees-two-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .employees-form-heading h2 {
+    font-size: 21px;
+  }
+
+  .employees-form-card:hover {
+    transform: none;
+  }
+
+  .employees-benefit-card:hover {
+    transform: translateY(-4px);
+  }
+
+  .employees-hero::before,
+  .employees-hero::after {
+    opacity: 0.5;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .for-employees-page *,
+  .for-employees-page *::before,
+  .for-employees-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================
+   PUBLIC EMPLOYEE FORM
+   SEARCHABLE COUNTRY DROPDOWN
+========================================= */
+
+.employees-country-field {
+  position: relative;
+  z-index: 30;
+}
+
+.employees-country-picker {
+  position: relative;
+  width: 100%;
+}
+
+.employees-country-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  color: #344158;
+  background: #fafbfc;
+  border: 1px solid #e3e7ed;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.25s ease;
+}
+
+.employees-country-trigger:hover,
+.employees-country-trigger:focus {
+  border-color: #c49a55;
+  outline: none;
+}
+
+.employees-country-selected {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 10px;
+}
+
+.employees-country-flag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 26px;
+  min-width: 26px;
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", sans-serif;
+  font-size: 21px;
+  line-height: 1;
+}
+
+.employees-country-arrow {
+  display: flex;
+  align-items: center;
+  color: #b18b49;
+  transition: transform 0.2s ease;
+}
+
+.employees-country-arrow.open {
+  transform: rotate(180deg);
+}
+
+/* Dropdown panel */
+
+.employees-country-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 4000;
+  width: 100%;
+  padding: 8px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #dfd3bd;
+  border-radius: 9px;
+  box-shadow: 0 12px 32px rgba(20, 35, 55, 0.14);
+}
+
+/* Search */
+
+.employees-country-search-wrap {
+  padding: 3px 3px 9px;
+}
+
+.employees-country-search {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  color: #344158;
+  background: #ffffff;
+  border: 1px solid #dfe5ed;
+  border-radius: 7px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.employees-country-search:focus {
+  border-color: #bd9658;
+  box-shadow: 0 0 0 3px rgba(189, 150, 88, 0.12);
+}
+
+/* Options */
+
+.employees-country-options {
+  max-height: 255px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #b9a27b #f5f2eb;
+}
+
+.employees-country-option {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 43px;
+  padding: 9px 11px;
+  gap: 10px;
+  color: #344158;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.employees-country-option:hover,
+.employees-country-option.selected {
+  background: #f5efe3;
+}
+
+.employees-country-option.selected {
+  box-shadow: inset 3px 0 #c3a15e;
+}
+
+.employees-country-empty {
+  padding: 18px 10px;
+  color: #8993a3;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* =========================================
+   INTERNATIONAL PHONE INPUT
+========================================= */
+
+.employees-phone-field {
+  position: relative;
+  z-index: 20;
+}
+
+.employees-phone-field .react-tel-input {
+  width: 100%;
+  font-family: inherit;
+}
+
+.employees-phone-field .react-tel-input .form-control {
+  width: 100% !important;
+  height: 48px;
+  padding-left: 58px;
+  color: #344158;
+  background: #fafbfc;
+  border: 1px solid #e3e7ed;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 12px;
+  transition: border-color 0.25s ease;
+}
+
+.employees-phone-field .react-tel-input .form-control:focus {
+  border-color: #c49a55;
+  box-shadow: none;
+}
+
+.employees-phone-field .react-tel-input .flag-dropdown {
+  background: #fafbfc;
+  border: 1px solid #e3e7ed;
+  border-radius: 3px 0 0 3px;
+}
+
+.employees-phone-field .react-tel-input .flag-dropdown.open,
+.employees-phone-field .react-tel-input .flag-dropdown:hover {
+  background: #f5efe3;
+  border-color: #c49a55;
+}
+
+.employees-phone-field .react-tel-input .selected-flag {
+  width: 50px;
+  padding-left: 13px;
+  background: transparent;
+  border-radius: 3px 0 0 3px;
+}
+
+.employees-phone-field .react-tel-input .selected-flag:hover {
+  background: transparent;
+}
+
+.employees-phone-field .react-tel-input .country-list {
+  z-index: 5000;
+  max-height: 250px;
+  margin-top: 5px;
+  border: 1px solid #e3d8c2;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(24, 38, 57, 0.14);
+  font-size: 12px;
+}
+
+.employees-phone-field .react-tel-input .country-list .country {
+  padding: 9px 11px;
+}
+
+.employees-phone-field .react-tel-input .country-list .country:hover,
+.employees-phone-field .react-tel-input .country-list .country.highlight {
+  background: #f5efe3;
+}
+
+.employees-phone-field .react-tel-input .country-list .search {
+  padding: 9px;
+  background: #ffffff;
+}
+
+.employees-phone-field .react-tel-input .country-list .search-box {
+  width: calc(100% - 10px);
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #dfe5ed;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.employees-phone-field > small,
+.employees-resume-field > small {
+  color: #929ba7;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Resume */
+
+.employees-resume-field > input[type="file"] {
+  min-height: 48px;
+  padding: 10px;
+  background: #faf8f2;
+  border: 1px dashed #c7aa75;
+  border-radius: 6px;
+}
+
+/* Dropdown visibility */
+
+.employees-form-card,
+.employees-form-card form {
+  overflow: visible;
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+html[data-theme="dark"] .employees-country-trigger,
+html[data-theme="dark"] .employees-country-menu,
+html[data-theme="dark"] .employees-country-search {
+  color: #edf2f9;
+  background: #172a43;
+  border-color: #40536b;
+}
+
+html[data-theme="dark"] .employees-country-option {
+  color: #edf2f9;
+}
+
+html[data-theme="dark"] .employees-country-option:hover,
+html[data-theme="dark"] .employees-country-option.selected {
+  background: #263a52;
+}
+
+html[data-theme="dark"] .employees-phone-field .react-tel-input .form-control,
+html[data-theme="dark"] .employees-phone-field .react-tel-input .flag-dropdown {
+  color: #edf2f9;
+  background: #172a43;
+  border-color: #40536b;
+}
+
+html[data-theme="dark"] .employees-phone-field .react-tel-input .country-list {
+  color: #edf2f9;
+  background: #172a43;
+}
+
+html[data-theme="dark"] .employees-phone-field .react-tel-input .country-list .country {
+  color: #edf2f9;
+}
+
+html[data-theme="dark"] .employees-phone-field .react-tel-input .country-list .country:hover,
+html[data-theme="dark"] .employees-phone-field .react-tel-input .country-list .country.highlight {
+  background: #263a52;
+}
+
+html[data-theme="dark"] .employees-phone-field .react-tel-input .country-list .search {
+  background: #172a43;
+}
+
+html[data-theme="dark"] .employees-phone-field .react-tel-input .country-list .search-box {
+  color: #edf2f9;
+  background: #101e32;
+  border-color: #40536b;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .employees-country-menu {
+    max-width: 100%;
+  }
+
+  .employees-country-options {
+    max-height: 220px;
+  }
+}

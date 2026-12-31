@@ -1,0 +1,1097 @@
+/* =========================================
+   HADI SERVICE PAGE THEME
+========================================= */
+
+:root,
+html[data-theme="light"] {
+  --service-bg: #f4f5f7;
+  --service-surface: #ffffff;
+  --service-card: #ffffff;
+  --service-text: #172438;
+  --service-muted: #647184;
+  --service-border: #dce1e8;
+  --service-input-bg: #ffffff;
+  --service-input-text: #172438;
+  --service-placeholder: #8994a3;
+  --service-gold: #b99a58;
+}
+
+html[data-theme="dark"] {
+  --service-bg: #0d1b2a;
+  --service-surface: #14283e;
+  --service-card: #162d46;
+  --service-text: #f5f6fa;
+  --service-muted: #aab9ca;
+  --service-border: #344a60;
+  --service-input-bg: #203b55;
+  --service-input-text: #ffffff;
+  --service-placeholder: #aab9ca;
+  --service-gold: #c5a45e;
+}
+/* LIGHT THEME */
+:root,
+html[data-theme="light"] {
+  --service-bg: #f5f6f8;
+  --service-card: #ffffff;
+  --service-text: #172438;
+  --service-muted: #647184;
+  --service-border: #dce1e8;
+  --service-input: #ffffff;
+  --service-input-text: #172438;
+  --service-accent: #b99a58;
+}
+
+/* DARK THEME */
+html[data-theme="dark"] {
+  --service-bg: #0d1b2a;
+  --service-card: #152b43;
+  --service-text: #f5f6fa;
+  --service-muted: #aab9ca;
+  --service-border: #34485e;
+  --service-input: #203b55;
+  --service-input-text: #ffffff;
+  --service-accent: #c5a45e;
+}
+/* =====================================================
+   HADI HR CONSULTANCY
+   UAE VISIT VISA - NAVY & GOLD PREMIUM DESIGN
+===================================================== */
+
+.uae-visit-page {
+  --uv-bg: #0d1b2b;
+  --uv-panel: #152a42;
+  --uv-panel-light: #1c354f;
+  --uv-gold: #c5a45e;
+  --uv-white: #f5f5f3;
+  --uv-muted: #aab9ca;
+
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--uv-bg);
+  color: var(--uv-white);
+  box-sizing: border-box;
+}
+
+.uae-visit-page *,
+.uae-visit-page *::before,
+.uae-visit-page *::after {
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   MAIN LAYOUT
+===================================================== */
+
+.uae-visit-main {
+  width: 100%;
+  padding: 32px 0 75px;
+  background:
+    radial-gradient(
+      circle at 8% 10%,
+      rgba(197, 164, 94, 0.055),
+      transparent 30%
+    ),
+    var(--uv-bg);
+}
+
+.uae-visit-container {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.uae-visit-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.45fr)
+    minmax(350px, 0.95fr);
+  align-items: start;
+  gap: 35px;
+}
+
+.uae-visit-left {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  min-width: 0;
+}
+
+/* =====================================================
+   INTRO / TITLE
+===================================================== */
+
+.uae-visit-intro {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.uae-visit-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+  color: var(--uv-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.uae-visit-intro h1 {
+  margin: 0 0 17px;
+  max-width: 850px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.uae-visit-intro p {
+  max-width: 850px;
+  margin: 0;
+  color: #c5d0dc;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =====================================================
+   SECTION HEADINGS
+===================================================== */
+
+.uae-visit-section {
+  min-width: 0;
+}
+
+.uae-visit-section > h2 {
+  margin: 0 0 17px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* =====================================================
+   VISA ROUTES
+===================================================== */
+
+.uae-visit-routes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.uae-visit-route {
+  position: relative;
+  padding: 17px 19px;
+  overflow: hidden;
+  background: var(--uv-panel);
+  border: 1px solid rgba(151, 173, 195, 0.2);
+  border-radius: 12px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.uae-visit-route::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  background: var(--uv-gold);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.uae-visit-route:hover {
+  transform: translateX(4px);
+  border-color: rgba(197, 164, 94, 0.55);
+  background: var(--uv-panel-light);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+}
+
+.uae-visit-route:hover::before {
+  opacity: 1;
+}
+
+.uae-visit-route h3 {
+  margin: 0 0 7px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.uae-visit-route p {
+  margin: 0;
+  color: var(--uv-muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* =====================================================
+   CONTENT CARDS
+===================================================== */
+
+.uae-visit-card {
+  position: relative;
+  padding: 25px 27px;
+  overflow: hidden;
+  background: var(--uv-panel);
+  border: 1px solid rgba(151, 173, 195, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.uae-visit-card:hover {
+  border-color: rgba(197, 164, 94, 0.45);
+  transform: translateY(-2px);
+}
+
+.uae-visit-card > h2 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.uae-visit-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 0;
+  padding: 0 0 0 22px;
+}
+
+.uae-visit-card li {
+  padding-left: 3px;
+  color: #dce5ee;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.uae-visit-card li::marker {
+  color: var(--uv-gold);
+}
+
+/* GOLD ACCENT CARD */
+
+.uae-visit-gold-card {
+  border-color: rgba(197, 164, 94, 0.4);
+}
+
+.uae-visit-note {
+  margin: 20px 0 0;
+  padding: 14px 16px;
+  background: rgba(197, 164, 94, 0.08);
+  border-left: 3px solid var(--uv-gold);
+  border-radius: 5px;
+  color: var(--uv-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =====================================================
+   APPLICATION PROCESS
+===================================================== */
+
+.uae-visit-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.uae-visit-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.uae-visit-step-number {
+  display: flex;
+  flex: 0 0 37px;
+  width: 37px;
+  height: 37px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(197, 164, 94, 0.6);
+  border-radius: 50%;
+  background: #0d1b2b;
+  color: var(--uv-gold);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.uae-visit-step-content {
+  min-width: 0;
+}
+
+.uae-visit-step h3 {
+  margin: 2px 0 5px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.uae-visit-step p {
+  margin: 0;
+  color: var(--uv-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =====================================================
+   FAQ
+===================================================== */
+
+.uae-visit-faq-list {
+  border-top: 1px solid rgba(180, 194, 208, 0.2);
+}
+
+.uae-visit-faq {
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(180, 194, 208, 0.2);
+}
+
+.uae-visit-faq h3 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.uae-visit-faq p {
+  margin: 0;
+  color: var(--uv-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.uae-visit-disclaimer {
+  margin: 20px 0 0;
+  color: #9baec0;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =====================================================
+   RIGHT ENQUIRY FORM
+===================================================== */
+
+.uae-visit-form-card {
+  position: sticky;
+  top: 105px;
+  min-width: 0;
+  padding: 30px;
+  background: linear-gradient(145deg, #172c45, #12253b);
+  border: 1px solid rgba(197, 164, 94, 0.3);
+  border-radius: 17px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
+}
+
+.uae-visit-form-card .service-enquiry-card {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.uae-visit-form-card .service-enquiry-heading {
+  margin-bottom: 25px;
+}
+
+.uae-visit-form-card .service-enquiry-kicker {
+  color: var(--uv-gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.uae-visit-form-card .service-enquiry-heading h2 {
+  margin: 12px 0;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+.uae-visit-form-card .service-enquiry-heading p {
+  color: #aebdce;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.uae-visit-form-card .service-form-field {
+  margin-bottom: 18px;
+}
+
+.uae-visit-form-card .service-form-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #e9eef4;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uae-visit-form-card .service-form-field input,
+.uae-visit-form-card .service-form-field select,
+.uae-visit-form-card .service-form-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  color: #fff;
+  background: #203a55;
+  border: 1px solid #3b536b;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.uae-visit-form-card .service-form-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.uae-visit-form-card .service-form-field input::placeholder,
+.uae-visit-form-card .service-form-field textarea::placeholder {
+  color: #9aabbd;
+}
+
+.uae-visit-form-card .service-form-field input:focus,
+.uae-visit-form-card .service-form-field select:focus,
+.uae-visit-form-card .service-form-field textarea:focus {
+  border-color: var(--uv-gold);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(197, 164, 94, 0.12);
+}
+
+/* DROPDOWN OPTIONS */
+
+.uae-visit-form-card .service-form-field select option {
+  color: #fff;
+  background: #172c45;
+}
+
+/* SUBMIT BUTTON */
+
+.uae-visit-form-card .service-form-submit {
+  width: 100%;
+  min-height: 49px;
+  color: #142238;
+  background: linear-gradient(135deg, #d7b66f, #b9954e);
+  border: 0;
+  border-radius: 9px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.uae-visit-form-card .service-form-submit:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+/* =====================================================
+   PHONE INPUT
+===================================================== */
+
+.uae-visit-form-card .react-tel-input {
+  width: 100%;
+}
+
+.uae-visit-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 48px;
+  color: #fff;
+  background: #203a55;
+  border: 1px solid #3b536b;
+  border-radius: 9px;
+}
+
+.uae-visit-form-card .react-tel-input .form-control:focus {
+  border-color: var(--uv-gold);
+  box-shadow: 0 0 0 3px rgba(197, 164, 94, 0.12);
+}
+
+.uae-visit-form-card .react-tel-input .flag-dropdown,
+.uae-visit-form-card .react-tel-input .selected-flag {
+  background: #203a55 !important;
+  border-color: #3b536b !important;
+  border-radius: 9px 0 0 9px;
+}
+
+.uae-visit-form-card .react-tel-input .selected-flag:hover {
+  background: #294661 !important;
+}
+
+.uae-visit-form-card .react-tel-input .country-list {
+  background: #172c45;
+  color: #fff;
+  border: 1px solid #3b536b;
+}
+
+.uae-visit-form-card .react-tel-input .country-list .country:hover,
+.uae-visit-form-card .react-tel-input .country-list .country.highlight {
+  background: #294661;
+}
+
+/* =====================================================
+   WHATSAPP CONTACT
+===================================================== */
+
+.uae-visit-whatsapp {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(180, 194, 208, 0.2);
+}
+
+.uae-visit-whatsapp > h3 {
+  margin: 0 0 16px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.uae-visit-whatsapp-group {
+  margin-bottom: 18px;
+}
+
+.uae-visit-whatsapp-group h4 {
+  margin: 0 0 10px;
+  color: var(--uv-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.uae-visit-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  color: #e6edf4;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.uae-visit-whatsapp-group a svg {
+  flex-shrink: 0;
+  color: #25d366;
+}
+
+.uae-visit-whatsapp-group a:hover {
+  color: var(--uv-gold);
+}
+
+/* =====================================================
+   ARABIC / RTL
+===================================================== */
+
+.uae-visit-page[dir="rtl"] .uae-visit-card ul {
+  padding: 0 22px 0 0;
+}
+
+.uae-visit-page[dir="rtl"] .uae-visit-card li {
+  padding: 0 3px 0 0;
+}
+
+.uae-visit-page[dir="rtl"] .uae-visit-note {
+  border-left: 0;
+  border-right: 3px solid var(--uv-gold);
+}
+
+.uae-visit-page[dir="rtl"] .uae-visit-route::before {
+  left: auto;
+  right: 0;
+}
+
+.uae-visit-page[dir="rtl"] .uae-visit-whatsapp-group a {
+  flex-direction: row;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 950px) {
+  .uae-visit-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .uae-visit-form-card {
+    position: relative;
+    top: auto;
+    width: 100%;
+  }
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+  .uae-visit-container {
+    width: calc(100% - 32px);
+  }
+
+  .uae-visit-main {
+    padding: 27px 0 45px;
+  }
+
+  .uae-visit-intro h1 {
+    font-size: 34px;
+  }
+
+  .uae-visit-intro p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .uae-visit-section > h2 {
+    font-size: 21px;
+  }
+
+  .uae-visit-route {
+    padding: 15px;
+  }
+
+  .uae-visit-card {
+    padding: 21px 18px;
+  }
+
+  .uae-visit-card > h2 {
+    font-size: 21px;
+  }
+
+  .uae-visit-form-card {
+    padding: 22px 17px;
+  }
+
+  .uae-visit-form-card .service-enquiry-heading h2 {
+    font-size: 22px;
+  }
+
+  .uae-visit-step {
+    gap: 11px;
+  }
+}
+
+/* =====================================================
+   REDUCE MOTION ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .uae-visit-page *,
+  .uae-visit-page *::before,
+  .uae-visit-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================================
+   UAE VISIT VISA - COMPLETE THEME SUPPORT
+   Light and Dark mode
+===================================================== */
+
+/* LIGHT THEME */
+html[data-theme="light"] .uae-visit-page {
+  --uv-bg: #f4f5f7;
+  --uv-panel: #ffffff;
+  --uv-panel-light: #f8f5ee;
+  --uv-gold: #ae914f;
+  --uv-white: #172438;
+  --uv-muted: #647184;
+
+  background: var(--uv-bg);
+  color: var(--uv-white);
+}
+
+html[data-theme="light"] .uae-visit-main {
+  background:
+    radial-gradient(circle at 8% 10%, rgba(185, 154, 88, 0.07), transparent 30%),
+    var(--uv-bg);
+}
+
+html[data-theme="light"] .uae-visit-intro h1,
+html[data-theme="light"] .uae-visit-section > h2,
+html[data-theme="light"] .uae-visit-card > h2,
+html[data-theme="light"] .uae-visit-route h3,
+html[data-theme="light"] .uae-visit-step h3,
+html[data-theme="light"] .uae-visit-faq h3,
+html[data-theme="light"] .uae-visit-whatsapp > h3 {
+  color: #172438;
+}
+
+html[data-theme="light"] .uae-visit-intro p,
+html[data-theme="light"] .uae-visit-card li,
+html[data-theme="light"] .uae-visit-whatsapp-group a {
+  color: #35445a;
+}
+
+html[data-theme="light"] .uae-visit-route,
+html[data-theme="light"] .uae-visit-card {
+  background: #ffffff;
+  border-color: #dce1e8;
+  box-shadow: 0 8px 25px rgba(25, 38, 55, 0.045);
+}
+
+html[data-theme="light"] .uae-visit-route:hover {
+  background: #fbf9f3;
+  border-color: #c5a45e;
+}
+
+html[data-theme="light"] .uae-visit-form-card {
+  background: #ffffff;
+  border: 1px solid #dce1e8;
+  box-shadow: 0 15px 40px rgba(25, 38, 55, 0.07);
+}
+
+html[data-theme="light"] .uae-visit-form-card .service-enquiry-heading h2,
+html[data-theme="light"] .uae-visit-form-card .service-form-field label {
+  color: #172438;
+}
+
+html[data-theme="light"] .uae-visit-form-card .service-enquiry-heading p {
+  color: #647184;
+}
+
+html[data-theme="light"] .uae-visit-form-card .service-form-field input,
+html[data-theme="light"] .uae-visit-form-card .service-form-field select,
+html[data-theme="light"] .uae-visit-form-card .service-form-field textarea {
+  color: #172438;
+  background: #ffffff;
+  border-color: #d6dce4;
+}
+
+html[data-theme="light"] .uae-visit-form-card .service-form-field input::placeholder,
+html[data-theme="light"] .uae-visit-form-card .service-form-field textarea::placeholder {
+  color: #8994a3;
+}
+
+html[data-theme="light"] .uae-visit-form-card .service-form-field select option {
+  color: #172438;
+  background: #ffffff;
+}
+
+html[data-theme="light"] .uae-visit-form-card .react-tel-input .form-control {
+  color: #172438;
+  background: #ffffff;
+  border-color: #d6dce4;
+}
+
+html[data-theme="light"] .uae-visit-form-card .react-tel-input .flag-dropdown,
+html[data-theme="light"] .uae-visit-form-card .react-tel-input .selected-flag {
+  background: #ffffff !important;
+  border-color: #d6dce4 !important;
+}
+
+html[data-theme="light"] .uae-visit-form-card .react-tel-input .selected-flag:hover {
+  background: #f5f6f8 !important;
+}
+
+html[data-theme="light"] .uae-visit-form-card .react-tel-input .country-list {
+  color: #172438;
+  background: #ffffff;
+  border-color: #d6dce4;
+}
+
+html[data-theme="light"] .uae-visit-form-card .react-tel-input .country-list .country:hover,
+html[data-theme="light"] .uae-visit-form-card .react-tel-input .country-list .country.highlight {
+  background: #f1f3f6;
+}
+
+html[data-theme="light"] .uae-visit-step-number {
+  background: #f8f5ee;
+}
+
+html[data-theme="light"] .uae-visit-disclaimer {
+  color: #718096;
+}
+
+html[data-theme="light"] .uae-visit-note {
+  color: #647184;
+  background: #faf7ef;
+}
+
+html[data-theme="light"] .uae-visit-whatsapp-group h4 {
+  color: #ae914f;
+}
+
+
+/* DARK THEME */
+html[data-theme="dark"] .uae-visit-page {
+  --uv-bg: #0d1b2b;
+  --uv-panel: #152a42;
+  --uv-panel-light: #1c354f;
+  --uv-gold: #c5a45e;
+  --uv-white: #f5f5f3;
+  --uv-muted: #aab9ca;
+
+  background: var(--uv-bg);
+  color: var(--uv-white);
+}
+
+html[data-theme="dark"] .uae-visit-main {
+  background:
+    radial-gradient(circle at 8% 10%, rgba(197, 164, 94, 0.055), transparent 30%),
+    var(--uv-bg);
+}
+
+html[data-theme="dark"] .uae-visit-form-card {
+  background: linear-gradient(145deg, #172c45, #12253b);
+}
+
+html[data-theme="dark"] .uae-visit-form-card .service-form-field input,
+html[data-theme="dark"] .uae-visit-form-card .service-form-field select,
+html[data-theme="dark"] .uae-visit-form-card .service-form-field textarea,
+html[data-theme="dark"] .uae-visit-form-card .react-tel-input .form-control {
+  color: #ffffff;
+  background: #203a55;
+  border-color: #3b536b;
+}
+
+html[data-theme="dark"] .uae-visit-form-card .react-tel-input .flag-dropdown,
+html[data-theme="dark"] .uae-visit-form-card .react-tel-input .selected-flag {
+  background: #203a55 !important;
+  border-color: #3b536b !important;
+}
+/* =========================================
+   UAE VISIT VISA - COMPACT FORM SPACING
+========================================= */
+
+/* Reduce space between all form fields */
+.uae-visit-form-card .service-form-field {
+  margin-top: 0 !important;
+  margin-bottom: 11px !important;
+  padding: 0 !important;
+}
+
+/* Reduce label-to-input spacing */
+.uae-visit-form-card .service-form-field label {
+  display: block;
+  margin-top: 0 !important;
+  margin-bottom: 6px !important;
+  line-height: 1.4;
+}
+
+/* Remove unwanted input margins */
+.uae-visit-form-card .service-form-field input,
+.uae-visit-form-card .service-form-field select,
+.uae-visit-form-card .service-form-field textarea {
+  margin: 0 !important;
+}
+
+/* Phone hint spacing */
+.uae-visit-form-card .service-form-field small {
+  display: block;
+  margin-top: 5px !important;
+  line-height: 1.4;
+}
+
+/* Form heading spacing */
+.uae-visit-form-card .service-enquiry-heading {
+  margin-bottom: 18px !important;
+}
+
+/* Keep form elements consistently aligned */
+.uae-visit-form-card .service-enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 0 !important;
+}
+/* =========================================
+   PHONE INPUT - LIGHT THEME
+========================================= */
+
+html[data-theme="light"] .service-enquiry-card .react-tel-input .form-control,
+body[data-theme="light"] .service-enquiry-card .react-tel-input .form-control,
+html:not([data-theme="dark"]) .service-enquiry-card .react-tel-input .form-control {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #172b43 !important;
+  border: 1px solid #d8dfe5 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .service-enquiry-card .react-tel-input .flag-dropdown,
+body[data-theme="light"] .service-enquiry-card .react-tel-input .flag-dropdown,
+html:not([data-theme="dark"]) .service-enquiry-card .react-tel-input .flag-dropdown {
+  background: #ffffff !important;
+  border: 1px solid #d8dfe5 !important;
+}
+
+html[data-theme="light"] .service-enquiry-card .react-tel-input .selected-flag,
+body[data-theme="light"] .service-enquiry-card .react-tel-input .selected-flag,
+html:not([data-theme="dark"]) .service-enquiry-card .react-tel-input .selected-flag {
+  background: #ffffff !important;
+}
+
+html[data-theme="light"] .service-enquiry-card .react-tel-input .form-control:focus,
+body[data-theme="light"] .service-enquiry-card .react-tel-input .form-control:focus {
+  background: #ffffff !important;
+  border-color: #c5a45c !important;
+  color: #172b43 !important;
+  box-shadow: 0 0 0 3px rgba(197, 164, 92, 0.12) !important;
+}
+/* =========================================
+   PHONE INPUT - DARK THEME
+========================================= */
+
+html[data-theme="dark"] .service-enquiry-card .react-tel-input .form-control,
+body[data-theme="dark"] .service-enquiry-card .react-tel-input .form-control {
+  background: #1c344d !important;
+  background-color: #1c344d !important;
+  color: #ffffff !important;
+  border: 1px solid #38516a !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .react-tel-input .flag-dropdown,
+body[data-theme="dark"] .service-enquiry-card .react-tel-input .flag-dropdown {
+  background: #1c344d !important;
+  border-color: #38516a !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .react-tel-input .selected-flag,
+body[data-theme="dark"] .service-enquiry-card .react-tel-input .selected-flag {
+  background: #1c344d !important;
+}
+
+html[data-theme="dark"] .service-enquiry-card .react-tel-input .form-control:focus {
+  border-color: #c5a45c !important;
+  background: #1c344d !important;
+  color: #ffffff !important;
+}
+/* =========================================
+   PHONE COUNTRY DROPDOWN - LIGHT THEME
+========================================= */
+
+html[data-theme="light"] .react-tel-input .country-list,
+body[data-theme="light"] .react-tel-input .country-list {
+  background: #ffffff !important;
+  color: #172b43 !important;
+  border: 1px solid #dce2e8 !important;
+  box-shadow: 0 8px 24px rgba(20, 35, 55, 0.12) !important;
+}
+
+/* Country names */
+html[data-theme="light"] .react-tel-input .country-list .country,
+body[data-theme="light"] .react-tel-input .country-list .country {
+  background: #ffffff !important;
+  color: #172b43 !important;
+}
+
+/* Hover */
+html[data-theme="light"] .react-tel-input .country-list .country:hover,
+body[data-theme="light"] .react-tel-input .country-list .country:hover {
+  background: #f3f5f7 !important;
+}
+
+/* Selected country */
+html[data-theme="light"] .react-tel-input .country-list .country.highlight,
+body[data-theme="light"] .react-tel-input .country-list .country.highlight {
+  background: #f3eee2 !important;
+  color: #172b43 !important;
+}
+
+/* Country dial code */
+html[data-theme="light"] .react-tel-input .country-list .dial-code,
+body[data-theme="light"] .react-tel-input .country-list .dial-code {
+  color: #788493 !important;
+}
+
+/* Search box */
+html[data-theme="light"] .react-tel-input .country-list .search {
+  background: #ffffff !important;
+}
+
+html[data-theme="light"] .react-tel-input .country-list .search-box {
+  background: #ffffff !important;
+  color: #172b43 !important;
+  border: 1px solid #dce2e8 !important;
+}
+/* =========================================
+   PHONE COUNTRY DROPDOWN - DARK THEME
+========================================= */
+
+html[data-theme="dark"] .react-tel-input .country-list,
+body[data-theme="dark"] .react-tel-input .country-list {
+  background: #142a41 !important;
+  color: #ffffff !important;
+  border-color: #38516a !important;
+}
+
+html[data-theme="dark"] .react-tel-input .country-list .country {
+  background: #142a41 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .react-tel-input .country-list .country:hover,
+html[data-theme="dark"] .react-tel-input .country-list .country.highlight {
+  background: #29445e !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .react-tel-input .country-list .dial-code {
+  color: #aebdca !important;
+}
+
+html[data-theme="dark"] .react-tel-input .country-list .search {
+  background: #142a41 !important;
+}
+
+html[data-theme="dark"] .react-tel-input .country-list .search-box {
+  background: #1c344d !important;
+  color: #ffffff !important;
+  border-color: #38516a !important;
+}
+/* =========================================
+   COUNTRY SELECT - COMPACT & READABLE
+========================================= */
+
+/* Main country select */
+.uae-visit-page select {
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  height: 48px !important;
+  padding: 0 14px !important;
+  line-height: normal !important;
+}
+
+/* Country dropdown options */
+.uae-visit-page select option {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.3 !important;
+  padding: 5px 10px !important;
+  height: 30px !important;
+}
+
+/* Improve country field readability */
+.uae-visit-page .service-form-field select {
+  min-height: 48px !important;
+  color: #172b43;
+}
+
+/* Country label */
+.uae-visit-page .service-form-field label {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  margin-bottom: 7px !important;
+}

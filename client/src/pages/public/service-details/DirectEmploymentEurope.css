@@ -1,0 +1,798 @@
+
+/* =========================================================
+   DIRECT EMPLOYMENT IN EUROPE
+   Professional European corporate theme
+========================================================= */
+
+.direct-europe-page {
+  --europe-navy: #14243d;
+  --europe-navy-light: #203653;
+  --europe-gold: #c6a15b;
+  --europe-gold-light: #e5d2a7;
+  --europe-text: #26364b;
+  --europe-muted: #68778a;
+  --europe-bg: #f4f5f7;
+  --europe-white: #ffffff;
+  --europe-border: #dfe3e9;
+
+  width: 100%;
+  min-height: 100vh;
+  padding: 8px 0 70px;
+  background: var(--europe-bg);
+  color: var(--europe-text);
+  font-family: inherit;
+}
+
+.direct-europe-layout {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(390px, 0.9fr);
+  align-items: start;
+  gap: 34px;
+}
+
+.direct-europe-content {
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.direct-europe-intro {
+  margin-bottom: 30px;
+}
+
+.direct-europe-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #9b7538;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.direct-europe-intro h1 {
+  margin: 0 0 16px;
+  color: var(--europe-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3vw, 43px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.direct-europe-intro > p {
+  max-width: 850px;
+  margin: 0;
+  color: var(--europe-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.direct-europe-image {
+  width: 100%;
+  height: 260px;
+  margin-top: 24px;
+  overflow: hidden;
+  border: 1px solid var(--europe-border);
+  border-radius: 14px;
+  background: #e9edf2;
+}
+
+.direct-europe-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Content sections */
+
+.direct-europe-section {
+  margin-top: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--europe-border);
+}
+
+.direct-europe-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.direct-europe-section-icon {
+  display: flex;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e4d5b5;
+  border-radius: 10px;
+  background: #f7f0e2;
+  color: #a47d3d;
+}
+
+.direct-europe-section-heading h2 {
+  margin: 0;
+  color: var(--europe-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+/* Assistance */
+
+.direct-europe-assistance-list {
+  display: grid;
+  gap: 12px;
+}
+
+.direct-europe-assistance-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.direct-europe-small-icon {
+  display: flex;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #e9edf3;
+  color: var(--europe-navy-light);
+}
+
+.direct-europe-assistance-item p {
+  margin: 3px 0 0;
+  color: var(--europe-text);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Requirements */
+
+.direct-europe-requirements {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding-inline-start: 22px;
+}
+
+.direct-europe-requirements li {
+  padding-inline-start: 3px;
+  color: var(--europe-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.direct-europe-requirements li::marker {
+  color: var(--europe-gold);
+}
+
+.direct-europe-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 18px;
+  padding: 15px 16px;
+  border: 1px solid #e7dfce;
+  border-radius: 10px;
+  background: #faf7f0;
+  color: #8c713f;
+}
+
+.direct-europe-note svg {
+  flex: 0 0 19px;
+  margin-top: 2px;
+}
+
+.direct-europe-note p {
+  margin: 0;
+  color: #697487;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Application process */
+
+.direct-europe-process {
+  display: grid;
+  gap: 0;
+}
+
+.direct-europe-process-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 22px;
+}
+
+.direct-europe-step-number {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--europe-gold-light);
+  border-radius: 50%;
+  background: var(--europe-white);
+  color: #a47d3d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.direct-europe-step-line {
+  position: absolute;
+  top: 36px;
+  inset-inline-start: 16px;
+  width: 1px;
+  height: calc(100% - 35px);
+  background: #dfd2b9;
+}
+
+.direct-europe-step-content {
+  flex: 1;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.direct-europe-step-content h3 {
+  margin: 0 0 5px;
+  color: var(--europe-navy);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.direct-europe-step-content p {
+  margin: 0;
+  color: var(--europe-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* FAQ */
+
+.direct-europe-faq {
+  border-bottom: 0;
+}
+
+.direct-europe-faq-list {
+  display: grid;
+}
+
+.direct-europe-faq-item {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--europe-border);
+}
+
+.direct-europe-faq-item:first-child {
+  padding-top: 4px;
+}
+
+.direct-europe-faq-item h3 {
+  margin: 0 0 6px;
+  color: var(--europe-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.direct-europe-faq-item p {
+  margin: 0;
+  color: var(--europe-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* Disclaimer */
+
+.direct-europe-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 14px 15px;
+  border-radius: 9px;
+  background: #e9edf2;
+  color: var(--europe-muted);
+}
+
+.direct-europe-disclaimer svg {
+  flex: 0 0 19px;
+  margin-top: 2px;
+  color: #718096;
+}
+
+.direct-europe-disclaimer p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Sidebar */
+
+.direct-europe-sidebar {
+  position: sticky;
+  top: 120px;
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* WhatsApp contact */
+
+.direct-europe-whatsapp {
+  padding: 23px 24px;
+  border: 1px solid var(--europe-border);
+  border-radius: 15px;
+  background: var(--europe-white);
+  box-shadow: 0 8px 28px rgba(20, 36, 61, 0.045);
+}
+
+.direct-europe-whatsapp h3 {
+  margin: 0 0 17px;
+  color: var(--europe-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.direct-europe-contact-group {
+  display: grid;
+  gap: 11px;
+  margin-top: 17px;
+}
+
+.direct-europe-contact-group > span {
+  color: var(--europe-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.direct-europe-contact-group a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  color: var(--europe-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.direct-europe-contact-group a svg {
+  color: #22b879;
+}
+
+.direct-europe-contact-group a:hover {
+  color: #a47d3d;
+}
+
+/* RTL support */
+
+.direct-europe-page[dir="rtl"] {
+  text-align: right;
+}
+
+.direct-europe-page[dir="rtl"] .direct-europe-requirements {
+  padding-inline-start: 0;
+  padding-inline-end: 22px;
+}
+
+.direct-europe-page[dir="rtl"] .direct-europe-step-line {
+  inset-inline-start: auto;
+  inset-inline-end: 16px;
+}
+
+.direct-europe-page[dir="rtl"] .direct-europe-assistance-item,
+.direct-europe-page[dir="rtl"] .direct-europe-note,
+.direct-europe-page[dir="rtl"] .direct-europe-disclaimer {
+  flex-direction: row;
+}
+
+.direct-europe-page[dir="rtl"] .direct-europe-contact-group a {
+  direction: ltr;
+  justify-self: start;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .direct-europe-layout {
+    width: min(100% - 40px, 850px);
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .direct-europe-sidebar {
+    position: static;
+    grid-template-columns: 1fr;
+  }
+
+  .direct-europe-content {
+    padding-top: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .direct-europe-page {
+    padding-top: 12px;
+    padding-bottom: 45px;
+  }
+
+  .direct-europe-layout {
+    width: calc(100% - 30px);
+    gap: 22px;
+  }
+
+  .direct-europe-intro h1 {
+    font-size: 30px;
+  }
+
+  .direct-europe-intro > p,
+  .direct-europe-assistance-item p,
+  .direct-europe-requirements li,
+  .direct-europe-step-content p,
+  .direct-europe-faq-item p {
+    font-size: 13px;
+  }
+
+  .direct-europe-section-heading h2 {
+    font-size: 21px;
+  }
+
+  .direct-europe-image {
+    height: 190px;
+  }
+
+  .direct-europe-whatsapp {
+    padding: 20px;
+  }
+}
+
+/* Dark theme */
+
+[data-theme="dark"] .direct-europe-page {
+  --europe-bg: #101b2a;
+  --europe-white: #17263a;
+  --europe-text: #d9e1ec;
+  --europe-muted: #a7b4c5;
+  --europe-border: #304158;
+  --europe-navy: #edf2f8;
+  --europe-navy-light: #d9e3f0;
+}
+
+[data-theme="dark"] .direct-europe-section-icon {
+  background: #29364a;
+  border-color: #675638;
+  color: #dfbd79;
+}
+
+[data-theme="dark"] .direct-europe-small-icon {
+  background: #26364b;
+  color: #d6e0ef;
+}
+
+[data-theme="dark"] .direct-europe-note {
+  background: #273346;
+  border-color: #4a4d4c;
+}
+
+[data-theme="dark"] .direct-europe-note p {
+  color: #c2ccda;
+}
+
+[data-theme="dark"] .direct-europe-step-number {
+  background: #17263a;
+  border-color: #8c744b;
+  color: #e2c17f;
+}
+
+[data-theme="dark"] .direct-europe-step-line {
+  background: #675638;
+}
+
+[data-theme="dark"] .direct-europe-disclaimer {
+  background: #263449;
+  color: #c2ccda;
+}
+
+[data-theme="dark"] .direct-europe-disclaimer svg {
+  color: #c2ccda;
+}
+/* =========================================
+   EUROPE ENQUIRY FORM — LIGHT THEME
+========================================= */
+
+.direct-europe-page .service-enquiry-card {
+  background: #ffffff !important;
+  color: #26364b !important;
+  border: 1px solid #dfe3e9 !important;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(20, 36, 61, 0.08);
+  padding: 32px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.direct-europe-page .service-enquiry-card h2,
+.direct-europe-page .service-enquiry-card h3,
+.direct-europe-page .service-enquiry-card label {
+  color: #14243d !important;
+}
+
+.direct-europe-page .service-enquiry-card p {
+  color: #68778a !important;
+}
+
+.direct-europe-page .service-enquiry-card input,
+.direct-europe-page .service-enquiry-card select,
+.direct-europe-page .service-enquiry-card textarea {
+  color: #26364b !important;
+  background: #f8f9fb !important;
+  border: 1px solid #d6dce5 !important;
+  border-radius: 9px;
+}
+
+.direct-europe-page .service-enquiry-card input::placeholder,
+.direct-europe-page .service-enquiry-card textarea::placeholder {
+  color: #8793a3 !important;
+}
+
+.direct-europe-page .service-enquiry-card input:focus,
+.direct-europe-page .service-enquiry-card select:focus,
+.direct-europe-page .service-enquiry-card textarea:focus {
+  border-color: #c5a45e !important;
+  box-shadow: 0 0 0 3px rgba(197, 164, 94, 0.13) !important;
+  outline: none;
+}
+
+.direct-europe-page .service-enquiry-card .service-form-submit {
+  color: #142238 !important;
+  background: linear-gradient(135deg, #d5b66f, #b9954e) !important;
+  border: none !important;
+  border-radius: 9px;
+}
+
+.direct-europe-page .service-enquiry-card .service-form-submit:hover {
+  background: #e0c47e !important;
+}
+
+/* Phone input — Light theme */
+
+.direct-europe-page .react-tel-input .form-control {
+  background: #f8f9fb !important;
+  color: #26364b !important;
+  border: 1px solid #d6dce5 !important;
+}
+
+.direct-europe-page .react-tel-input .flag-dropdown,
+.direct-europe-page .react-tel-input .selected-flag {
+  background: #f8f9fb !important;
+  border-color: #d6dce5 !important;
+}
+
+.direct-europe-page .react-tel-input .selected-flag:hover {
+  background: #edf0f5 !important;
+}
+
+/* =========================================
+   EUROPE ENQUIRY FORM — DARK THEME
+========================================= */
+
+[data-theme="dark"] .direct-europe-page .service-enquiry-card {
+  background: linear-gradient(145deg, #172a43, #102035) !important;
+  color: #f5f2eb !important;
+  border: 1px solid rgba(190, 157, 94, 0.3) !important;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="dark"] .direct-europe-page .service-enquiry-card h2,
+[data-theme="dark"] .direct-europe-page .service-enquiry-card h3,
+[data-theme="dark"] .direct-europe-page .service-enquiry-card label {
+  color: #f5f2eb !important;
+}
+
+[data-theme="dark"] .direct-europe-page .service-enquiry-card p {
+  color: #aebdd0 !important;
+}
+
+[data-theme="dark"] .direct-europe-page .service-enquiry-card input,
+[data-theme="dark"] .direct-europe-page .service-enquiry-card select,
+[data-theme="dark"] .direct-europe-page .service-enquiry-card textarea {
+  color: #f5f2eb !important;
+  background: #203750 !important;
+  border: 1px solid #3a506a !important;
+}
+
+[data-theme="dark"] .direct-europe-page .service-enquiry-card input::placeholder,
+[data-theme="dark"] .direct-europe-page .service-enquiry-card textarea::placeholder {
+  color: #91a3b8 !important;
+}
+
+[data-theme="dark"] .direct-europe-page .service-enquiry-card input:focus,
+[data-theme="dark"] .direct-europe-page .service-enquiry-card select:focus,
+[data-theme="dark"] .direct-europe-page .service-enquiry-card textarea:focus {
+  border-color: #c5a45e !important;
+  box-shadow: 0 0 0 3px rgba(197, 164, 94, 0.13) !important;
+}
+
+/* Phone input — Dark theme */
+
+[data-theme="dark"] .direct-europe-page .react-tel-input .form-control {
+  background: #203750 !important;
+  color: #f5f2eb !important;
+  border-color: #3a506a !important;
+}
+
+[data-theme="dark"] .direct-europe-page .react-tel-input .flag-dropdown,
+[data-theme="dark"] .direct-europe-page .react-tel-input .selected-flag {
+  background: #203750 !important;
+  border-color: #3a506a !important;
+}
+
+[data-theme="dark"] .direct-europe-page .react-tel-input .selected-flag:hover {
+  background: #294661 !important;
+}
+
+/* Phone country dropdown — Light theme */
+
+.direct-europe-page .react-tel-input .country-list {
+  background: #ffffff !important;
+  color: #26364b !important;
+  border: 1px solid #d6dce5 !important;
+}
+
+.direct-europe-page .react-tel-input .country-list .country:hover {
+  background: #edf0f5 !important;
+}
+
+.direct-europe-page .react-tel-input .country-list .country.highlight {
+  background: #e6ebf2 !important;
+}
+
+/* Phone country dropdown — Dark theme */
+
+[data-theme="dark"] .direct-europe-page .react-tel-input .country-list {
+  background: #172b43 !important;
+  color: #ffffff !important;
+  border: 1px solid #3b536b !important;
+}
+
+[data-theme="dark"] .direct-europe-page .react-tel-input .country-list .country:hover {
+  background: #294661 !important;
+}
+
+[data-theme="dark"] .direct-europe-page .react-tel-input .country-list .country.highlight {
+  background: #304b65 !important;
+}
+/* =========================================
+   DIRECT EUROPE — COUNTRY FIELD
+   Only affects Direct Employment in Europe
+========================================= */
+
+.direct-europe-page .service-enquiry-card .service-country__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  background: #203750 !important;
+  border: 1px solid #435b75 !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+  padding: 0 10px 0 13px !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__control:hover,
+.direct-europe-page .service-enquiry-card .service-country__control--is-focused {
+  border-color: #c5a45e !important;
+  box-shadow: none !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__value-container {
+  padding: 0 !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__single-value {
+  color: #f5f2eb !important;
+  font-size: 14px !important;
+  margin: 0 !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__input-container {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__input-container input {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  color: #f5f2eb !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__indicator-separator {
+  background: #60748a !important;
+  width: 1px !important;
+  margin: 7px 8px !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__dropdown-indicator {
+  color: #d5b66f !important;
+  padding: 7px !important;
+}
+
+/* Dropdown options */
+
+.direct-europe-page .service-enquiry-card .service-country__menu {
+  background: #172b43 !important;
+  border: 1px solid #435b75 !important;
+  border-radius: 9px !important;
+  overflow: hidden !important;
+  z-index: 9999 !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__option {
+  background: transparent !important;
+  color: #e8edf5 !important;
+  font-size: 13px !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__option--is-focused {
+  background: #294661 !important;
+}
+
+.direct-europe-page .service-enquiry-card .service-country__option--is-selected {
+  background: #344c65 !important;
+  color: #ffffff !important;
+}
+
+/* Light theme */
+
+[data-theme="light"] .direct-europe-page .service-enquiry-card .service-country__control {
+  background: #ffffff !important;
+  border-color: #d6dce5 !important;
+}
+
+[data-theme="light"] .direct-europe-page .service-enquiry-card .service-country__single-value {
+  color: #26364b !important;
+}
+
+[data-theme="light"] .direct-europe-page .service-enquiry-card .service-country__input-container input {
+  color: #26364b !important;
+}
+
+[data-theme="light"] .direct-europe-page .service-enquiry-card .service-country__menu {
+  background: #ffffff !important;
+  border-color: #d6dce5 !important;
+}
+
+[data-theme="light"] .direct-europe-page .service-enquiry-card .service-country__option {
+  color: #26364b !important;
+}
+
+[data-theme="light"] .direct-europe-page .service-enquiry-card .service-country__option--is-focused {
+  background: #edf0f5 !important;
+}
+
+[data-theme="light"] .direct-europe-page .service-enquiry-card .service-country__option--is-selected {
+  background: #e2e8f0 !important;
+  color: #14243d !important;
+}

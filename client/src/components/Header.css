@@ -1,0 +1,263 @@
+
+.admin-header {
+  height: 68px;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+  gap: 20px;
+  background: var(--admin-header-bg, #ffffff);
+  color: var(--admin-text, #172033);
+  border-bottom: 1px solid var(--admin-border, #e6e8ec);
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+}
+
+.header-page-info {
+  min-width: 80px;
+}
+
+.header-page-info span {
+  display: block;
+  color: var(--admin-muted, #78808f);
+  font-size: 10px;
+  margin-bottom: 3px;
+}
+
+.header-page-info h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.header-menu-button {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.header-search {
+  width: 300px;
+  height: 39px;
+  padding: 0 11px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--admin-border, #e6e8ec);
+  background: var(--admin-input-bg, #fafafa);
+  color: var(--admin-muted, #78808f);
+  border-radius: 8px;
+}
+
+.header-search input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--admin-text, #172033);
+  font-size: 12px;
+}
+
+.header-search input::placeholder {
+  color: var(--admin-muted, #78808f);
+}
+
+.header-search button,
+.notification-heading button {
+  display: flex;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.header-right {
+  gap: 13px;
+}
+
+.header-icon-button {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--admin-text, #172033);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.header-icon-button:hover {
+  background: var(--admin-hover, #f1f3f6);
+}
+
+.header-language-button {
+  padding: 7px 5px;
+  border: 0;
+  background: transparent;
+  color: var(--admin-muted, #78808f);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.header-language-button.selected {
+  color: var(--admin-text, #172033);
+  font-weight: 750;
+}
+
+.header-divider {
+  height: 25px;
+  width: 1px;
+  background: var(--admin-border, #e6e8ec);
+}
+
+.header-notification-container {
+  position: relative;
+}
+
+.notification-dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  width: 260px;
+  background: var(--admin-header-bg, #ffffff);
+  border: 1px solid var(--admin-border, #e6e8ec);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  z-index: 1100;
+}
+
+.admin-header[dir="rtl"] .notification-dropdown {
+  right: auto;
+  left: 0;
+}
+
+.notification-heading {
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--admin-border, #e6e8ec);
+  font-size: 13px;
+}
+
+.notification-empty {
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--admin-muted, #78808f);
+}
+
+.notification-empty p {
+  margin: 0;
+  font-size: 11px;
+}
+
+.header-admin {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-left: 12px;
+  border-left: 1px solid var(--admin-border, #e6e8ec);
+}
+
+.admin-header[dir="rtl"] .header-admin {
+  padding-left: 0;
+  padding-right: 12px;
+  border-left: 0;
+  border-right: 1px solid var(--admin-border, #e6e8ec);
+}
+
+.header-admin-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #c69b52;
+  color: #14223a;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.header-admin-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.header-admin-info strong {
+  font-size: 11px;
+}
+
+.header-admin-info span {
+  color: var(--admin-muted, #78808f);
+  font-size: 9px;
+}
+
+@media (max-width: 1100px) {
+  .header-admin-info,
+  .header-admin > svg {
+    display: none;
+  }
+
+  .header-search {
+    width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-header {
+    height: 62px;
+    padding: 0 13px;
+  }
+
+  .header-menu-button {
+    display: flex;
+  }
+
+  .header-page-info {
+    display: none;
+  }
+
+  .header-search {
+    width: min(38vw, 190px);
+  }
+
+  .header-right {
+    gap: 5px;
+  }
+
+  .header-admin {
+    display: none;
+  }
+}
+
+@media (max-width: 450px) {
+  .header-search {
+    width: 125px;
+  }
+
+  .header-language-button {
+    font-size: 10px;
+  }
+}

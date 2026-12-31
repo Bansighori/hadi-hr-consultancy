@@ -1,0 +1,696 @@
+
+/* =========================================
+   USA VISIT VISA PAGE
+   HADI HR CONSULTANCY
+   NAVY + SOFT GOLD DESIGN
+========================================= */
+
+.usa-visit-page {
+  --usa-navy: #172b43;
+  --usa-gold: #bda365;
+  --usa-gold-light: #f5f0e4;
+  --usa-text: #29384a;
+  --usa-muted: #727b86;
+  --usa-border: #e0e3e5;
+  --usa-card: #ffffff;
+
+  min-height: 100vh;
+  color: var(--usa-text);
+  background: #f3f4f5;
+  font-family: inherit;
+}
+
+.usa-visit-main {
+  padding: 22px 0 65px;
+}
+
+.usa-visit-container {
+  width: min(1410px, calc(100% - 88px));
+  margin: 0 auto;
+}
+
+/* =========================================
+   MAIN TWO COLUMN LAYOUT
+========================================= */
+
+.usa-visit-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(390px, 0.95fr);
+  gap: 38px;
+  align-items: start;
+}
+
+.usa-visit-left {
+  min-width: 0;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.usa-visit-intro {
+  margin-bottom: 25px;
+}
+
+.usa-visit-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #a68a4d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.usa-visit-title {
+  margin: 0 0 14px;
+  color: var(--usa-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 3.2vw, 43px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.usa-visit-description {
+  max-width: 790px;
+  margin: 0;
+  color: var(--usa-text);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   CONTENT CARDS
+========================================= */
+
+.usa-visit-content-card {
+  margin-bottom: 22px;
+  padding: 25px 27px;
+  background: var(--usa-card);
+  border: 1px solid #e5e1d8;
+  border-radius: 15px;
+  box-shadow: 0 7px 25px rgba(30, 42, 57, 0.035);
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.usa-visit-content-card:hover {
+  border-color: rgba(189, 163, 101, 0.55);
+  box-shadow: 0 12px 30px rgba(30, 42, 57, 0.06);
+}
+
+.usa-visit-section h2,
+.usa-visit-process-card > h2,
+.usa-visit-faq-card > h2 {
+  margin: 0 0 15px;
+  color: var(--usa-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.usa-visit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 0;
+  padding-left: 23px;
+  color: var(--usa-muted);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.usa-visit-list li {
+  padding-left: 3px;
+}
+
+.usa-visit-list li::marker {
+  color: var(--usa-gold);
+}
+
+.usa-visit-divider {
+  height: 1px;
+  margin: 25px 0;
+  background: var(--usa-border);
+}
+
+/* =========================================
+   REQUIREMENTS NOTE
+========================================= */
+
+.usa-visit-note {
+  margin-top: 19px;
+  padding: 15px 17px;
+  border-left: 3px solid var(--usa-gold);
+  border-radius: 0 8px 8px 0;
+  background: #f8f6f0;
+  color: #68717b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   APPLICATION PROCESS
+========================================= */
+
+.usa-visit-process-card {
+  padding: 25px 27px;
+}
+
+.usa-visit-timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.usa-visit-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eeece7;
+}
+
+.usa-visit-timeline-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.usa-visit-step-number {
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(189, 163, 101, 0.5);
+  border-radius: 50%;
+  background: var(--usa-gold-light);
+  color: #967b43;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.usa-visit-step-content {
+  flex: 1;
+  padding-top: 3px;
+}
+
+.usa-visit-step-content p {
+  margin: 0;
+  color: var(--usa-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.usa-visit-step-content strong {
+  color: var(--usa-navy);
+  font-weight: 750;
+}
+
+/* =========================================
+   FAQ
+========================================= */
+
+.usa-visit-faq-card {
+  padding-bottom: 12px;
+}
+
+.usa-visit-faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.usa-visit-faq-item {
+  padding: 16px 0;
+  border-top: 1px solid var(--usa-border);
+}
+
+.usa-visit-faq-item h3 {
+  margin: 0 0 7px;
+  color: var(--usa-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.usa-visit-faq-item p {
+  margin: 0;
+  color: var(--usa-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.usa-visit-bottom-disclaimer {
+  margin: 20px 0 0;
+  padding: 0 4px;
+  color: #858b91;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   RIGHT ENQUIRY FORM
+========================================= */
+
+.usa-visit-right {
+  min-width: 0;
+}
+
+.usa-visit-form-card {
+  position: sticky;
+  top: 115px;
+  padding: 25px;
+  background: var(--usa-card);
+  border: 1px solid #e0e2e4;
+  border-radius: 17px;
+  box-shadow: 0 12px 35px rgba(31, 43, 58, 0.055);
+}
+
+/* Override shared form card because outer card
+   already provides the visual container. */
+
+.usa-visit-form-card .service-enquiry-card {
+  position: static;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.usa-visit-form-card .service-enquiry-heading {
+  margin-bottom: 20px;
+}
+
+.usa-visit-form-card .service-enquiry-heading h2 {
+  color: var(--usa-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.usa-visit-form-card .service-enquiry-heading p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   WHATSAPP SECTION
+========================================= */
+
+.usa-visit-whatsapp {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--usa-border);
+}
+
+.usa-visit-whatsapp > h3 {
+  margin: 0 0 13px;
+  color: var(--usa-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.usa-visit-whatsapp-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+
+.usa-visit-whatsapp-group > span {
+  color: #828992;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.usa-visit-whatsapp-group a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--usa-navy);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.usa-visit-whatsapp-group a svg {
+  color: #24b96b;
+  flex-shrink: 0;
+}
+
+.usa-visit-whatsapp-group a:hover {
+  color: #a68a4d;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .usa-visit-container {
+    width: calc(100% - 48px);
+  }
+
+  .usa-visit-layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(340px, 0.9fr);
+    gap: 25px;
+  }
+
+  .usa-visit-form-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 850px) {
+  .usa-visit-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .usa-visit-form-card {
+    position: static;
+  }
+
+  .usa-visit-left {
+    order: 1;
+  }
+
+  .usa-visit-right {
+    order: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .usa-visit-main {
+    padding: 25px 0 40px;
+  }
+
+  .usa-visit-container {
+    width: calc(100% - 30px);
+  }
+
+  .usa-visit-title {
+    font-size: 34px;
+  }
+
+  .usa-visit-description {
+    font-size: 14px;
+  }
+
+  .usa-visit-content-card {
+    padding: 20px 17px;
+    border-radius: 12px;
+  }
+
+  .usa-visit-section h2,
+  .usa-visit-process-card > h2,
+  .usa-visit-faq-card > h2 {
+    font-size: 21px;
+  }
+
+  .usa-visit-list {
+    gap: 9px;
+    font-size: 13px;
+  }
+
+  .usa-visit-form-card {
+    padding: 20px 16px;
+    border-radius: 13px;
+  }
+
+  .usa-visit-form-card .service-enquiry-heading h2 {
+    font-size: 21px;
+  }
+
+  .usa-visit-step-content p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+html[data-theme="dark"] .usa-visit-page {
+  --usa-navy: #f1eee6;
+  --usa-gold: #c5aa70;
+  --usa-gold-light: #26374a;
+  --usa-text: #d9dfe7;
+  --usa-muted: #b0bac6;
+  --usa-border: #34465a;
+  --usa-card: #1b2d40;
+
+  background: #111f30;
+}
+
+html[data-theme="dark"] .usa-visit-content-card,
+html[data-theme="dark"] .usa-visit-form-card {
+  border-color: #34465a;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.14);
+}
+
+html[data-theme="dark"] .usa-visit-note {
+  background: #25384b;
+  color: #c0c9d2;
+}
+
+html[data-theme="dark"] .usa-visit-timeline-item,
+html[data-theme="dark"] .usa-visit-faq-item {
+  border-color: #34465a;
+}
+
+html[data-theme="dark"] .usa-visit-step-content strong,
+html[data-theme="dark"] .usa-visit-faq-item h3,
+html[data-theme="dark"] .usa-visit-whatsapp-group a {
+  color: #f1eee6;
+}
+
+html[data-theme="dark"] .usa-visit-bottom-disclaimer {
+  color: #aab4c0;
+}
+/* =========================================
+   USA VISIT VISA — DARK FORM FIELD FIX
+========================================= */
+
+html[data-theme="dark"] .usa-visit-form-card input,
+html[data-theme="dark"] .usa-visit-form-card textarea,
+html[data-theme="dark"] .usa-visit-form-card select,
+html[data-theme="dark"] .usa-visit-form-card .service-enquiry-card input,
+html[data-theme="dark"] .usa-visit-form-card .service-enquiry-card textarea {
+  background: #1b3049 !important;
+  color: #f4f6fa !important;
+  border: 1px solid #3a506a !important;
+  box-shadow: none !important;
+}
+
+/* Read-only service field */
+html[data-theme="dark"] .usa-visit-form-card input[readonly] {
+  background: #1b3049 !important;
+  color: #dce4ee !important;
+  opacity: 1 !important;
+}
+
+/* Placeholder */
+html[data-theme="dark"] .usa-visit-form-card input::placeholder,
+html[data-theme="dark"] .usa-visit-form-card textarea::placeholder {
+  color: #9baabd !important;
+  opacity: 1 !important;
+}
+
+/* Focus */
+html[data-theme="dark"] .usa-visit-form-card input:focus,
+html[data-theme="dark"] .usa-visit-form-card textarea:focus,
+html[data-theme="dark"] .usa-visit-form-card select:focus {
+  background: #203852 !important;
+  color: #ffffff !important;
+  border-color: #d8b575 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(216, 181, 117, 0.12) !important;
+}
+
+/* Labels */
+html[data-theme="dark"] .usa-visit-form-card label {
+  color: #e6ebf2 !important;
+}
+
+/* Keep light theme unchanged */
+html[data-theme="light"] .usa-visit-form-card input,
+html[data-theme="light"] .usa-visit-form-card textarea {
+  background: #ffffff;
+  color: #10213b;
+}
+/* =========================================
+   USA VISIT VISA — COUNTRY SELECT FIX
+   Clean country field, no inner search box
+========================================= */
+
+/* Main country select */
+.usa-visit-page .service-country__control {
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-height: 46px !important;
+  height: 46px !important;
+  padding: 0 2px 0 0 !important;
+
+  background: #1b3049 !important;
+  border: 1px solid #3a506a !important;
+  border-radius: 9px !important;
+
+  box-shadow: none !important;
+  cursor: text !important;
+}
+
+.usa-visit-page .service-country__control:hover {
+  border-color: #bda365 !important;
+}
+
+.usa-visit-page .service-country__control--is-focused {
+  border-color: #bda365 !important;
+  box-shadow: 0 0 0 2px rgba(189, 163, 101, 0.12) !important;
+}
+
+/* Selected country and search area */
+.usa-visit-page .service-country__value-container {
+  display: flex !important;
+  align-items: center !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  height: 44px !important;
+  padding: 0 12px !important;
+  overflow: hidden !important;
+}
+
+/* Selected country text */
+.usa-visit-page .service-country__single-value {
+  color: #f5f2eb !important;
+  font-size: 13px !important;
+  margin: 0 !important;
+}
+
+/* Search input wrapper */
+.usa-visit-page .service-country__input-container {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex: 0 1 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Actual search input — no visible rectangle */
+.usa-visit-page .service-country__input-container input {
+  width: 2px !important;
+  min-width: 2px !important;
+  max-width: 2px !important;
+  height: 22px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+
+  color: #f5f2eb !important;
+  caret-color: #d5b66f !important;
+  background: transparent !important;
+
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+
+  font-size: 13px !important;
+}
+
+/* Remove input focus decoration */
+.usa-visit-page .service-country__input-container input:focus {
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Dropdown indicators */
+.usa-visit-page .service-country__indicators {
+  display: flex !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+  height: 44px !important;
+}
+
+.usa-visit-page .service-country__indicator-separator {
+  display: block !important;
+  width: 1px !important;
+  height: 25px !important;
+  margin: 0 !important;
+  background: #52647a !important;
+}
+
+.usa-visit-page .service-country__dropdown-indicator {
+  padding: 0 12px !important;
+  color: #d5b66f !important;
+}
+
+/* Dropdown menu */
+.usa-visit-page .service-country__menu {
+  margin-top: 5px !important;
+  overflow: hidden !important;
+  background: #172a43 !important;
+  border: 1px solid #3a506a !important;
+  border-radius: 9px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25) !important;
+  z-index: 9999 !important;
+}
+
+.usa-visit-page .service-country__menu-list {
+  max-height: 220px !important;
+  padding: 4px !important;
+}
+
+/* Country options */
+.usa-visit-page .service-country__option {
+  padding: 10px 12px !important;
+  color: #f5f2eb !important;
+  background: transparent !important;
+  font-size: 13px !important;
+  cursor: pointer !important;
+}
+
+.usa-visit-page .service-country__option--is-focused {
+  background: #294661 !important;
+}
+
+.usa-visit-page .service-country__option--is-selected {
+  background: #304b65 !important;
+}
+
+/* Dark theme */
+html[data-theme="dark"] .usa-visit-page .service-country__control {
+  background: #1b3049 !important;
+  border-color: #3a506a !important;
+}
+
+html[data-theme="dark"] .usa-visit-page .service-country__single-value {
+  color: #f5f2eb !important;
+}
+
+html[data-theme="dark"] .usa-visit-page .service-country__input-container input {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}

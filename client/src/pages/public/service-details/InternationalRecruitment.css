@@ -1,0 +1,730 @@
+/* =========================================
+   HADI SERVICE PAGE THEME
+========================================= */
+
+:root,
+html[data-theme="light"] {
+  --service-bg: #f4f5f7;
+  --service-surface: #ffffff;
+  --service-card: #ffffff;
+  --service-text: #172438;
+  --service-muted: #647184;
+  --service-border: #dce1e8;
+  --service-input-bg: #ffffff;
+  --service-input-text: #172438;
+  --service-placeholder: #8994a3;
+  --service-gold: #b99a58;
+}
+
+html[data-theme="dark"] {
+  --service-bg: #0d1b2a;
+  --service-surface: #14283e;
+  --service-card: #162d46;
+  --service-text: #f5f6fa;
+  --service-muted: #aab9ca;
+  --service-border: #344a60;
+  --service-input-bg: #203b55;
+  --service-input-text: #ffffff;
+  --service-placeholder: #aab9ca;
+  --service-gold: #c5a45e;
+}
+/* LIGHT THEME */
+:root,
+html[data-theme="light"] {
+  --service-bg: #f5f6f8;
+  --service-card: #ffffff;
+  --service-text: #172438;
+  --service-muted: #647184;
+  --service-border: #dce1e8;
+  --service-input: #ffffff;
+  --service-input-text: #172438;
+  --service-accent: #b99a58;
+}
+
+/* DARK THEME */
+html[data-theme="dark"] {
+  --service-bg: #0d1b2a;
+  --service-card: #152b43;
+  --service-text: #f5f6fa;
+  --service-muted: #aab9ca;
+  --service-border: #34485e;
+  --service-input: #203b55;
+  --service-input-text: #ffffff;
+  --service-accent: #c5a45e;
+}
+.international-recruitment-page {
+  --ir-bg: #0d1b2b;
+  --ir-panel: #152a42;
+  --ir-panel-light: #1c354f;
+  --ir-gold: #c5a45e;
+  --ir-white: #f5f5f3;
+  --ir-muted: #aab9ca;
+
+  background: var(--ir-bg);
+  color: var(--ir-white);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.international-container {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.international-hero {
+  position: relative;
+  padding: 45px 0 38px;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(197, 164, 94, 0.11),
+      transparent 32%
+    ),
+    linear-gradient(135deg, #142b43, #0d1b2b 75%);
+  border-bottom: 1px solid rgba(197, 164, 94, 0.25);
+}
+
+.international-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.international-eyebrow {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--ir-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.international-hero h1 {
+  max-width: 850px;
+  margin: 0 0 17px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 4.5vw, 56px);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.international-hero p {
+  max-width: 850px;
+  margin: 0;
+  color: #c5d0dc;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* MAIN TWO-COLUMN LAYOUT */
+
+.international-main {
+  padding: 35px 0 75px;
+  background: var(--ir-bg);
+}
+
+.international-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(350px, 0.95fr);
+  align-items: start;
+  gap: 32px;
+}
+
+.international-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* SERVICE IMAGE */
+
+.international-image-wrap {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border: 1px solid rgba(197, 164, 94, 0.4);
+  border-radius: 15px;
+  background: var(--ir-panel);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.22);
+}
+
+.international-image-wrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.international-image-wrap:hover img {
+  transform: scale(1.035);
+}
+
+/* CONTENT CARDS */
+
+.international-card {
+  position: relative;
+  padding: 25px 27px;
+  overflow: hidden;
+  background: var(--ir-panel);
+  border: 1px solid rgba(151, 173, 195, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.international-card:hover {
+  border-color: rgba(197, 164, 94, 0.55);
+  transform: translateY(-2px);
+}
+
+.international-gold-card {
+  border-color: rgba(197, 164, 94, 0.55);
+}
+
+.international-card h2 {
+  margin: 0 0 19px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.international-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0 0 0 22px;
+}
+
+.international-card li {
+  padding-left: 3px;
+  color: #dce5ee;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.international-card li::marker {
+  color: var(--ir-gold);
+}
+
+.international-note {
+  margin: 20px 0 0;
+  padding: 13px 15px;
+  border-left: 3px solid var(--ir-gold);
+  border-radius: 5px;
+  background: rgba(197, 164, 94, 0.08);
+  color: var(--ir-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* APPLICATION PROCESS */
+
+.international-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.international-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.international-step-number {
+  display: flex;
+  flex: 0 0 37px;
+  width: 37px;
+  height: 37px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(197, 164, 94, 0.6);
+  border-radius: 50%;
+  background: #0d1b2b;
+  color: var(--ir-gold);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.international-step h3 {
+  margin: 2px 0 5px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.international-step p {
+  margin: 0;
+  color: var(--ir-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* FAQ */
+
+.international-faq-list {
+  border-top: 1px solid rgba(180, 194, 208, 0.2);
+}
+
+.international-faq {
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(180, 194, 208, 0.2);
+}
+
+.international-faq h3 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.international-faq p {
+  margin: 0;
+  color: var(--ir-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.international-disclaimer {
+  margin: 20px 0 0;
+  color: #9baec0;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* RIGHT ENQUIRY FORM */
+
+.international-form-card {
+  position: sticky;
+  top: 105px;
+  min-width: 0;
+  padding: 30px;
+  background: linear-gradient(145deg, #172c45, #12253b);
+  border: 1px solid rgba(197, 164, 94, 0.3);
+  border-radius: 17px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
+}
+
+.international-form-card .service-enquiry-card {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.international-form-card .service-enquiry-heading {
+  margin-bottom: 25px;
+}
+
+.international-form-card .service-enquiry-kicker {
+  color: var(--ir-gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.international-form-card .service-enquiry-heading h2 {
+  margin: 12px 0;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+.international-form-card .service-enquiry-heading p {
+  color: #aebdce;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.international-form-card .service-form-field label {
+  color: #e9eef4;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.international-form-card .service-form-field input,
+.international-form-card .service-form-field select,
+.international-form-card .service-form-field textarea {
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+  color: #fff;
+  background: #203a55;
+  border: 1px solid #3b536b;
+  border-radius: 9px;
+}
+
+.international-form-card .service-form-field textarea {
+  min-height: 120px;
+}
+
+.international-form-card .service-form-field input::placeholder,
+.international-form-card .service-form-field textarea::placeholder {
+  color: #9aabbd;
+}
+
+.international-form-card .service-form-field input:focus,
+.international-form-card .service-form-field select:focus,
+.international-form-card .service-form-field textarea:focus {
+  border-color: var(--ir-gold);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(197, 164, 94, 0.12);
+}
+
+.international-form-card .service-form-submit {
+  min-height: 49px;
+  color: #142238;
+  background: linear-gradient(135deg, #d7b66f, #b9954e);
+  border: 0;
+  border-radius: 9px;
+  font-weight: 800;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.international-form-card .service-form-submit:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+/* PHONE INPUT DARK THEME */
+
+.international-form-card .react-tel-input {
+  width: 100%;
+}
+
+.international-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 48px;
+  color: #fff;
+  background: #203a55;
+  border: 1px solid #3b536b;
+  border-radius: 9px;
+}
+
+.international-form-card .react-tel-input .flag-dropdown,
+.international-form-card .react-tel-input .selected-flag {
+  background: #203a55 !important;
+  border-color: #3b536b !important;
+  border-radius: 9px 0 0 9px;
+}
+
+.international-form-card .react-tel-input .selected-flag:hover {
+  background: #294661 !important;
+}
+
+.international-form-card .react-tel-input .country-list {
+  background: #172c45;
+  color: #fff;
+  border: 1px solid #3b536b;
+}
+
+.international-form-card .react-tel-input .country-list .country:hover,
+.international-form-card .react-tel-input .country-list .country.highlight {
+  background: #294661;
+}
+
+/* WHATSAPP */
+
+.international-whatsapp {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(180, 194, 208, 0.2);
+}
+
+.international-whatsapp h3 {
+  margin: 0 0 15px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.international-whatsapp-group {
+  margin-bottom: 17px;
+}
+
+.international-whatsapp-group h4 {
+  margin: 0 0 10px;
+  color: var(--ir-gold);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.international-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 9px 0;
+  color: #e6edf4;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.international-whatsapp-group a svg {
+  color: #25d366;
+}
+
+.international-whatsapp-group a:hover {
+  color: var(--ir-gold);
+}
+
+/* RTL */
+
+.international-recruitment-page[dir="rtl"] .international-card ul {
+  padding: 0 22px 0 0;
+}
+
+.international-recruitment-page[dir="rtl"] .international-card li {
+  padding: 0 3px 0 0;
+}
+
+.international-recruitment-page[dir="rtl"] .international-note {
+  border-left: 0;
+  border-right: 3px solid var(--ir-gold);
+}
+
+.international-recruitment-page[dir="rtl"] .international-step {
+  flex-direction: row;
+}
+
+.international-recruitment-page[dir="rtl"] .international-whatsapp-group a {
+  flex-direction: row;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .international-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .international-form-card {
+    position: relative;
+    top: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .international-container {
+    width: calc(100% - 32px);
+  }
+
+  .international-hero {
+    padding: 35px 0;
+  }
+
+  .international-hero h1 {
+    font-size: 35px;
+  }
+
+  .international-hero p {
+    font-size: 13px;
+  }
+
+  .international-main {
+    padding: 25px 0 45px;
+  }
+
+  .international-image-wrap {
+    height: 210px;
+  }
+
+  .international-card {
+    padding: 21px 18px;
+  }
+
+  .international-card h2 {
+    font-size: 21px;
+  }
+
+  .international-form-card {
+    padding: 22px 17px;
+  }
+
+  .international-form-card .service-enquiry-heading h2 {
+    font-size: 22px;
+  }
+}
+
+/* =====================================================
+   INTERNATIONAL RECRUITMENT - COMPLETE THEME SUPPORT
+===================================================== */
+
+/* LIGHT THEME */
+html[data-theme="light"] .international-recruitment-page {
+  --ir-bg: #f4f5f7;
+  --ir-panel: #ffffff;
+  --ir-panel-light: #f8f5ee;
+  --ir-gold: #ae914f;
+  --ir-white: #172438;
+  --ir-muted: #647184;
+
+  background: var(--ir-bg);
+  color: var(--ir-white);
+}
+
+html[data-theme="light"] .international-hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(185, 154, 88, 0.07), transparent 32%),
+    #f4f5f7;
+  border-bottom: 1px solid #e1e3e8;
+}
+
+html[data-theme="light"] .international-hero h1,
+html[data-theme="light"] .international-card h2,
+html[data-theme="light"] .international-step h3,
+html[data-theme="light"] .international-faq h3,
+html[data-theme="light"] .international-whatsapp h3 {
+  color: #172438;
+}
+
+html[data-theme="light"] .international-hero p,
+html[data-theme="light"] .international-card li,
+html[data-theme="light"] .international-whatsapp-group a {
+  color: #35445a;
+}
+
+html[data-theme="light"] .international-main {
+  background: #f4f5f7;
+}
+
+html[data-theme="light"] .international-card {
+  background: #ffffff;
+  border-color: #dce1e8;
+  box-shadow: 0 8px 25px rgba(25, 38, 55, 0.045);
+}
+
+html[data-theme="light"] .international-card:hover {
+  border-color: #c5a45e;
+}
+
+html[data-theme="light"] .international-image-wrap {
+  background: #ffffff;
+  border-color: #dce1e8;
+}
+
+html[data-theme="light"] .international-step-number {
+  background: #f8f5ee;
+}
+
+html[data-theme="light"] .international-form-card {
+  background: #ffffff;
+  border-color: #dce1e8;
+  box-shadow: 0 15px 40px rgba(25, 38, 55, 0.07);
+}
+
+html[data-theme="light"] .international-form-card .service-enquiry-heading h2,
+html[data-theme="light"] .international-form-card .service-form-field label {
+  color: #172438;
+}
+
+html[data-theme="light"] .international-form-card .service-enquiry-heading p {
+  color: #647184;
+}
+
+html[data-theme="light"] .international-form-card .service-form-field input,
+html[data-theme="light"] .international-form-card .service-form-field select,
+html[data-theme="light"] .international-form-card .service-form-field textarea {
+  color: #172438;
+  background: #ffffff;
+  border-color: #d6dce4;
+}
+
+html[data-theme="light"] .international-form-card .service-form-field input::placeholder,
+html[data-theme="light"] .international-form-card .service-form-field textarea::placeholder {
+  color: #8994a3;
+}
+
+html[data-theme="light"] .international-form-card .service-form-field select option {
+  color: #172438;
+  background: #ffffff;
+}
+
+html[data-theme="light"] .international-form-card .react-tel-input .form-control {
+  color: #172438;
+  background: #ffffff;
+  border-color: #d6dce4;
+}
+
+html[data-theme="light"] .international-form-card .react-tel-input .flag-dropdown,
+html[data-theme="light"] .international-form-card .react-tel-input .selected-flag {
+  background: #ffffff !important;
+  border-color: #d6dce4 !important;
+}
+
+html[data-theme="light"] .international-form-card .react-tel-input .country-list {
+  color: #172438;
+  background: #ffffff;
+  border-color: #d6dce4;
+}
+
+html[data-theme="light"] .international-form-card .react-tel-input .country-list .country:hover,
+html[data-theme="light"] .international-form-card .react-tel-input .country-list .country.highlight {
+  background: #f1f3f6;
+}
+
+html[data-theme="light"] .international-disclaimer {
+  color: #718096;
+}
+
+html[data-theme="light"] .international-note {
+  color: #647184;
+  background: #faf7ef;
+}
+
+html[data-theme="light"] .international-whatsapp-group h4 {
+  color: #ae914f;
+}
+
+
+/* DARK THEME */
+html[data-theme="dark"] .international-recruitment-page {
+  --ir-bg: #0d1b2b;
+  --ir-panel: #152a42;
+  --ir-panel-light: #1c354f;
+  --ir-gold: #c5a45e;
+  --ir-white: #f5f5f3;
+  --ir-muted: #aab9ca;
+
+  background: var(--ir-bg);
+  color: var(--ir-white);
+}
+
+html[data-theme="dark"] .international-hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(197, 164, 94, 0.11), transparent 32%),
+    linear-gradient(135deg, #142b43, #0d1b2b 75%);
+}
+
+html[data-theme="dark"] .international-main {
+  background: #0d1b2b;
+}
+
+html[data-theme="dark"] .international-form-card {
+  background: linear-gradient(145deg, #172c45, #12253b);
+}
+
+html[data-theme="dark"] .international-form-card .service-form-field input,
+html[data-theme="dark"] .international-form-card .service-form-field select,
+html[data-theme="dark"] .international-form-card .service-form-field textarea,
+html[data-theme="dark"] .international-form-card .react-tel-input .form-control {
+  color: #ffffff;
+  background: #203a55;
+  border-color: #3b536b;
+}
+
+html[data-theme="dark"] .international-form-card .react-tel-input .flag-dropdown,
+html[data-theme="dark"] .international-form-card .react-tel-input .selected-flag {
+  background: #203a55 !important;
+  border-color: #3b536b !important;
+}

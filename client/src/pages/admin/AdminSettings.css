@@ -1,0 +1,488 @@
+
+.admin-settings-page {
+  padding: 28px;
+  background: #f7f8fa;
+  min-height: 100vh;
+  color: #172033;
+}
+
+/* Page Header */
+.admin-settings-header {
+  margin-bottom: 28px;
+}
+
+.admin-settings-header h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.admin-settings-header p {
+  margin: 7px 0 0;
+  color: #7b8494;
+  font-size: 14px;
+}
+
+/* Settings Cards */
+.settings-card {
+  background: #fff;
+  border: 1px solid #e5e8ed;
+  border-radius: 9px;
+  padding: 25px;
+  margin-bottom: 24px;
+  box-shadow: 0 3px 12px rgba(20, 35, 60, 0.035);
+}
+
+/* Card Heading */
+.settings-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 20px;
+  margin-bottom: 23px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.settings-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f1e8;
+  color: #a18143;
+  border-radius: 7px;
+  font-size: 21px;
+}
+
+.settings-card-heading h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 650;
+  color: #172033;
+}
+
+.settings-card-heading p {
+  margin: 5px 0 0;
+  color: #87909e;
+  font-size: 13px;
+}
+
+/* Form Grid */
+.company-details-grid,
+.password-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.settings-field label {
+  color: #374151;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-field input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid #dfe3e9;
+  border-radius: 6px;
+  background: #fff;
+  color: #263247;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.settings-field input:focus {
+  border-color: #b89552;
+}
+
+.settings-field input::placeholder {
+  color: #a0a7b2;
+}
+
+.settings-field input[readonly] {
+  background: #f8f9fb;
+  color: #687080;
+  cursor: default;
+}
+
+/* Password Form */
+.password-fields {
+  grid-template-columns: 1fr;
+  max-width: 650px;
+}
+
+.settings-form-actions {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 24px;
+}
+
+.settings-form-actions button {
+  padding: 11px 23px;
+  background: #263b5b;
+  color: #fff;
+  border: 1px solid #263b5b;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.settings-form-actions button:hover:not(:disabled) {
+  background: #1b2d48;
+  border-color: #1b2d48;
+}
+
+.settings-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Alerts */
+.settings-alert {
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.settings-alert.error {
+  color: #8b4545;
+  background: #f8eeee;
+  border: 1px solid #ead6d6;
+}
+
+.settings-alert.success {
+  color: #426b50;
+  background: #edf3ef;
+  border: 1px solid #d5e4d9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-settings-page {
+    padding: 16px;
+  }
+
+  .settings-card {
+    padding: 18px;
+  }
+
+  .company-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-settings-header h1 {
+    font-size: 23px;
+  }
+
+  .settings-card-heading h2 {
+    font-size: 16px;
+  }
+}
+
+.admin-settings-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.company-email {
+  margin-bottom: 24px;
+}
+
+.whatsapp-heading {
+  color: #687080;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.whatsapp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.whatsapp-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 14px;
+}
+
+.whatsapp-country {
+  width: 42px;
+  color: #687080;
+}
+
+.whatsapp-number {
+  color: #172033;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .admin-settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* WhatsApp Section */
+.whatsapp-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.whatsapp-section-heading h3 {
+  margin: 0;
+  color: #263247;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.whatsapp-section-heading p {
+  margin: 5px 0 0;
+  color: #87909e;
+  font-size: 12px;
+}
+
+.whatsapp-add-btn {
+  padding: 9px 14px;
+  background: #263b5b;
+  color: #fff;
+  border: 1px solid #263b5b;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.whatsapp-add-btn:hover {
+  background: #1b2d48;
+}
+
+/* WhatsApp Number List */
+.whatsapp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.whatsapp-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 1px solid #e7eaf0;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.whatsapp-contact-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.whatsapp-country {
+  min-width: 48px;
+  color: #8a6b32;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.whatsapp-number {
+  color: #263247;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.whatsapp-actions {
+  display: flex;
+  gap: 7px;
+  flex-shrink: 0;
+}
+
+.whatsapp-actions button {
+  padding: 6px 11px;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.whatsapp-edit-btn {
+  border: 1px solid #cbd3df;
+  color: #263b5b;
+}
+
+.whatsapp-edit-btn:hover {
+  background: #263b5b;
+  color: #fff;
+}
+
+.whatsapp-delete-btn {
+  border: 1px solid #dfcaca;
+  color: #8b4545;
+}
+
+.whatsapp-delete-btn:hover {
+  background: #8b4545;
+  color: #fff;
+}
+
+/* Add / Edit Number Form */
+.whatsapp-number-form {
+  margin-top: 20px;
+  padding: 19px;
+  border: 1px solid #e5e8ed;
+  border-radius: 7px;
+  background: #fafbfc;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.whatsapp-number-form h3 {
+  margin: 0 0 4px;
+  color: #172033;
+  font-size: 15px;
+}
+
+.whatsapp-number-form .settings-field {
+  width: 100%;
+}
+
+.whatsapp-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 5px;
+}
+
+.whatsapp-form-actions button {
+  padding: 9px 16px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.whatsapp-form-actions button[type="submit"] {
+  background: #263b5b;
+  color: #fff;
+  border: 1px solid #263b5b;
+}
+
+.whatsapp-form-actions button[type="submit"]:hover {
+  background: #1b2d48;
+}
+
+.whatsapp-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.whatsapp-cancel-btn {
+  background: #fff;
+  color: #596477;
+  border: 1px solid #dfe3e9;
+}
+
+.whatsapp-cancel-btn:hover {
+  background: #f0f1f3;
+}
+
+.whatsapp-empty {
+  padding: 18px;
+  text-align: center;
+  color: #87909e;
+  font-size: 13px;
+  background: #fafbfc;
+  border: 1px dashed #dfe3e9;
+  border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .whatsapp-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .whatsapp-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .whatsapp-actions {
+    align-self: flex-end;
+  }
+
+  .whatsapp-contact-info {
+    flex-wrap: wrap;
+  }
+}
+.company-details-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.company-details-form h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #172943;
+  margin-bottom: 5px;
+}
+
+.company-details-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dfe3e8;
+  border-radius: 6px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.company-details-form button {
+  width: fit-content;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #203957;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.company-details-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

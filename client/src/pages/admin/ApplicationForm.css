@@ -1,0 +1,157 @@
+
+.application-form-page {
+  padding: 24px;
+  color: #172033;
+}
+
+.application-back-link {
+  border: none;
+  background: transparent;
+  color: #2473c8;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 15px;
+  padding: 0;
+}
+
+.application-form-heading {
+  margin-bottom: 17px;
+}
+
+.application-form-heading h2 {
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.application-form-heading p {
+  color: #7b8494;
+  font-size: 12px;
+  margin: 0;
+}
+
+.application-form-card {
+  background: #fff;
+  border: 1px solid #e1e3e8;
+  border-radius: 9px;
+  padding: 20px;
+}
+
+.application-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 16px;
+}
+
+.application-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.application-form-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #344054;
+}
+
+.application-form-field input,
+.application-form-field select,
+.application-form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #d8dce4;
+  border-radius: 7px;
+  background: #f8f9fb;
+  color: #344054;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+}
+
+.application-form-field input,
+.application-form-field select {
+  height: 42px;
+}
+
+.application-form-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.application-form-field input:focus,
+.application-form-field select:focus,
+.application-form-field textarea:focus {
+  border-color: #c9a451;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(201, 164, 81, 0.12);
+}
+
+.application-form-field small {
+  color: #b45309;
+  font-size: 11px;
+}
+
+.application-full-width {
+  grid-column: 1 / -1;
+}
+
+.application-form-footer {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.application-save-btn,
+.application-cancel-btn {
+  border: none;
+  border-radius: 7px;
+  padding: 11px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.application-save-btn {
+  background: #c9a451;
+  color: #172033;
+}
+
+.application-save-btn:hover {
+  background: #b8933e;
+}
+
+.application-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.application-cancel-btn {
+  background: #edf0f4;
+  color: #344054;
+}
+
+.application-form-error {
+  background: #fde8e8;
+  color: #bd3434;
+  padding: 11px 14px;
+  border-radius: 7px;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 650px) {
+  .application-form-page {
+    padding: 14px;
+  }
+
+  .application-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .application-full-width {
+    grid-column: auto;
+  }
+}

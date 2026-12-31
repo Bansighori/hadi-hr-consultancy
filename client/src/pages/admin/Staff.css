@@ -1,0 +1,148 @@
+
+.staff-page {
+  padding: 22px 24px;
+  color: #14213d;
+}
+
+.staff-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.staff-page-header h2 {
+  font-size: 24px;
+  font-weight: 650;
+  margin: 0 0 5px;
+}
+
+.staff-page-header p {
+  color: #7b8495;
+  font-size: 14px;
+  margin: 0;
+}
+
+.staff-add-btn {
+  background: #c9a45a;
+  color: #111827;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.staff-add-btn:hover {
+  background: #b58d40;
+  transform: translateY(-1px);
+}
+
+.staff-toolbar {
+  margin-bottom: 18px;
+}
+
+.staff-toolbar input {
+  width: 320px;
+  max-width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #d9dee7;
+  border-radius: 8px;
+  background: #fff;
+  outline: none;
+  font-size: 14px;
+}
+
+.staff-toolbar input:focus {
+  border-color: #c9a45a;
+  box-shadow: 0 0 0 3px rgba(201, 164, 90, 0.12);
+}
+
+.staff-table-card {
+  background: #fff;
+  border: 1px solid #e0e3e9;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.staff-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.staff-table th {
+  background: #f0f2f5;
+  color: #566174;
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.staff-table td {
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+  color: #263348;
+}
+
+.staff-table tbody tr:hover {
+  background: #faf9f6;
+}
+
+.staff-edit-btn {
+  border: none;
+  background: transparent;
+  color: #172b4d;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.staff-empty {
+  text-align: center;
+  padding: 28px !important;
+  color: #7b8495 !important;
+}
+
+.staff-error {
+  background: #fff1f1;
+  color: #b42318;
+  padding: 12px 15px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+.staff-error button {
+  margin-left: 12px;
+  border: none;
+  background: transparent;
+  color: #b42318;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .staff-page {
+    padding: 16px;
+  }
+
+  .staff-page-header {
+    align-items: flex-start;
+  }
+
+  .staff-page-header h2 {
+    font-size: 21px;
+  }
+
+  .staff-add-btn {
+    padding: 11px 14px;
+  }
+}

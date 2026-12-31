@@ -1,0 +1,5749 @@
+
+/* =====================================================
+   HADI HR CONSULTANCY
+   ADMIN-ONLY THEME
+   Public website styles are not modified.
+===================================================== */
+
+/* -----------------------------------------------------
+   1. LIGHT THEME DEFAULTS
+----------------------------------------------------- */
+
+.admin-layout {
+  --admin-page-bg: #f4f6fa;
+  --admin-header-bg: #ffffff;
+  --admin-surface: #ffffff;
+  --admin-text: #1c2d46;
+  --admin-muted: #7e8a9c;
+  --admin-border: #e5e9f0;
+  --admin-input-bg: #ffffff;
+  --admin-hover: #f4f6fa;
+  --admin-table-head: #f8f9fc;
+  --admin-table-hover: #f7f9fc;
+  --admin-shadow: 0 5px 20px rgba(25, 43, 70, 0.05);
+
+  min-height: 100vh;
+  background: var(--admin-page-bg);
+  color: var(--admin-text);
+}
+
+/* -----------------------------------------------------
+   2. DARK THEME VARIABLES
+----------------------------------------------------- */
+
+html[data-theme="dark"] .admin-layout {
+  --admin-page-bg: #0c1422;
+  --admin-header-bg: #17263b;
+  --admin-surface: #17263b;
+  --admin-text: #edf2f9;
+  --admin-muted: #a7b4c7;
+  --admin-border: #304057;
+  --admin-input-bg: #101c2e;
+  --admin-hover: #20334c;
+  --admin-table-head: #1d3049;
+  --admin-table-hover: #1e314a;
+  --admin-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+
+  background: var(--admin-page-bg);
+  color: var(--admin-text);
+}
+
+/* -----------------------------------------------------
+   3. MAIN LAYOUT AND CONTENT
+----------------------------------------------------- */
+
+.admin-layout .admin-main-area,
+.admin-layout .admin-content-area {
+  background: var(--admin-page-bg) !important;
+  color: var(--admin-text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.admin-layout .admin-header {
+  background: var(--admin-header-bg) !important;
+  color: var(--admin-text) !important;
+  border-bottom: 1px solid var(--admin-border) !important;
+}
+
+/* -----------------------------------------------------
+   4. HEADER
+----------------------------------------------------- */
+
+.admin-layout .header-page-info h3,
+.admin-layout .header-admin-info strong,
+.admin-layout .header-icon-button,
+.admin-layout .header-language-button.selected {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .header-page-info span,
+.admin-layout .header-admin-info span,
+.admin-layout .header-language-button {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .header-search {
+  color: var(--admin-muted) !important;
+  background: var(--admin-input-bg) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .header-search input {
+  color: var(--admin-text) !important;
+  background: transparent !important;
+}
+
+.admin-layout .header-search input::placeholder {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .header-icon-button:hover {
+  background: var(--admin-hover) !important;
+}
+
+.admin-layout .header-divider,
+.admin-layout .header-admin {
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .notification-dropdown {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+  box-shadow: var(--admin-shadow) !important;
+}
+
+.admin-layout .notification-heading {
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .notification-empty {
+  color: var(--admin-muted) !important;
+}
+
+/* -----------------------------------------------------
+   5. SIDEBAR
+   Keep its navy and gold design in both themes.
+----------------------------------------------------- */
+
+.admin-layout .admin-sidebar {
+  background: #101e38 !important;
+  color: #e8edf6 !important;
+}
+
+.admin-layout .sidebar-brand,
+.admin-layout .sidebar-navigation,
+.admin-layout .sidebar-bottom {
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+.admin-layout .sidebar-link {
+  color: #d3dbea !important;
+}
+
+.admin-layout .sidebar-link:hover {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.admin-layout .sidebar-link.active {
+  color: #14223a !important;
+  background: #c9a45f !important;
+}
+
+.admin-layout .sidebar-submenu-link {
+  color: #aebbd0 !important;
+}
+
+.admin-layout .sidebar-submenu-link:hover,
+.admin-layout .sidebar-submenu-link.active {
+  color: #e5c17e !important;
+  background: rgba(201, 164, 95, 0.1) !important;
+}
+
+/* -----------------------------------------------------
+   6. COMMON ADMIN HEADINGS
+----------------------------------------------------- */
+
+.admin-layout .dashboard-heading h1,
+.admin-layout .reports-heading h1,
+.admin-layout .employee-page-heading h1,
+.admin-layout .employer-page-heading h1,
+.admin-layout .applications-heading h1,
+.admin-layout .candidates-heading h1,
+.admin-layout .jobs-heading h1,
+.admin-layout .staff-page-header h1,
+.admin-layout .services-header h1,
+.admin-layout .admin-settings-header h1 {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .dashboard-heading p,
+.admin-layout .reports-heading p,
+.admin-layout .employee-page-heading p,
+.admin-layout .employer-page-heading p {
+  color: var(--admin-muted) !important;
+}
+
+/* -----------------------------------------------------
+   7. DASHBOARD
+----------------------------------------------------- */
+
+.admin-layout .dashboard-page {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .dashboard-stat-card,
+.admin-layout .dashboard-panel {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+  box-shadow: var(--admin-shadow);
+}
+
+.admin-layout .dashboard-heading h1,
+.admin-layout .dashboard-stat-card h3,
+.admin-layout .dashboard-stat-card .stat-value,
+.admin-layout .panel-heading h2,
+.admin-layout .overview-list strong {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .dashboard-stat-card p,
+.admin-layout .panel-heading p,
+.admin-layout .overview-list span,
+.admin-layout .source-summary span,
+.admin-layout .activity-content p,
+.admin-layout .activity-content small {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .dashboard-table th {
+  color: var(--admin-muted) !important;
+  background: var(--admin-table-head) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .dashboard-table td {
+  color: var(--admin-muted) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .dashboard-table td strong {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .panel-heading {
+  border-color: var(--admin-border) !important;
+}
+
+/* Newer redesigned dashboard classes */
+
+.admin-layout .stat-label,
+.admin-layout .stat-description,
+.admin-layout .stat-open-icon {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .stat-value {
+  color: var(--admin-text) !important;
+}
+
+/* -----------------------------------------------------
+   8. REPORTS - OLD AND NEW CLASS NAMES
+----------------------------------------------------- */
+
+.admin-layout .reports-page {
+  background: var(--admin-page-bg) !important;
+  color: var(--admin-text) !important;
+}
+
+/* Support the redesigned reports variables */
+.admin-layout .reports-page {
+  --rpt-navy: var(--admin-text);
+  --rpt-text: var(--admin-text);
+  --rpt-muted: var(--admin-muted);
+  --rpt-border: var(--admin-border);
+  --rpt-bg: var(--admin-page-bg);
+}
+
+/* Current report cards and panels */
+.admin-layout .rpt-stat-card,
+.admin-layout .rpt-panel,
+.admin-layout .rpt-filter-panel,
+.admin-layout .rpt-tabs,
+.admin-layout .rpt-snapshot-item {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+  box-shadow: var(--admin-shadow);
+}
+
+.admin-layout .rpt-heading h1,
+.admin-layout .rpt-panel-heading h2,
+.admin-layout .rpt-stat-info strong,
+.admin-layout .rpt-snapshot-item strong {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .rpt-heading p,
+.admin-layout .rpt-panel-heading p,
+.admin-layout .rpt-stat-info span,
+.admin-layout .rpt-progress-label,
+.admin-layout .rpt-snapshot-label,
+.admin-layout .rpt-filter-intro span {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .rpt-filter-controls input {
+  background: var(--admin-input-bg) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .rpt-secondary-btn {
+  background: var(--admin-input-bg) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .rpt-tabs button {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .rpt-tabs button.active {
+  background: #263d5c !important;
+  color: #ffffff !important;
+  border-color: #354c6b !important;
+}
+
+.admin-layout .rpt-panel-heading,
+.admin-layout .rpt-table th,
+.admin-layout .rpt-table td {
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .rpt-table th {
+  background: var(--admin-table-head) !important;
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .rpt-table td {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .rpt-table .rpt-main-cell {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .rpt-table tbody tr:hover {
+  background: var(--admin-table-hover) !important;
+}
+
+.admin-layout .rpt-progress-track {
+  background: var(--admin-hover) !important;
+}
+
+.admin-layout .rpt-empty,
+.admin-layout .rpt-loading {
+  color: var(--admin-muted) !important;
+}
+
+/* Older report CSS, if still used */
+.admin-layout .report-panel,
+.admin-layout .report-summary-card {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .report-panel h2,
+.admin-layout .report-summary-card h2 {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .report-summary-card span {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .report-table th {
+  color: var(--admin-muted) !important;
+  background: var(--admin-table-head) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .report-table td {
+  color: var(--admin-muted) !important;
+  border-color: var(--admin-border) !important;
+}
+
+/* -----------------------------------------------------
+   9. ENQUIRIES
+----------------------------------------------------- */
+
+.admin-layout .employee-summary-card,
+.admin-layout .employee-enquiries-panel,
+.admin-layout .employer-summary-card,
+.admin-layout .employer-enquiries-panel,
+.admin-layout .employer-detail-card {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+  box-shadow: var(--admin-shadow);
+}
+
+.admin-layout .employee-summary-card span,
+.admin-layout .employer-summary-card span,
+.admin-layout .employee-table-heading p,
+.admin-layout .employer-table-heading p {
+  color: var(--admin-muted) !important;
+}
+
+.admin-layout .employee-summary-card strong,
+.admin-layout .employer-summary-card strong,
+.admin-layout .employee-table-heading h2,
+.admin-layout .employer-table-heading h2 {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .employee-filters,
+.admin-layout .employer-filters {
+  background: var(--admin-surface) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .employee-table th,
+.admin-layout .employer-table th {
+  color: var(--admin-muted) !important;
+  background: var(--admin-table-head) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .employee-table td,
+.admin-layout .employer-table td {
+  color: var(--admin-muted) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .employee-table tbody tr:hover,
+.admin-layout .employer-table tbody tr:hover {
+  background: var(--admin-table-hover) !important;
+}
+
+.admin-layout .employee-table .employee-name-cell,
+.admin-layout .employer-table .employer-name-cell strong {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .employee-modal,
+.admin-layout .employee-view-modal {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .employee-modal-heading,
+.admin-layout .employee-detail-grid > div {
+  border-color: var(--admin-border) !important;
+}
+
+/* -----------------------------------------------------
+   10. JOBS, CANDIDATES, APPLICATIONS AND STAFF
+----------------------------------------------------- */
+
+.admin-layout .jobs-table-card,
+.admin-layout .candidate-table-card,
+.admin-layout .application-table-card,
+.admin-layout .staff-table-card,
+.admin-layout .services-table-card,
+.admin-layout .job-form-card,
+.admin-layout .candidate-form-card,
+.admin-layout .application-form-card,
+.admin-layout .staff-form-card,
+.admin-layout .service-form-card {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+  box-shadow: var(--admin-shadow);
+}
+
+.admin-layout .jobs-table th,
+.admin-layout .candidate-table th,
+.admin-layout .application-table th,
+.admin-layout .staff-table th,
+.admin-layout .services-table th {
+  background: var(--admin-table-head) !important;
+  color: var(--admin-muted) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .jobs-table td,
+.admin-layout .candidate-table td,
+.admin-layout .application-table td,
+.admin-layout .staff-table td,
+.admin-layout .services-table td {
+  color: var(--admin-muted) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .jobs-table tbody tr:hover,
+.admin-layout .candidate-table tbody tr:hover,
+.admin-layout .application-table tbody tr:hover,
+.admin-layout .staff-table tbody tr:hover,
+.admin-layout .services-table tbody tr:hover {
+  background: var(--admin-table-hover) !important;
+}
+
+.admin-layout .jobs-filter-panel,
+.admin-layout .candidate-filters,
+.admin-layout .application-filters,
+.admin-layout .staff-toolbar,
+.admin-layout .services-toolbar {
+  background: var(--admin-surface) !important;
+  border-color: var(--admin-border) !important;
+}
+
+/* -----------------------------------------------------
+   11. FORMS AND SETTINGS
+----------------------------------------------------- */
+
+.admin-layout .add-enquiry-form,
+.admin-layout .employer-add-card,
+.admin-layout .job-form-card,
+.admin-layout .candidate-form-card,
+.admin-layout .application-form-card,
+.admin-layout .staff-form-card,
+.admin-layout .service-form-card,
+.admin-layout .settings-card {
+  background: var(--admin-surface) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .employer-detail-field {
+  background: var(--admin-hover) !important;
+  color: var(--admin-text) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .settings-card-heading,
+.admin-layout .rpt-panel-heading {
+  border-color: var(--admin-border) !important;
+}
+
+/* Inputs used throughout the admin panel only */
+.admin-layout input:not([type="checkbox"]):not([type="radio"]),
+.admin-layout select,
+.admin-layout textarea {
+  color: var(--admin-text);
+  background: var(--admin-input-bg);
+  border-color: var(--admin-border);
+}
+
+.admin-layout input::placeholder,
+.admin-layout textarea::placeholder {
+  color: var(--admin-muted);
+  opacity: 0.85;
+}
+
+.admin-layout input:focus,
+.admin-layout select:focus,
+.admin-layout textarea:focus {
+  color: var(--admin-text);
+  background: var(--admin-input-bg);
+  border-color: #c49a50 !important;
+  box-shadow: 0 0 0 3px rgba(196, 154, 80, 0.13) !important;
+  outline: none;
+}
+
+.admin-layout select option {
+  color: var(--admin-text);
+  background: var(--admin-surface);
+}
+
+/* Admin settings */
+.admin-layout .settings-card h2,
+.admin-layout .settings-card-heading h2,
+.admin-layout .settings-field label {
+  color: var(--admin-text) !important;
+}
+
+.admin-layout .settings-field input {
+  color: var(--admin-text) !important;
+  background: var(--admin-input-bg) !important;
+  border-color: var(--admin-border) !important;
+}
+
+/* -----------------------------------------------------
+   12. MODALS
+----------------------------------------------------- */
+
+.admin-layout .employee-modal,
+.admin-layout .employee-view-modal,
+.admin-layout .application-details-modal,
+.admin-layout .notification-dropdown {
+  color: var(--admin-text) !important;
+  background: var(--admin-surface) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.admin-layout .employee-modal-heading,
+.admin-layout .application-modal-header,
+.admin-layout .application-modal-footer {
+  border-color: var(--admin-border) !important;
+}
+
+/* -----------------------------------------------------
+   13. CHARTS
+----------------------------------------------------- */
+
+.admin-layout .recharts-cartesian-grid line {
+  stroke: var(--admin-border) !important;
+}
+
+.admin-layout .recharts-text {
+  fill: var(--admin-muted) !important;
+}
+
+.admin-layout .recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: var(--admin-surface) !important;
+  border: 1px solid var(--admin-border) !important;
+  color: var(--admin-text) !important;
+  border-radius: 10px !important;
+  box-shadow: var(--admin-shadow) !important;
+}
+
+.admin-layout .recharts-tooltip-item,
+.admin-layout .recharts-tooltip-label {
+  color: var(--admin-text) !important;
+}
+
+/* -----------------------------------------------------
+   14. NEUTRAL BUTTONS
+----------------------------------------------------- */
+
+.admin-layout .dashboard-refresh,
+.admin-layout .employee-refresh-button,
+.admin-layout .employee-reset-button,
+.admin-layout .employer-refresh-button,
+.admin-layout .employer-reset-button,
+.admin-layout .rpt-refresh-btn,
+.admin-layout .rpt-secondary-btn,
+.admin-layout .jobs-reset-btn,
+.admin-layout .candidate-reset-btn {
+  color: var(--admin-text);
+  background: var(--admin-surface);
+  border-color: var(--admin-border);
+}
+
+.admin-layout .dashboard-refresh:hover,
+.admin-layout .employee-refresh-button:hover,
+.admin-layout .employer-refresh-button:hover,
+.admin-layout .rpt-secondary-btn:hover {
+  background: var(--admin-hover);
+  border-color: #c49a50;
+}
+
+/* -----------------------------------------------------
+   15. ALERTS
+----------------------------------------------------- */
+
+html[data-theme="dark"] .admin-layout .employee-alert-error,
+html[data-theme="dark"] .admin-layout .employer-alert-error,
+html[data-theme="dark"] .admin-layout .dashboard-error,
+html[data-theme="dark"] .admin-layout .rpt-error,
+html[data-theme="dark"] .admin-layout .settings-alert.error {
+  background: #3a242b !important;
+  color: #ffc1c1 !important;
+  border-color: #71404a !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-alert-success,
+html[data-theme="dark"] .admin-layout .employer-alert-success,
+html[data-theme="dark"] .admin-layout .settings-alert.success {
+  background: #19362e !important;
+  color: #a8e0c1 !important;
+  border-color: #2c6551 !important;
+}
+
+/* -----------------------------------------------------
+   16. ACCESSIBILITY
+----------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-layout *,
+  .admin-layout *::before,
+  .admin-layout *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================================
+   DASHBOARD DARK THEME - CONTRAST CORRECTION
+===================================================== */
+
+html[data-theme="dark"] .admin-layout .dashboard-page {
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+
+  --dash-navy: #edf2f9;
+  --dash-gold: #d6b16b;
+  --dash-muted: #b1bfd2;
+  --dash-border: #354861;
+  --dash-card: #17263b;
+}
+
+/* Page heading - remove dark banner appearance */
+html[data-theme="dark"] .admin-layout .dashboard-heading {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-heading h1 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-heading p {
+  color: #b1bfd2 !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-eyebrow {
+  color: #dfbb77 !important;
+}
+
+/* Summary cards */
+html[data-theme="dark"] .admin-layout .dashboard-stat-card {
+  background: #17263b !important;
+  border: 1px solid #354861 !important;
+  color: #edf2f9 !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16) !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-stat-card:hover {
+  background: #1c3049 !important;
+  border-color: #b9914d !important;
+}
+
+html[data-theme="dark"] .admin-layout .stat-label {
+  color: #bdc9d9 !important;
+  font-size: 12px;
+}
+
+html[data-theme="dark"] .admin-layout .stat-value {
+  color: #ffffff !important;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+html[data-theme="dark"] .admin-layout .stat-description {
+  color: #aebbd0 !important;
+}
+
+html[data-theme="dark"] .admin-layout .stat-open-icon {
+  color: #c4a56c !important;
+}
+
+/* Summary card icons */
+html[data-theme="dark"] .admin-layout .stat-icon.blue {
+  background: #263b5a !important;
+  color: #a7c2ff !important;
+}
+
+html[data-theme="dark"] .admin-layout .stat-icon.amber {
+  background: #3b3326 !important;
+  color: #e6c17c !important;
+}
+
+html[data-theme="dark"] .admin-layout .stat-icon.purple {
+  background: #342c4e !important;
+  color: #c5b2fa !important;
+}
+
+html[data-theme="dark"] .admin-layout .stat-icon.green {
+  background: #1d4039 !important;
+  color: #8ad5b4 !important;
+}
+
+html[data-theme="dark"] .admin-layout .stat-icon.rose {
+  background: #432b36 !important;
+  color: #f1a7b7 !important;
+}
+
+html[data-theme="dark"] .admin-layout .stat-icon.teal {
+  background: #1d3c48 !important;
+  color: #8dd9e2 !important;
+}
+
+/* Analytics and recruitment panels */
+html[data-theme="dark"] .admin-layout .dashboard-panel {
+  background: #17263b !important;
+  border: 1px solid #354861 !important;
+  color: #edf2f9 !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16) !important;
+}
+
+html[data-theme="dark"] .admin-layout .panel-heading {
+  border-bottom-color: #354861 !important;
+}
+
+html[data-theme="dark"] .admin-layout .panel-heading h2 {
+  color: #f2f5fa !important;
+}
+
+html[data-theme="dark"] .admin-layout .panel-heading p {
+  color: #aebbd0 !important;
+}
+
+html[data-theme="dark"] .admin-layout .panel-kicker {
+  color: #d8b779 !important;
+}
+
+html[data-theme="dark"] .admin-layout .panel-icon {
+  background: #303b4a !important;
+  color: #e1bd79 !important;
+}
+
+/* Recruitment pipeline */
+html[data-theme="dark"] .admin-layout .pipeline-title strong {
+  color: #edf2f9 !important;
+}
+
+html[data-theme="dark"] .admin-layout .pipeline-title span {
+  color: #b1bfd2 !important;
+}
+
+html[data-theme="dark"] .admin-layout .pipeline-row > span {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"] .admin-layout .pipeline-row > strong {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"] .admin-layout .pipeline-track {
+  background: #304159 !important;
+}
+
+html[data-theme="dark"] .admin-layout .gold-fill {
+  background: linear-gradient(90deg, #ba9048, #e2c17f) !important;
+}
+
+html[data-theme="dark"] .admin-layout .navy-fill {
+  background: linear-gradient(90deg, #718eae, #b2c5de) !important;
+}
+
+html[data-theme="dark"] .admin-layout .pipeline-divider {
+  background: #354861 !important;
+}
+
+/* Dashboard tables */
+html[data-theme="dark"] .admin-layout .dashboard-table th {
+  color: #b9c5d6 !important;
+  background: #20334c !important;
+  border-color: #354861 !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-table td {
+  color: #bdc9d9 !important;
+  background: transparent !important;
+  border-color: #304159 !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-table td strong {
+  color: #f1f4fa !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-table td small {
+  color: #a9b7ca !important;
+}
+
+/* Recent activity */
+html[data-theme="dark"] .admin-layout .activity-item strong {
+  color: #f1f4fa !important;
+}
+
+html[data-theme="dark"] .admin-layout .activity-item p {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"] .admin-layout .activity-item small {
+  color: #a3b2c6 !important;
+}
+
+html[data-theme="dark"] .admin-layout .activity-item {
+  border-color: #354861 !important;
+}
+
+html[data-theme="dark"] .admin-layout .activity-dot {
+  background: #d6b16b !important;
+  border-color: #594a32 !important;
+}
+
+/* Chart readability */
+html[data-theme="dark"] .admin-layout .recharts-cartesian-grid line {
+  stroke: #354861 !important;
+}
+
+html[data-theme="dark"] .admin-layout .recharts-text {
+  fill: #bdc9d9 !important;
+}
+
+html[data-theme="dark"] .admin-layout .recharts-legend-item-text {
+  color: #d4deeb !important;
+}
+
+html[data-theme="dark"] .admin-layout .recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: #20334c !important;
+  border: 1px solid #435875 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .admin-layout .recharts-tooltip-item,
+html[data-theme="dark"] .admin-layout .recharts-tooltip-label {
+  color: #ffffff !important;
+}
+
+/* Empty and error messages */
+html[data-theme="dark"] .admin-layout .dashboard-empty {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-error {
+  background: #38272d !important;
+  border-color: #754650 !important;
+  color: #ffc1c8 !important;
+}
+
+/* Neutral buttons */
+html[data-theme="dark"] .admin-layout .dashboard-refresh,
+html[data-theme="dark"] .admin-layout .panel-link {
+  background: #20334c !important;
+  color: #edf2f9 !important;
+  border-color: #43536a !important;
+}
+
+html[data-theme="dark"] .admin-layout .dashboard-refresh:hover,
+html[data-theme="dark"] .admin-layout .panel-link:hover {
+  background: #2b405c !important;
+  border-color: #c49a50 !important;
+}
+
+/* =====================================================
+   EMPLOYEE ENQUIRIES - DARK THEME
+   Scoped only to the admin Employee Enquiries page.
+===================================================== */
+
+html[data-theme="dark"] .admin-layout .employee-enquiries-page {
+  color: #edf2f9 !important;
+}
+
+/* Page heading */
+html[data-theme="dark"] .admin-layout .employee-page-heading h1 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-page-heading p {
+  color: #b6c4d7 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-page-heading > div:first-child > span {
+  color: #d9b875 !important;
+}
+
+/* Summary card */
+html[data-theme="dark"] .admin-layout .employee-summary-card {
+  background: #172941 !important;
+  border: 1px solid #354a65 !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-summary-card span {
+  color: #b9c7d9 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-summary-card strong {
+  color: #ffffff !important;
+  font-size: 26px;
+}
+
+html[data-theme="dark"] .admin-layout .employee-summary-icon {
+  color: #e4c17c !important;
+  background: #344158 !important;
+}
+
+/* Main enquiry panel */
+html[data-theme="dark"] .admin-layout .employee-enquiries-panel {
+  background: #172941 !important;
+  border: 1px solid #354a65 !important;
+  color: #edf2f9 !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.16) !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-table-heading h2 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-table-heading p {
+  color: #afbed1 !important;
+}
+
+/* Search */
+html[data-theme="dark"] .admin-layout .employee-filter-search {
+  background: #101e32 !important;
+  border: 1px solid #536780 !important;
+  color: #bdcce0 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-filter-search:focus-within {
+  border-color: #d0aa65 !important;
+  box-shadow: 0 0 0 3px rgba(201, 160, 82, 0.12) !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-filter-search input {
+  background: transparent !important;
+  color: #f3f6fb !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-filter-search input::placeholder {
+  color: #9eafc4 !important;
+  opacity: 1 !important;
+}
+
+/* Filter dropdowns */
+html[data-theme="dark"] .admin-layout .employee-filters select {
+  color: #e7edf6 !important;
+  background: #101e32 !important;
+  border: 1px solid #536780 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-filters select:focus {
+  border-color: #d0aa65 !important;
+  box-shadow: 0 0 0 3px rgba(201, 160, 82, 0.12) !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-filters select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* Table header */
+html[data-theme="dark"] .admin-layout .employee-table thead th {
+  color: #e0e8f3 !important;
+  background: #243a55 !important;
+  border-bottom: 1px solid #465d78 !important;
+  font-weight: 750 !important;
+}
+
+/* Table rows */
+html[data-theme="dark"] .admin-layout .employee-table tbody td {
+  color: #c5d1e0 !important;
+  background: transparent !important;
+  border-bottom: 1px solid #354a65 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-table tbody tr {
+  background: transparent !important;
+  transition: background 0.2s ease !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-table tbody tr:hover {
+  background: #203751 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-table tbody tr:hover td {
+  background: transparent !important;
+}
+
+/* Customer names */
+html[data-theme="dark"] .admin-layout .employee-table .employee-name-cell {
+  color: #ffffff !important;
+  font-weight: 750 !important;
+}
+
+/* Additional information */
+html[data-theme="dark"] .admin-layout .employee-remark-cell {
+  color: #b9c7d9 !important;
+}
+
+/* View button */
+html[data-theme="dark"] .admin-layout .employee-view-button {
+  color: #91baff !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-view-button:hover {
+  color: #ffffff !important;
+  background: #263f61 !important;
+  border-color: #49658a !important;
+}
+
+/* Delete button */
+html[data-theme="dark"] .admin-layout .employee-delete-button {
+  color: #e5bac0 !important;
+  background: #382830 !important;
+  border: 1px solid #77505a !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-delete-button:hover {
+  color: #ffffff !important;
+  background: #703b45 !important;
+  border-color: #a65e69 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-delete-button:disabled {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+}
+
+/* Refresh button */
+html[data-theme="dark"] .admin-layout .employee-refresh-button {
+  color: #e4ebf5 !important;
+  background: #213751 !important;
+  border: 1px solid #435a76 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-refresh-button:hover {
+  background: #2b4665 !important;
+  border-color: #c9a052 !important;
+}
+
+/* Add enquiry button */
+html[data-theme="dark"] .admin-layout .employee-add-button {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-add-button:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+}
+
+/* Empty and loading states */
+html[data-theme="dark"] .admin-layout .employee-empty {
+  color: #b9c7d9 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-empty p {
+  color: #b9c7d9 !important;
+}
+
+/* Alerts */
+html[data-theme="dark"] .admin-layout .employee-alert-error {
+  color: #ffc5c9 !important;
+  background: #3b252d !important;
+  border: 1px solid #784751 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-alert-success {
+  color: #a8e5c5 !important;
+  background: #19392f !important;
+  border: 1px solid #326b54 !important;
+}
+
+/* Modal */
+html[data-theme="dark"] .admin-layout .employee-modal {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+  border: 1px solid #435975 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-modal-heading {
+  border-color: #3b506b !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-modal-heading h2,
+html[data-theme="dark"] .admin-layout .employee-edit-section h3 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-modal-heading p {
+  color: #afbed1 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-modal-close {
+  color: #edf2f9 !important;
+  background: #243a55 !important;
+  border-color: #435975 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-detail-grid span {
+  color: #aebed1 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-detail-grid strong {
+  color: #f0f4fa !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-detail-full {
+  background: #203751 !important;
+}
+
+/* Modal form fields */
+html[data-theme="dark"] .admin-layout .employee-form-grid label {
+  color: #e5ecf6 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-form-grid input,
+html[data-theme="dark"] .admin-layout .employee-form-grid select,
+html[data-theme="dark"] .admin-layout .employee-form-grid textarea {
+  color: #f3f6fb !important;
+  background: #101e32 !important;
+  border-color: #536780 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-form-grid input::placeholder,
+html[data-theme="dark"] .admin-layout .employee-form-grid textarea::placeholder {
+  color: #9eafc4 !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-form-grid input:focus,
+html[data-theme="dark"] .admin-layout .employee-form-grid select:focus,
+html[data-theme="dark"] .admin-layout .employee-form-grid textarea:focus {
+  border-color: #d0aa65 !important;
+  box-shadow: 0 0 0 3px rgba(201, 160, 82, 0.12) !important;
+}
+
+/* Modal footer */
+html[data-theme="dark"] .admin-layout .employee-modal-footer {
+  border-color: #3b506b !important;
+}
+
+html[data-theme="dark"] .admin-layout .employee-cancel-button {
+  color: #edf2f9 !important;
+  background: #243a55 !important;
+  border-color: #536780 !important;
+}
+
+/* Responsive table readability */
+@media (max-width: 650px) {
+  html[data-theme="dark"] .admin-layout .employee-table {
+    background: #172941 !important;
+  }
+}
+
+
+
+
+/* =========================================================
+   HADI HR CONSULTANCY
+   ADD EMPLOYEE ENQUIRY - DARK THEME FIX
+   Only affects /admin/employee-enquiries/add
+========================================================= */
+
+/* PAGE BACKGROUND */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-content-area
+.add-enquiry-page:has(.add-enquiry-form #full_name) {
+  min-height: 100vh !important;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* BACK BUTTON */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-back {
+  color: #b7c5d8 !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-back:hover {
+  color: #e4c17c !important;
+}
+
+/* PAGE HEADING */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-eyebrow {
+  color: #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-heading h1 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-heading p {
+  color: #aebdd0 !important;
+}
+
+/* MAIN FORM CONTAINER */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-form {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354861 !important;
+  border-top: 3px solid #c9a052 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22) !important;
+}
+
+/* REMOVE UNWANTED WHITE FIELD BOXES */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-grid .add-field {
+  background: #1e3048 !important;
+  border: 1px solid #354a64 !important;
+  border-radius: 10px !important;
+  padding: 15px !important;
+  transition: background 0.2s ease, border-color 0.2s ease !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-grid .add-field:hover {
+  background: #233750 !important;
+  border-color: #8f7547 !important;
+}
+
+/* FIELD LABELS */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field label {
+  color: #e5edf7 !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+/* INPUTS, SELECTS AND TEXTAREAS */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field input:not([type="file"]),
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field select,
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field textarea {
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border: 1px solid #465b75 !important;
+  border-radius: 7px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Placeholder text */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field input::placeholder,
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field textarea::placeholder {
+  color: #91a2b8 !important;
+  opacity: 1 !important;
+}
+
+/* Focus effect */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field input:focus,
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field select:focus,
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field textarea:focus {
+  background: #13243b !important;
+  color: #ffffff !important;
+  border-color: #c9a052 !important;
+  box-shadow: 0 0 0 3px rgba(201, 160, 82, 0.12) !important;
+}
+
+/* Dropdown options */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field select option {
+  color: #f1f5fb !important;
+  background: #17263b !important;
+}
+
+/* RESUME UPLOAD */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field input[type="file"] {
+  color: #cbd6e5 !important;
+  background: #101e32 !important;
+  border: 1px dashed #526781 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field input[type="file"]::file-selector-button {
+  color: #16263c !important;
+  background: #d6b16b !important;
+  border: none !important;
+  border-radius: 6px !important;
+  font-weight: 700 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field input[type="file"]::file-selector-button:hover {
+  background: #e2c17d !important;
+}
+
+/* FILE HELP TEXT */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-field small {
+  color: #a5b4c7 !important;
+}
+
+/* ADDITIONAL INFORMATION / MESSAGE */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-full-field {
+  background: #1e3048 !important;
+  border: 1px solid #354a64 !important;
+  border-radius: 10px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-full-field label {
+  color: #e5edf7 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-full-field textarea {
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border: 1px solid #465b75 !important;
+}
+
+/* ERROR MESSAGE */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+}
+
+/* FORM ACTION DIVIDER */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-actions {
+  border-top-color: #354861 !important;
+}
+
+/* SAVE BUTTON */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-save {
+  color: #17263b !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-save:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #aa8548 !important;
+  border-color: #aa8548 !important;
+}
+
+/* CANCEL BUTTON */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-cancel {
+  color: #e1e9f4 !important;
+  background: #263a55 !important;
+  border: 1px solid #465c77 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-cancel:hover:not(:disabled) {
+  background: #344d6c !important;
+  border-color: #7589a5 !important;
+}
+
+/* DISABLED BUTTONS */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-save:disabled,
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form #full_name)
+.add-enquiry-cancel:disabled {
+  opacity: 0.55 !important;
+  cursor: not-allowed !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .add-enquiry-page:has(.add-enquiry-form #full_name) {
+    background: #0c1422 !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .add-enquiry-page:has(.add-enquiry-form #full_name)
+  .add-enquiry-form {
+    padding: 20px 16px !important;
+  }
+}
+
+
+
+
+
+/* =========================================================
+   EMPLOYER ENQUIRIES - COMPLETE DARK THEME
+   Scoped to the admin Employer Enquiries page only.
+========================================================= */
+
+/* PAGE BACKGROUND */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page {
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+  min-height: 100vh;
+}
+
+/* PAGE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-page-heading h1 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-page-heading p {
+  color: #b5c3d5 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-page-heading > div:first-child > span {
+  color: #d6b16b !important;
+}
+
+/* SUMMARY CARD */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-summary-card {
+  background: #172941 !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-summary-card span {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-summary-card strong {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-summary-icon {
+  color: #e4c17c !important;
+  background: #344158 !important;
+}
+
+/* TABLE PANEL */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-enquiries-panel {
+  background: #172941 !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.16) !important;
+}
+
+/* TABLE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table-heading {
+  background: #172941 !important;
+  border-color: #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table-heading h2 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table-heading p {
+  color: #aebdd0 !important;
+}
+
+/* FILTER CONTAINER */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filters {
+  background: #172941 !important;
+  border-color: #354a65 !important;
+}
+
+/* SEARCH BOX */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filter-search {
+  color: #bdcce0 !important;
+  background: #101e32 !important;
+  border: 1px solid #536780 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filter-search:focus-within {
+  border-color: #d0aa65 !important;
+  box-shadow: 0 0 0 3px rgba(201, 160, 82, 0.12) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filter-search input {
+  color: #f3f6fb !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filter-search input::placeholder {
+  color: #9eafc4 !important;
+  opacity: 1 !important;
+}
+
+/* FILTER SELECT */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filters select {
+  color: #e7edf6 !important;
+  background: #101e32 !important;
+  border: 1px solid #536780 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filters select:focus {
+  border-color: #d0aa65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-filters select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* TABLE HEADER */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table thead {
+  background: #243a55 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table th {
+  color: #e0e8f3 !important;
+  background: #243a55 !important;
+  border-bottom: 1px solid #465d78 !important;
+}
+
+/* TABLE BODY */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table tbody tr {
+  background: #172941 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table td {
+  color: #c5d1e0 !important;
+  background: transparent !important;
+  border-bottom: 1px solid #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table tbody tr:hover {
+  background: #203751 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-table tbody tr:hover td {
+  background: transparent !important;
+}
+
+/* COMPANY NAME AND CONTACT PERSON */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-name-cell strong {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-name-cell small {
+  color: #aebdd0 !important;
+}
+
+/* VIEW BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-view-button {
+  color: #b9d2ff !important;
+  background: #263e5d !important;
+  border: 1px solid #435d7e !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-view-button:hover {
+  color: #ffffff !important;
+  background: #365579 !important;
+  border-color: #7694b9 !important;
+}
+
+/* DELETE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-delete-button {
+  color: #f1c2c6 !important;
+  background: #382830 !important;
+  border: 1px solid #77505a !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-delete-button:hover {
+  color: #ffffff !important;
+  background: #703b45 !important;
+  border-color: #a65e69 !important;
+}
+
+/* REFRESH BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-refresh-button {
+  color: #e4ebf5 !important;
+  background: #213751 !important;
+  border: 1px solid #435a76 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-refresh-button:hover {
+  background: #2b4665 !important;
+  border-color: #c9a052 !important;
+}
+
+/* ADD ENQUIRY BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-add-button {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-add-button:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+}
+
+/* ALERT MESSAGES */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-alert-error {
+  color: #ffc5c9 !important;
+  background: #3b252d !important;
+  border-color: #784751 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-alert-success {
+  color: #a8e5c5 !important;
+  background: #19392f !important;
+  border-color: #326b54 !important;
+}
+
+/* EMPTY AND LOADING STATES */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-empty {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-empty p {
+  color: #bdc9d9 !important;
+}
+
+/* ACTION BUTTON GROUP */
+html[data-theme="dark"]
+.admin-layout
+.employer-enquiries-page .employer-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .employer-enquiries-page {
+    background: #0c1422 !important;
+  }
+}
+
+
+
+
+/* =========================================================
+   EMPLOYER ENQUIRY DETAILS - COMPLETE DARK THEME FIX
+   Only admin Employer Enquiry Details page.
+========================================================= */
+
+/* 1. PAGE BACKGROUND */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page {
+  min-height: 100vh !important;
+  background:
+    radial-gradient(
+      circle at 95% 5%,
+      rgba(201, 160, 82, 0.06),
+      transparent 25%
+    ),
+    #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* 2. BACK BUTTON */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-back {
+  color: #c1ccdc !important;
+  background: #20334c !important;
+  border-color: #3d536f !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-back:hover {
+  color: #f1d18c !important;
+  background: #293f5c !important;
+  border-color: #c9a052 !important;
+}
+
+/* 3. PAGE HEADING */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-eyebrow {
+  color: #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-header h1 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-header p {
+  color: #b4c2d5 !important;
+}
+
+/* 4. ENQUIRY ID BADGE */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-id {
+  color: #efd39c !important;
+  background: #2b3545 !important;
+  border-color: #62543a !important;
+}
+
+/* 5. MAIN INFORMATION CARD */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-card {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-card::before {
+  background: linear-gradient(
+    90deg,
+    #ad8546,
+    #e0c17f,
+    #ad8546
+  ) !important;
+}
+
+/* 6. CARD HEADING */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-card-heading {
+  border-bottom-color: #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-heading-icon {
+  color: #e2c17f !important;
+  background: #344158 !important;
+  border-color: #58637a !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-card-heading h2 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-card-heading p {
+  color: #b2bfd2 !important;
+}
+
+/* 7. COMPANY INFORMATION FIELD BOXES */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-field {
+  background: #20334c !important;
+  border: 1px solid #3b506b !important;
+  color: #edf2f9 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-field:hover {
+  background: #263c57 !important;
+  border-color: #927746 !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* 8. FIELD LABELS */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-label {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-label svg {
+  color: #dfba73 !important;
+}
+
+/* 9. ACTUAL COMPANY VALUES - IMPORTANT */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-value {
+  color: #ffffff !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+}
+
+/* 10. RECRUITMENT REQUIREMENTS BOX */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-requirements {
+  background: #20334c !important;
+  border: 1px solid #3b506b !important;
+  color: #edf2f9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-requirements:hover {
+  background: #263c57 !important;
+  border-color: #927746 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page
+.employer-detail-requirements .employer-detail-label {
+  color: #e4c27f !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-requirements p {
+  color: #edf2f9 !important;
+}
+
+/* 11. ALERTS */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-alert-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border-color: #754650 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-alert-success {
+  color: #a8e5c5 !important;
+  background: #19392f !important;
+  border-color: #326b54 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border-color: #754650 !important;
+}
+
+/* 12. EDIT FORM FIELDS - FOR FUTURE EDITING */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-form-group label {
+  color: #e5edf7 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-form-group input,
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-form-group select,
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-form-group textarea {
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border-color: #465b75 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-form-group input::placeholder,
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-form-group textarea::placeholder {
+  color: #9eafc4 !important;
+}
+
+/* 13. FORM ACTIONS */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-form-actions {
+  border-top-color: #354861 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-cancel {
+  color: #edf2f9 !important;
+  background: #263a55 !important;
+  border-color: #465c77 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-page .employer-detail-save {
+  color: #17263b !important;
+  background: #d6b16b !important;
+  border-color: #d6b16b !important;
+}
+
+/* 14. LOADING STATE */
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-loading {
+  color: #bdc9d9 !important;
+  background: #0c1422 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-loading p {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.employer-detail-loading .employer-loading-icon {
+  color: #d6b16b !important;
+}
+
+/* 15. RESPONSIVE */
+
+@media (max-width: 650px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .employer-detail-page {
+    background: #0c1422 !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .employer-detail-page .employer-detail-card {
+    background: #17263b !important;
+  }
+}
+
+
+
+
+
+/* =========================================================
+   EMPLOYEE ENQUIRY DETAILS - DARK THEME
+   Only targets the read-only View Enquiry page.
+========================================================= */
+
+/* PAGE BACKGROUND */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-content-area
+.add-enquiry-page:has(.add-enquiry-form input[readonly]) {
+  min-height: 100vh !important;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* BACK BUTTON */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-back {
+  color: #c1ccdc !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-back:hover {
+  color: #e4c17c !important;
+}
+
+/* PAGE HEADING */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-eyebrow {
+  color: #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-heading h1 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-heading p {
+  color: #b5c3d5 !important;
+}
+
+/* MAIN DETAILS CARD */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-form {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  border-top: 3px solid #c9a052 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* INDIVIDUAL DETAIL BOXES */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-grid .add-field {
+  background: #20334c !important;
+  border: 1px solid #3b506b !important;
+  border-radius: 9px !important;
+  color: #edf2f9 !important;
+  transition: background 0.2s ease, border-color 0.2s ease !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-grid .add-field:hover {
+  background: #263c57 !important;
+  border-color: #927746 !important;
+}
+
+/* FIELD LABELS */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-field label {
+  color: #bdc9d9 !important;
+  font-size: 11px !important;
+  font-weight: 650 !important;
+}
+
+/* IMPORTANT:
+   Remove dark rectangular input backgrounds.
+   These are read-only display values, not editable fields.
+*/
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-field input:read-only {
+  display: block !important;
+  width: 100% !important;
+  min-height: 19px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+
+  color: #ffffff !important;
+  background: transparent !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  line-height: 1.6 !important;
+  cursor: default !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Fallback for all read-only controls */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-field input[readonly]:focus {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* MESSAGE / ADDITIONAL INFORMATION CONTAINER */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-full-field {
+  margin-top: 16px;
+  padding: 18px !important;
+  background: #20334c !important;
+  border: 1px solid #3b506b !important;
+  border-radius: 9px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-full-field label {
+  color: #bdc9d9 !important;
+}
+
+/* MESSAGE TEXTAREA */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-full-field textarea:read-only {
+  width: 100% !important;
+  min-height: 100px !important;
+  padding: 13px !important;
+  margin-top: 10px !important;
+
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+
+  border: 1px solid #465b75 !important;
+  border-radius: 7px !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 1.8 !important;
+  resize: vertical;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #f1f5fb !important;
+}
+
+/* RESUME LINK */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-resume-link {
+  color: #c9dafa !important;
+  background: #263d5a !important;
+  border: 1px solid #455e7c !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-resume-link:hover {
+  color: #ffffff !important;
+  background: #304b6c !important;
+  border-color: #c9a052 !important;
+}
+
+/* ERROR MESSAGE */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly])
+.add-enquiry-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+}
+
+/* LOADING TEXT */
+
+html[data-theme="dark"]
+.admin-layout
+.add-enquiry-page:has(.add-enquiry-form input[readonly]) > p {
+  color: #bdc9d9 !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .add-enquiry-page:has(.add-enquiry-form input[readonly]) {
+    padding: 18px 14px 35px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .add-enquiry-page:has(.add-enquiry-form input[readonly])
+  .add-enquiry-form {
+    padding: 19px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .add-enquiry-page:has(.add-enquiry-form input[readonly])
+  .add-enquiry-grid .add-field {
+    padding: 13px !important;
+  }
+}
+
+
+
+
+
+/* =========================================================
+   JOB MANAGEMENT - COMPLETE DARK THEME
+   Scoped only to the admin Jobs page.
+========================================================= */
+
+/* PAGE */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page {
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* PAGE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-heading h2 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-heading p {
+  color: #b5c3d5 !important;
+}
+
+/* ADD JOB BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-add-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-add-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+  border-color: #b9914d !important;
+}
+
+/* FILTER PANEL */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-panel {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* SEARCH INPUT */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-panel input {
+  color: #f1f5fb !important;
+  background: #172941 !important;
+  border: 1px solid #435873 !important;
+  border-radius: 8px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-panel input::placeholder {
+  color: #9eafc4 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-panel input:focus {
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+/* FILTER DROPDOWNS */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-panel select {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+  border: 1px solid #435873 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-panel select:focus {
+  border-color: #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-panel select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* FILTER BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-filter-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+}
+
+/* RESET BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-reset-btn {
+  color: #e3eaf4 !important;
+  background: #263a55 !important;
+  border: 1px solid #465c77 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-reset-btn:hover {
+  color: #ffffff !important;
+  background: #344d6c !important;
+  border-color: #c9a052 !important;
+}
+
+/* TABLE CARD */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-table-card {
+  background: #172941 !important;
+  border: 1px solid #354a65 !important;
+  border-radius: 11px !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* TABLE */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-table {
+  background: #172941 !important;
+  color: #edf2f9 !important;
+}
+
+/* TABLE HEADER */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-table th {
+  color: #e2eaf4 !important;
+  background: #243a55 !important;
+  border-bottom: 1px solid #465d78 !important;
+}
+
+/* TABLE ROWS */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-table td {
+  color: #c5d1e0 !important;
+  background: transparent !important;
+  border-top: 1px solid #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-table tbody tr {
+  background: #172941 !important;
+  transition: background 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-table tbody tr:hover {
+  background: #203751 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-table tbody tr:hover td {
+  background: transparent !important;
+}
+
+/* JOB TITLE */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-title-cell strong {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-title-cell span {
+  color: #aebdd0 !important;
+}
+
+/* IMAGE PLACEHOLDER */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-image-placeholder {
+  color: #e4c17c !important;
+  background: #354158 !important;
+}
+
+/* APPLICANTS COUNT */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-applicant-count {
+  color: #edf2f9 !important;
+}
+
+/* JOB STATUS BADGES - KEEP STATUS COLORS */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-status.published {
+  color: #8ee0b5 !important;
+  background: #194b39 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-status.draft {
+  color: #f3ce83 !important;
+  background: #493a22 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-status.closed {
+  color: #ffaaaa !important;
+  background: #502c34 !important;
+}
+
+/* ACTION BUTTONS */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-actions button {
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-action-edit {
+  color: #e4c17c !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-action-edit:hover {
+  color: #ffdf9c !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-action-link {
+  color: #91bcff !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-action-link:hover {
+  color: #c0d8ff !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-action-delete {
+  color: #ff999f !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-action-delete:hover {
+  color: #ffc3c7 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-actions button:disabled {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+}
+
+/* LOADING AND EMPTY MESSAGE */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-message {
+  color: #bdc9d9 !important;
+  background: #172941 !important;
+}
+
+/* RESULT COUNT */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-results-count {
+  color: #aebdd0 !important;
+}
+
+/* SUCCESS AND ERROR ALERTS */
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-success {
+  color: #a8e5c5 !important;
+  background: #19392f !important;
+  border: 1px solid #326b54 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.jobs-page .jobs-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .jobs-page {
+    background: #0c1422 !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .jobs-page .jobs-table-card {
+    background: #172941 !important;
+  }
+}
+
+
+
+
+/* =========================================================
+   HADI HR CONSULTANCY
+   ADD JOB + EDIT JOB - DARK THEME FIX
+   Admin only. Public job pages are unaffected.
+========================================================= */
+
+/* PAGE BACKGROUND */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page {
+  min-height: 100vh;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* PAGE HEADING */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-form-heading h2 {
+  color: #f4f7fc !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-form-heading p {
+  color: #b4c2d5 !important;
+}
+
+/* MAIN FORM CARD */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-form-card {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  border-top: 3px solid #c9a052 !important;
+  border-radius: 13px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* FORM GRID */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-form-grid {
+  color: #edf2f9 !important;
+}
+
+/* FIELD LABELS - MAIN FIX */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field label {
+  color: #dce6f3 !important;
+  font-size: 12px !important;
+  font-weight: 650 !important;
+}
+
+/* INPUTS, SELECTS AND TEXTAREAS */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field input,
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field select,
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field textarea {
+  width: 100%;
+  color: #f2f6fc !important;
+  background: #101e32 !important;
+  border: 1px solid #455b76 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+  box-shadow: none;
+  font-size: 12px !important;
+}
+
+/* PLACEHOLDERS */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field input::placeholder,
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field textarea::placeholder {
+  color: #94a6bc !important;
+  opacity: 1 !important;
+}
+
+/* FOCUS */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field input:focus,
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field select:focus,
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field textarea:focus {
+  color: #ffffff !important;
+  background: #14243a !important;
+  border-color: #c9a052 !important;
+  box-shadow: 0 0 0 3px rgba(201, 160, 82, 0.12) !important;
+}
+
+/* DROPDOWN OPTIONS */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field select option {
+  color: #edf2f9 !important;
+  background: #17263b !important;
+}
+
+/* HELPER TEXT */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-field small {
+  color: #aebdd0 !important;
+  font-size: 11px !important;
+  line-height: 1.6;
+}
+
+/* IMAGE UPLOAD BOX */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-upload-box {
+  color: #e5c47f !important;
+  background: #20334c !important;
+  border: 1px dashed #a98b52 !important;
+  border-radius: 8px !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-upload-box:hover {
+  color: #ffffff !important;
+  background: #293f5c !important;
+  border-color: #d6b16b !important;
+}
+
+/* FILE INPUT */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-upload-box input[type="file"] {
+  color: #dce6f3 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page input[type="file"]::file-selector-button {
+  color: #17263b !important;
+  background: #d6b16b !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 7px 12px !important;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* IMAGE PREVIEW */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-image-preview {
+  color: #edf2f9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-image-preview button {
+  color: #ffaaaa !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-image-preview button:hover {
+  color: #ffced1 !important;
+}
+
+/* FORM FOOTER */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-form-footer {
+  border-color: #354a65 !important;
+}
+
+/* SAVE BUTTON */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-save-btn {
+  color: #17263b !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  font-weight: 750 !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-save-btn:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #ad8646 !important;
+  border-color: #ad8646 !important;
+  transform: translateY(-1px);
+}
+
+/* CANCEL BUTTON */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-cancel-btn {
+  color: #e2eaf5 !important;
+  background: #263a55 !important;
+  border: 1px solid #465c77 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-cancel-btn:hover {
+  color: #ffffff !important;
+  background: #344d6c !important;
+  border-color: #7187a3 !important;
+}
+
+/* DISABLED BUTTONS */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-save-btn:disabled,
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-cancel-btn:disabled {
+  opacity: 0.55 !important;
+  cursor: not-allowed !important;
+}
+
+/* ERROR MESSAGE */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-form-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+  border-radius: 8px !important;
+}
+
+/* LOADING AND EMPTY FORM STATES */
+
+html[data-theme="dark"]
+.admin-layout
+.job-form-page .job-form-card p {
+  color: #bdc9d9 !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .job-form-page {
+    background: #0c1422 !important;
+    padding: 14px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .job-form-page .job-form-card {
+    padding: 16px !important;
+  }
+}
+
+
+
+/* =========================================================
+   HADI HR CONSULTANCY
+   CANDIDATE MANAGEMENT - DARK THEME
+   Scoped only to the admin Candidates page.
+========================================================= */
+
+/* PAGE */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page {
+  min-height: 100vh !important;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* PAGE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidates-heading h2 {
+  color: #f4f7fc !important;
+  font-size: 24px;
+  font-weight: 750;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidates-heading p {
+  color: #b1bfd2 !important;
+}
+
+/* ADD CANDIDATE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-add-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  border-radius: 8px;
+  font-weight: 750;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-add-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+  border-color: #b9914d !important;
+  transform: translateY(-1px);
+}
+
+/* FILTER BAR */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filters {
+  background: transparent !important;
+}
+
+/* SEARCH INPUT */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filters input {
+  color: #f1f5fb !important;
+  background: #172941 !important;
+  border: 1px solid #435873 !important;
+  border-radius: 8px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filters input::placeholder {
+  color: #9eafc4 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filters input:focus {
+  color: #ffffff !important;
+  background: #1a2d45 !important;
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+/* JOB AND STAGE FILTER DROPDOWNS */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filters select {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+  border: 1px solid #435873 !important;
+  border-radius: 8px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filters select:focus {
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filters select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* FILTER BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filter-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-filter-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+}
+
+/* RESET BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-reset-btn {
+  color: #e3eaf4 !important;
+  background: #263a55 !important;
+  border: 1px solid #465c77 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-reset-btn:hover {
+  color: #ffffff !important;
+  background: #344d6c !important;
+  border-color: #c9a052 !important;
+}
+
+/* TABLE CARD */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table-card {
+  background: #172941 !important;
+  border: 1px solid #354a65 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.17) !important;
+}
+
+/* TABLE */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table {
+  background: #172941 !important;
+  color: #edf2f9 !important;
+}
+
+/* TABLE HEADER */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table thead {
+  background: #243a55 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table th {
+  color: #e2eaf4 !important;
+  background: #243a55 !important;
+  border-bottom: 1px solid #465d78 !important;
+  font-weight: 750 !important;
+}
+
+/* TABLE BODY */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table tbody tr {
+  background: #172941 !important;
+  transition: background 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table td {
+  color: #c5d1e0 !important;
+  background: transparent !important;
+  border-color: #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table tbody tr:hover {
+  background: #203751 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table tbody tr:hover td {
+  background: transparent !important;
+}
+
+/* CANDIDATE NAME */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-table td strong {
+  color: #ffffff !important;
+  font-weight: 750 !important;
+}
+
+/* STAGE DROPDOWN IN TABLE */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-stage-select {
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border: 1px solid #506781 !important;
+  border-radius: 7px !important;
+  outline: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-stage-select:focus {
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.1) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-stage-select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* EDIT ACTION */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-edit-btn {
+  color: #91bcff !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-edit-btn:hover {
+  color: #c2d9ff !important;
+}
+
+/* DELETE ACTION */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-delete-btn {
+  color: #ff999f !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-delete-btn:hover {
+  color: #ffc3c7 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-actions button:disabled {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+}
+
+/* RESULTS COUNT */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-results-count {
+  color: #aebdd0 !important;
+}
+
+/* LOADING AND EMPTY STATES */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-message {
+  color: #bdc9d9 !important;
+  background: #172941 !important;
+}
+
+/* SUCCESS ALERT */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-success {
+  color: #a8e5c5 !important;
+  background: #19392f !important;
+  border: 1px solid #326b54 !important;
+}
+
+/* ERROR ALERT */
+html[data-theme="dark"]
+.admin-layout
+.candidates-page .candidate-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .candidates-page {
+    background: #0c1422 !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .candidates-page .candidate-table-card {
+    background: #172941 !important;
+  }
+}
+
+
+
+
+
+/* =========================================================
+   CANDIDATE ADD / EDIT FORM - DARK THEME
+   Scoped only to admin Candidate forms.
+========================================================= */
+
+/* PAGE BACKGROUND */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page {
+  min-height: 100vh !important;
+  padding: 28px !important;
+  color: #edf2f9 !important;
+  background: #0c1422 !important;
+}
+
+/* BACK LINK */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-back-link {
+  color: #a9c8ff !important;
+  background: transparent !important;
+  border: none !important;
+  text-decoration: none !important;
+  font-weight: 650 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-back-link:hover {
+  color: #e3c27e !important;
+}
+
+/* PAGE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-heading h2 {
+  color: #f4f7fc !important;
+  font-size: 24px !important;
+  font-weight: 750 !important;
+  margin-bottom: 18px !important;
+}
+
+/* MAIN FORM CARD */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-card {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  border-top: 3px solid #c9a052 !important;
+  border-radius: 12px !important;
+  padding: 22px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* FORM GRID */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-grid {
+  color: #edf2f9 !important;
+}
+
+/* FIELD LABELS - MAIN VISIBILITY FIX */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field label {
+  color: #dce6f3 !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+/* INPUTS AND DROPDOWNS */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field input,
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field select,
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field textarea {
+  width: 100% !important;
+  color: #f2f6fc !important;
+  background: #101e32 !important;
+  border: 1px solid #455b76 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* READ-ONLY CANDIDATE DETAILS */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field input[readonly] {
+  color: #ffffff !important;
+  background: #1e3048 !important;
+  border-color: #435872 !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #ffffff !important;
+  cursor: default !important;
+}
+
+/* EDITABLE INPUT FOCUS */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field input:not([readonly]):focus,
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field select:focus,
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field textarea:focus {
+  color: #ffffff !important;
+  background: #14243a !important;
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+/* PLACEHOLDER TEXT */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field input::placeholder,
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field textarea::placeholder {
+  color: #94a6bc !important;
+  opacity: 1 !important;
+}
+
+/* DROPDOWN OPTIONS */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field select option {
+  color: #edf2f9 !important;
+  background: #17263b !important;
+}
+
+/* DISABLED INPUTS */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field input:disabled,
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-field select:disabled {
+  color: #aebdd0 !important;
+  background: #20334c !important;
+  opacity: 0.7 !important;
+}
+
+/* FORM FOOTER */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-footer {
+  border-color: #354a65 !important;
+}
+
+/* CANCEL BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-cancel-btn {
+  color: #e4ebf5 !important;
+  background: #263a55 !important;
+  border: 1px solid #465c77 !important;
+  border-radius: 8px !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-cancel-btn:hover {
+  color: #ffffff !important;
+  background: #344d6c !important;
+  border-color: #7589a5 !important;
+}
+
+/* SAVE / UPDATE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-save-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  border-radius: 8px !important;
+  font-weight: 750 !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-save-btn:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #ad8646 !important;
+  border-color: #ad8646 !important;
+  transform: translateY(-1px);
+}
+
+/* DISABLED BUTTONS */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-save-btn:disabled,
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-cancel-btn:disabled {
+  opacity: 0.55 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+/* ERROR MESSAGE */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page .candidate-form-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+  border-radius: 8px !important;
+}
+
+/* LOADING TEXT */
+html[data-theme="dark"]
+.admin-layout
+.candidate-form-page {
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .candidate-form-page {
+    padding: 16px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .candidate-form-page .candidate-form-card {
+    padding: 16px !important;
+  }
+}
+
+
+
+
+
+/* =========================================================
+   HADI HR CONSULTANCY
+   APPLICATIONS MANAGEMENT - DARK THEME FIX
+   Admin Applications page only.
+========================================================= */
+
+/* PAGE BACKGROUND */
+html[data-theme="dark"]
+.admin-layout
+.applications-page {
+  min-height: 100vh !important;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* PAGE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .applications-heading h2 {
+  color: #f4f7fc !important;
+  font-size: 24px !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .applications-heading p {
+  color: #b5c3d5 !important;
+}
+
+/* ADD APPLICATION BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-add-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  font-weight: 750 !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-add-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+  border-color: #b9914d !important;
+  transform: translateY(-1px);
+}
+
+/* SUMMARY CARDS - FIX WHITE CARDS */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-summary-card {
+  background: #172941 !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-summary-card:hover {
+  background: #1e3048 !important;
+  border-color: #927746 !important;
+  transform: translateY(-2px);
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-summary-card span {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-summary-card strong {
+  color: #ffffff !important;
+  font-size: 25px !important;
+  font-weight: 800 !important;
+}
+
+/* FILTER BAR */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filters {
+  background: #172941 !important;
+  border-radius: 9px !important;
+  padding: 9px !important;
+}
+
+/* SEARCH INPUT */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filters input {
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border: 1px solid #435873 !important;
+  border-radius: 7px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filters input::placeholder {
+  color: #9eafc4 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filters input:focus {
+  background: #14243a !important;
+  color: #ffffff !important;
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+/* FILTER DROPDOWNS */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filters select {
+  color: #edf2f9 !important;
+  background: #101e32 !important;
+  border: 1px solid #435873 !important;
+  border-radius: 7px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filters select:focus {
+  border-color: #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filters select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* RESET BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filter-btn {
+  color: #17263b !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-filter-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+}
+
+/* TABLE CARD */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table-card {
+  background: #172941 !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.17) !important;
+}
+
+/* TABLE */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table {
+  background: #172941 !important;
+  color: #edf2f9 !important;
+}
+
+/* TABLE HEADER */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table th {
+  color: #e2eaf4 !important;
+  background: #243a55 !important;
+  border-bottom: 1px solid #465d78 !important;
+}
+
+/* TABLE BODY */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table td {
+  color: #c5d1e0 !important;
+  background: transparent !important;
+  border-top: 1px solid #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table tbody tr {
+  background: #172941 !important;
+  transition: background 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table tbody tr:hover {
+  background: #203751 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table tbody tr:hover td {
+  background: transparent !important;
+}
+
+/* CANDIDATE NAME - FIX INVISIBLE TEXT */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-table td strong {
+  color: #ffffff !important;
+  font-weight: 750 !important;
+}
+
+/* APPLICATION STATUS DROPDOWN */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-status-select {
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border: 1px solid #506781 !important;
+  border-radius: 7px !important;
+  outline: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-status-select:focus {
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.1) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-status-select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* VIEW BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-view-btn {
+  color: #e4c17c !important;
+  background: transparent !important;
+  border: 1px solid #9b8150 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-view-btn:hover {
+  color: #ffffff !important;
+  background: #35435a !important;
+  border-color: #d6b16b !important;
+}
+
+/* DELETE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-delete-btn {
+  color: #ff999f !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-delete-btn:hover {
+  color: #ffc3c7 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-delete-btn:disabled {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+}
+
+/* ACTIONS */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-actions {
+  color: #edf2f9 !important;
+}
+
+/* RESULTS COUNT */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-results-count {
+  color: #aebdd0 !important;
+}
+
+/* LOADING AND EMPTY MESSAGES */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-message {
+  color: #bdc9d9 !important;
+  background: #172941 !important;
+}
+
+/* SUCCESS AND ERROR ALERTS */
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-success {
+  color: #a8e5c5 !important;
+  background: #19392f !important;
+  border: 1px solid #326b54 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.applications-page .application-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+}
+
+/* APPLICATION DETAILS MODAL */
+html[data-theme="dark"]
+.admin-layout
+.application-details-modal {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+  border: 1px solid #435975 !important;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-modal-header,
+html[data-theme="dark"]
+.admin-layout
+.application-modal-footer {
+  border-color: #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-modal-header h2,
+html[data-theme="dark"]
+.admin-layout
+.application-modal-body h3 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-modal-body p {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-modal-close {
+  color: #edf2f9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-details-grid > div,
+html[data-theme="dark"]
+.admin-layout
+.application-detail-box,
+html[data-theme="dark"]
+.admin-layout
+.application-cover-letter {
+  color: #edf2f9 !important;
+  background: #20334c !important;
+  border-color: #3b506b !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-details-grid span,
+html[data-theme="dark"]
+.admin-layout
+.application-detail-box span {
+  color: #bdc9d9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-details-grid strong,
+html[data-theme="dark"]
+.admin-layout
+.application-detail-box strong {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-details-grid svg {
+  color: #dfba73 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.application-resume-link {
+  color: #dfbd7b !important;
+}
+
+/* MODAL CLOSE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.application-modal-footer button {
+  color: #17263b !important;
+  background: #d6b16b !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .applications-page {
+    background: #0c1422 !important;
+    padding: 14px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .applications-page .application-summary-card {
+    background: #172941 !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .applications-page .application-table-card {
+    background: #172941 !important;
+  }
+}
+
+
+
+
+/* =========================================================
+   HADI HR CONSULTANCY
+   STAFF MANAGEMENT - DARK THEME
+   Staff listing page only.
+========================================================= */
+
+/* PAGE BACKGROUND */
+html[data-theme="dark"]
+.admin-layout
+.staff-page {
+  min-height: 100vh !important;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* PAGE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.staff-page-header h2 {
+  color: #f4f7fc !important;
+  font-size: 24px !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-page-header p {
+  color: #b5c3d5 !important;
+  font-size: 13px !important;
+}
+
+/* ADD STAFF BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.staff-add-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  border-radius: 8px !important;
+  font-weight: 750 !important;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-add-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+  border-color: #b9914d !important;
+  transform: translateY(-1px);
+}
+
+/* SEARCH BAR */
+html[data-theme="dark"]
+.admin-layout
+.staff-toolbar input {
+  color: #f1f5fb !important;
+  background: #172941 !important;
+  border: 1px solid #435873 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-toolbar input::placeholder {
+  color: #9eafc4 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-toolbar input:focus {
+  color: #ffffff !important;
+  background: #1a2d45 !important;
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+/* STAFF TABLE CARD */
+html[data-theme="dark"]
+.admin-layout
+.staff-table-card {
+  background: #172941 !important;
+  border: 1px solid #354a65 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.17) !important;
+  overflow: hidden;
+}
+
+/* TABLE */
+html[data-theme="dark"]
+.admin-layout
+.staff-table {
+  width: 100%;
+  background: #172941 !important;
+  color: #edf2f9 !important;
+}
+
+/* TABLE HEADER */
+html[data-theme="dark"]
+.admin-layout
+.staff-table thead th {
+  color: #e2eaf4 !important;
+  background: #243a55 !important;
+  border-bottom: 1px solid #465d78 !important;
+  font-weight: 750 !important;
+}
+
+/* TABLE ROWS */
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody tr {
+  background: #172941 !important;
+  transition: background 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody td {
+  color: #c5d1e0 !important;
+  background: transparent !important;
+  border-top: 1px solid #354a65 !important;
+}
+
+/* HOVER ROW */
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody tr:hover {
+  background: #203751 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody tr:hover td {
+  background: transparent !important;
+}
+
+/* STAFF NAME */
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody td:first-child {
+  color: #f4f7fc !important;
+  font-weight: 650 !important;
+}
+
+/* EMAIL, PHONE AND ROLE */
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody td:nth-child(2),
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody td:nth-child(3),
+html[data-theme="dark"]
+.admin-layout
+.staff-table tbody td:nth-child(4) {
+  color: #c5d1e0 !important;
+}
+
+/* EDIT ACTION */
+html[data-theme="dark"]
+.admin-layout
+.staff-edit-btn {
+  color: #a8caff !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-edit-btn:hover {
+  color: #ffffff !important;
+  background: #263f61 !important;
+  border-color: #49658a !important;
+  border-radius: 6px !important;
+}
+
+/* EMPTY AND LOADING ROW */
+html[data-theme="dark"]
+.admin-layout
+.staff-empty {
+  color: #bdc9d9 !important;
+  background: #172941 !important;
+  text-align: center !important;
+}
+
+/* ERROR MESSAGE */
+html[data-theme="dark"]
+.admin-layout
+.staff-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+  border-radius: 8px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-error button {
+  color: #ffb5bd !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-error button:hover {
+  color: #ffffff !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .staff-page {
+    background: #0c1422 !important;
+    padding: 16px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .staff-table-card {
+    background: #172941 !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .staff-table {
+    min-width: 600px;
+  }
+}
+
+
+
+
+/* =========================================================
+   STAFF ADD / EDIT FORM - DARK THEME
+   Covers /admin/staff/add and /admin/staff/:id
+========================================================= */
+
+/* PAGE BACKGROUND */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page {
+  min-height: 100vh !important;
+  padding: 22px 24px !important;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* BACK BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-back-btn {
+  color: #a9c8ff !important;
+  background: transparent !important;
+  border: none !important;
+  text-decoration: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-back-btn:hover {
+  color: #e4c17c !important;
+}
+
+/* PAGE HEADING - MAIN VISIBILITY FIX */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page h2 {
+  color: #f4f7fc !important;
+  font-size: 24px !important;
+  font-weight: 750 !important;
+  margin-bottom: 18px !important;
+}
+
+/* FORM CARD */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-form-card {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354a65 !important;
+  border-top: 3px solid #c9a052 !important;
+  border-radius: 12px !important;
+  padding: 22px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* FIELD LABELS */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-form-field label {
+  color: #dce6f3 !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+}
+
+/* INPUTS */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-form-field input:not([type="checkbox"]) {
+  color: #f2f6fc !important;
+  background: #101e32 !important;
+  border: 1px solid #455b76 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* PLACEHOLDERS */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-form-field input::placeholder {
+  color: #94a6bc !important;
+  opacity: 1 !important;
+}
+
+/* INPUT FOCUS */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-form-field input:focus {
+  color: #ffffff !important;
+  background: #14243a !important;
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+/* ACTIVE CHECKBOX LABEL */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-active-label {
+  display: flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  color: #e5edf7 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+/* ACTIVE CHECKBOX */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-active-label input[type="checkbox"] {
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 !important;
+  accent-color: #d6b16b !important;
+  cursor: pointer;
+}
+
+/* SAVE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-save-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  border-radius: 8px !important;
+  padding: 12px 22px !important;
+  font-weight: 750 !important;
+  transition: 0.2s ease !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-save-btn:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #ad8646 !important;
+  border-color: #ad8646 !important;
+  transform: translateY(-1px);
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-save-btn:disabled {
+  opacity: 0.55 !important;
+  cursor: not-allowed !important;
+}
+
+/* DELETE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-delete-btn {
+  color: #ffb0b5 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  transition: 0.2s ease !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-delete-btn:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #713b45 !important;
+  border-color: #a65e69 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-delete-btn:disabled {
+  opacity: 0.55 !important;
+  cursor: not-allowed !important;
+}
+
+/* ERROR MESSAGE */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page .staff-form-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+  border-radius: 8px !important;
+}
+
+/* LOADING TEXT */
+html[data-theme="dark"]
+.admin-layout
+.staff-form-page {
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .staff-form-page {
+    padding: 16px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .staff-form-page .staff-form-card {
+    padding: 16px !important;
+  }
+}
+
+
+
+/* =====================================================
+   REPORTS PAGE - DARK THEME HEADING CORRECTION
+===================================================== */
+
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-heading {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin-bottom: 24px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-heading h1 {
+  color: #f4f7fc !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-heading p {
+  color: #aebdd0 !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-eyebrow {
+  color: #d6b16b !important;
+}
+
+/* Keep all report panels consistent */
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-panel,
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-filter-panel,
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-tabs {
+  background: #172941 !important;
+  border: 1px solid #354a65 !important;
+}
+
+/* Clear readable report headings */
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-panel-heading h2 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.reports-page .rpt-panel-heading p {
+  color: #aebdd0 !important;
+}
+
+
+
+
+/* =========================================================
+   SERVICES MANAGEMENT - DARK THEME BUTTON FIX
+   Admin Services page only.
+========================================================= */
+
+/* PAGE */
+html[data-theme="dark"]
+.admin-layout
+.services-page {
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* HEADING */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-header h1 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-header p {
+  color: #b1bfd2 !important;
+}
+
+/* ADD SERVICE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-add-btn {
+  color: #19283d !important;
+  background: #d6b16b !important;
+  border: 1px solid #d6b16b !important;
+  font-weight: 750 !important;
+  border-radius: 8px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-add-btn:hover {
+  color: #ffffff !important;
+  background: #b9914d !important;
+  border-color: #b9914d !important;
+}
+
+/* SEARCH AND STATUS FILTER */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar input,
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar select {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+  border: 1px solid #435873 !important;
+  border-radius: 8px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar input::placeholder {
+  color: #9eafc4 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar input:focus,
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar select:focus {
+  border-color: #d6b16b !important;
+  box-shadow: 0 0 0 3px rgba(214, 177, 107, 0.12) !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar select option {
+  color: #edf2f9 !important;
+  background: #172941 !important;
+}
+
+/* TABLE CARD */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table-card {
+  background: #172941 !important;
+  border: 1px solid #354a65 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.17) !important;
+}
+
+/* TABLE HEADER */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table thead,
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table th {
+  color: #e2eaf4 !important;
+  background: #243a55 !important;
+  border-color: #465d78 !important;
+}
+
+/* TABLE ROWS */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table td {
+  color: #c5d1e0 !important;
+  background: transparent !important;
+  border-color: #354a65 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-title-cell {
+  color: #f4f7fc !important;
+  font-weight: 700 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table tbody tr:hover {
+  background: #203751 !important;
+}
+
+/* =====================================================
+   ACTION BUTTONS - NO WHITE BUTTONS IN DARK MODE
+===================================================== */
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions button {
+  min-height: 34px !important;
+  padding: 7px 13px !important;
+  border-radius: 7px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  transition: all 0.2s ease !important;
+}
+
+/* EDIT - BLUE SLATE */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions .service-edit-btn {
+  color: #c3d8ff !important;
+  background: #263e5d !important;
+  border: 1px solid #496483 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions .service-edit-btn:hover {
+  color: #ffffff !important;
+  background: #365779 !important;
+  border-color: #83a5ce !important;
+  transform: translateY(-1px);
+}
+
+/* HIDE / PUBLISH - SOFT GOLD */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions .service-status-btn {
+  color: #f1d399 !important;
+  background: #403722 !important;
+  border: 1px solid #8d7443 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions .service-status-btn:hover {
+  color: #17263b !important;
+  background: #d6b16b !important;
+  border-color: #d6b16b !important;
+  transform: translateY(-1px);
+}
+
+/* DELETE - DARK RED */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions .service-delete-btn {
+  color: #ffb5ba !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions .service-delete-btn:hover {
+  color: #ffffff !important;
+  background: #713b45 !important;
+  border-color: #b66b76 !important;
+  transform: translateY(-1px);
+}
+
+/* STATUS BADGES */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-status.published {
+  color: #9be2ba !important;
+  background: #194b39 !important;
+  border: 1px solid #2e7656 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-status.hidden {
+  color: #c4cfdd !important;
+  background: #303e52 !important;
+  border: 1px solid #506077 !important;
+}
+
+/* EMPTY / LOADING */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-empty,
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-loading {
+  color: #bdc9d9 !important;
+}
+
+/* ERROR */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-error {
+  color: #ffc5c9 !important;
+  background: #38252d !important;
+  border: 1px solid #754650 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .services-page .service-actions button {
+    padding: 7px 10px !important;
+  }
+}
+
+
+
+/* =====================================================
+   SERVICES - MINIMAL MONOCHROME DARK THEME
+===================================================== */
+
+/* All action buttons: same neutral appearance */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions button {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+  border-radius: 7px !important;
+  padding: 7px 13px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Uniform hover */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions button:hover {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  border-color: #718198 !important;
+  transform: translateY(-1px);
+}
+
+/* Add Service button */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-add-btn {
+  color: #edf2f9 !important;
+  background: #29394e !important;
+  border: 1px solid #53657c !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-add-btn:hover {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  border-color: #a1adbd !important;
+}
+
+/* Neutral Published / Hidden badges */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-status,
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-status.published,
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-status.hidden {
+  color: #dce4ef !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+  border-radius: 6px !important;
+}
+
+/* Search and filter controls */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar input,
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar select {
+  color: #edf2f9 !important;
+  background: #17263b !important;
+  border: 1px solid #45566c !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar input:focus,
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-toolbar select:focus {
+  border-color: #8191a6 !important;
+  box-shadow: 0 0 0 3px rgba(150, 165, 185, 0.1) !important;
+}
+
+/* Remove colorful effects from action icons */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-actions button svg {
+  color: inherit !important;
+}
+
+
+
+/* =====================================================
+   SERVICES - FORCE ALL BUTTONS TO MONOCHROME
+   This must be the LAST Services CSS override.
+===================================================== */
+
+/* Add Service */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-add-btn {
+  color: #edf2f9 !important;
+  background: #29394e !important;
+  border: 1px solid #53657c !important;
+  box-shadow: none !important;
+}
+
+/* Every action button inside the Services table */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table-card
+.service-actions button,
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table-card
+tbody td:last-child button,
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table-card
+tbody td:last-child .btn {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  background-image: none !important;
+  border: 1px solid #45566c !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  transition: background 0.2s ease, border-color 0.2s ease !important;
+}
+
+/* Remove individual Edit / Hide / Delete colors */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-edit-btn,
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-status-btn,
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-delete-btn {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  background-image: none !important;
+  border: 1px solid #45566c !important;
+  box-shadow: none !important;
+}
+
+/* Same hover for every action */
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table-card
+.service-actions button:hover,
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .services-table-card
+tbody td:last-child button:hover,
+
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-add-btn:hover {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  background-image: none !important;
+  border-color: #8190a4 !important;
+  box-shadow: none !important;
+  transform: translateY(-1px);
+}
+
+/* Keep status badges neutral too */
+html[data-theme="dark"]
+.admin-layout
+.services-page .service-status {
+  color: #dce4ef !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+  box-shadow: none !important;
+}
+
+/* Do not dim disabled buttons */
+html[data-theme="dark"]
+.admin-layout
+.services-page button:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+
+
+
+
+/* =========================================================
+   SERVICE ADD / EDIT FORM - DARK THEME
+   Admin /services/add and /services/edit/:id only
+========================================================= */
+
+/* PAGE */
+html[data-theme="dark"]
+.admin-layout
+.service-form-page {
+  min-height: 100vh !important;
+  padding: 25px 28px !important;
+  color: #edf2f9 !important;
+  background: #0c1422 !important;
+}
+
+/* PAGE HEADING */
+html[data-theme="dark"]
+.admin-layout
+.service-form-heading h1 {
+  color: #f4f7fc !important;
+  font-size: 25px !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.service-form-heading p {
+  color: #b1bfd2 !important;
+}
+
+/* BACK TO SERVICES */
+html[data-theme="dark"]
+.admin-layout
+.service-back-btn {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+  border-radius: 8px !important;
+  transition: 0.2s ease !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.service-back-btn:hover {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  border-color: #8190a4 !important;
+}
+
+/* MAIN FORM CARD */
+html[data-theme="dark"]
+.admin-layout
+.service-form-card {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354861 !important;
+  border-top: 3px solid #9b8457 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* FORM FIELD LABELS */
+html[data-theme="dark"]
+.admin-layout
+.service-form-group label {
+  color: #dce6f3 !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+}
+
+/* INPUTS, SELECTS AND TEXTAREAS */
+html[data-theme="dark"]
+.admin-layout
+.service-form-group input:not([type="file"]),
+html[data-theme="dark"]
+.admin-layout
+.service-form-group select,
+html[data-theme="dark"]
+.admin-layout
+.service-form-group textarea {
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border: 1px solid #455b76 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* PLACEHOLDERS */
+html[data-theme="dark"]
+.admin-layout
+.service-form-group input::placeholder,
+html[data-theme="dark"]
+.admin-layout
+.service-form-group textarea::placeholder {
+  color: #94a6bc !important;
+  opacity: 1 !important;
+}
+
+/* INPUT FOCUS */
+html[data-theme="dark"]
+.admin-layout
+.service-form-group input:focus,
+html[data-theme="dark"]
+.admin-layout
+.service-form-group select:focus,
+html[data-theme="dark"]
+.admin-layout
+.service-form-group textarea:focus {
+  color: #ffffff !important;
+  background: #14243a !important;
+  border-color: #8998ad !important;
+  box-shadow: 0 0 0 3px rgba(150, 165, 185, 0.1) !important;
+}
+
+/* DROPDOWN OPTIONS */
+html[data-theme="dark"]
+.admin-layout
+.service-form-group select option {
+  color: #edf2f9 !important;
+  background: #17263b !important;
+}
+
+/* IMAGE UPLOAD AREA - REMOVE WHITE BACKGROUND */
+html[data-theme="dark"]
+.admin-layout
+.service-image-upload {
+  color: #dce6f3 !important;
+  background: #20334c !important;
+  border: 1px dashed #536780 !important;
+  border-radius: 9px !important;
+}
+
+/* FILE INPUT */
+html[data-theme="dark"]
+.admin-layout
+.service-image-upload input[type="file"] {
+  color: #e2e8f0 !important;
+  background: #101e32 !important;
+  border: 1px solid #455b76 !important;
+  border-radius: 7px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.service-image-upload input[type="file"]::file-selector-button {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  border: 1px solid #536780 !important;
+  border-radius: 6px !important;
+  padding: 7px 11px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.service-image-upload input[type="file"]::file-selector-button:hover {
+  background: #3a4b61 !important;
+  border-color: #8190a4 !important;
+}
+
+/* UPLOAD HELP TEXT */
+html[data-theme="dark"]
+.admin-layout
+.service-image-upload small {
+  color: #aebdd0 !important;
+}
+
+/* IMAGE PREVIEW */
+html[data-theme="dark"]
+.admin-layout
+.service-image-preview img {
+  border: 1px solid #455b76 !important;
+  border-radius: 9px !important;
+}
+
+/* REMOVE IMAGE BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.service-image-preview button {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+  border-radius: 7px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.service-image-preview button:hover {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  border-color: #8190a4 !important;
+}
+
+/* FORM ACTION DIVIDER */
+html[data-theme="dark"]
+.admin-layout
+.service-form-actions {
+  border-top: 1px solid #354861 !important;
+}
+
+/* ALL FORM BUTTONS - MONOCHROME */
+html[data-theme="dark"]
+.admin-layout
+.service-form-actions button {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  font-weight: 650 !important;
+  transition: 0.2s ease !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.service-form-actions button:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  border-color: #8190a4 !important;
+  transform: translateY(-1px);
+}
+
+/* DISABLED BUTTON */
+html[data-theme="dark"]
+.admin-layout
+.service-form-actions button:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+/* ERROR MESSAGE */
+html[data-theme="dark"]
+.admin-layout
+.service-form-error {
+  color: #e8c5c9 !important;
+  background: #382b32 !important;
+  border: 1px solid #66505a !important;
+  border-radius: 8px !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .service-form-page {
+    padding: 16px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .service-form-card {
+    padding: 18px !important;
+  }
+}
+
+
+
+
+/* =========================================================
+   HADI HR CONSULTANCY
+   ADMIN SETTINGS - COMPLETE DARK THEME
+   Page only: /admin/settings
+   Monochrome slate design, no colorful buttons.
+========================================================= */
+
+/* 1. PAGE BACKGROUND */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page {
+  min-height: 100vh !important;
+  padding: 28px !important;
+  background: #0c1422 !important;
+  color: #edf2f9 !important;
+}
+
+/* 2. PAGE HEADING */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .admin-settings-header h1 {
+  color: #f4f7fc !important;
+  font-size: 27px !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .admin-settings-header p {
+  color: #aebdd0 !important;
+}
+
+/* 3. SETTINGS CARDS */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-card {
+  background: #17263b !important;
+  color: #edf2f9 !important;
+  border: 1px solid #354861 !important;
+  border-radius: 11px !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.17) !important;
+}
+
+/* 4. CARD HEADING */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-card-heading {
+  border-bottom: 1px solid #354861 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-card-heading h2 {
+  color: #f4f7fc !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-card-heading p {
+  color: #aebdd0 !important;
+}
+
+/* Neutral card icon */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-icon {
+  color: #dce4ef !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+}
+
+/* 5. FIELD LABELS */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field label {
+  color: #dce5f0 !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+}
+
+/* 6. INPUTS */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field input,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .company-details-form textarea,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field textarea {
+  width: 100%;
+  color: #f1f5fb !important;
+  background: #101e32 !important;
+  border: 1px solid #455b76 !important;
+  border-radius: 7px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Input placeholders */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field input::placeholder,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page textarea::placeholder {
+  color: #94a6bc !important;
+  opacity: 1 !important;
+}
+
+/* Focus state */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field input:focus,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page textarea:focus {
+  color: #ffffff !important;
+  background: #14243a !important;
+  border-color: #8191a6 !important;
+  box-shadow: 0 0 0 3px rgba(150, 165, 185, 0.1) !important;
+}
+
+/* Readonly and disabled company name */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field input[readonly],
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field input:disabled {
+  color: #bdc9d9 !important;
+  background: #20334c !important;
+  border-color: #3e536d !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #bdc9d9 !important;
+}
+
+/* Helper text */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-field small {
+  color: #aebdd0 !important;
+}
+
+/* 7. COMPANY DETAILS FORM */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .company-details-form {
+  color: #edf2f9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .company-details-form h3 {
+  color: #f1f5fb !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .company-details-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* 8. ALL SETTINGS BUTTONS - MONOCHROME */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-form-actions button,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .company-details-form button,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-add-btn,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-actions button,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-form-actions button {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  background-image: none !important;
+  border: 1px solid #45566c !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+  font-weight: 650 !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Common hover */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-form-actions button:hover:not(:disabled),
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .company-details-form button:hover:not(:disabled),
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-add-btn:hover,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-actions button:hover:not(:disabled),
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-form-actions button:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  border-color: #8190a4 !important;
+  transform: translateY(-1px);
+}
+
+/* Disabled buttons */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page button:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+/* 9. WHATSAPP SECTION */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-section-heading h3 {
+  color: #f1f5fb !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-section-heading p {
+  color: #aebdd0 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-heading {
+  color: #dce5f0 !important;
+}
+
+/* 10. WHATSAPP NUMBER ROWS - REMOVE WHITE */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 14px 15px;
+
+  color: #edf2f9 !important;
+  background: #20334c !important;
+
+  border: 1px solid #3b506b !important;
+  border-radius: 8px !important;
+
+  box-shadow: none !important;
+  transition: background 0.2s ease, border-color 0.2s ease !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-item:hover {
+  background: #263b55 !important;
+  border-color: #536780 !important;
+}
+
+/* Country name */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-country {
+  color: #bdc9d9 !important;
+  font-weight: 650 !important;
+}
+
+/* Phone number */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-number {
+  color: #f1f5fb !important;
+  font-weight: 600 !important;
+}
+
+/* Contact information */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-contact-info {
+  color: #edf2f9 !important;
+}
+
+/* 11. WHATSAPP EDIT AND DELETE BUTTONS */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-actions .whatsapp-edit-btn,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-actions .whatsapp-delete-btn {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-actions .whatsapp-edit-btn:hover,
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-actions .whatsapp-delete-btn:hover {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+  border-color: #8190a4 !important;
+}
+
+/* 12. ADD / EDIT WHATSAPP FORM */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-number-form {
+  color: #edf2f9 !important;
+  background: #20334c !important;
+  border: 1px solid #455a74 !important;
+  border-radius: 9px !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-number-form h3 {
+  color: #f4f7fc !important;
+}
+
+/* Cancel button */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-cancel-btn {
+  color: #e2e8f0 !important;
+  background: #29394e !important;
+  border: 1px solid #45566c !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-cancel-btn:hover {
+  color: #ffffff !important;
+  background: #3a4b61 !important;
+}
+
+/* 13. EMPTY STATE */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .whatsapp-empty {
+  color: #bdc9d9 !important;
+  background: #20334c !important;
+  border: 1px dashed #536780 !important;
+  border-radius: 8px !important;
+}
+
+/* 14. ALERT MESSAGES */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-alert.error {
+  color: #e8c5c9 !important;
+  background: #382b32 !important;
+  border: 1px solid #66505a !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-alert.success {
+  color: #c6d8ce !important;
+  background: #24382f !important;
+  border: 1px solid #4b6657 !important;
+}
+
+/* 15. PASSWORD FORM */
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .password-fields {
+  color: #edf2f9 !important;
+}
+
+html[data-theme="dark"]
+.admin-layout
+.admin-settings-page .settings-form-actions {
+  border-color: #354861 !important;
+}
+
+/* 16. RESPONSIVE */
+
+@media (max-width: 768px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .admin-settings-page {
+    padding: 16px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .admin-settings-page .settings-card {
+    padding: 18px !important;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .admin-settings-page .company-details-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 600px) {
+  html[data-theme="dark"]
+  .admin-layout
+  .admin-settings-page .whatsapp-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  html[data-theme="dark"]
+  .admin-layout
+  .admin-settings-page .whatsapp-actions {
+    align-self: flex-end;
+  }
+}

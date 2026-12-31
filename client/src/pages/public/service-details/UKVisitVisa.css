@@ -1,0 +1,668 @@
+/* ==========================================================
+   UK VISIT VISA
+   HADI HR CONSULTANCY — JAPAN / EUROPE DESIGN SYSTEM
+========================================================== */
+
+.uk-visit-page {
+  --uk-bg: #f2f4f5;
+  --uk-card: #ffffff;
+  --uk-navy: #17283e;
+  --uk-gold: #b99b5b;
+  --uk-muted: #77818b;
+  --uk-border: #dfe3e6;
+
+  min-height: 100vh;
+  padding: 30px 0 65px;
+  background: var(--uk-bg);
+  color: var(--uk-navy);
+  font-family: inherit;
+}
+
+.uk-visit-container {
+  width: min(1360px, calc(100% - 84px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(390px, 0.95fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.uk-visit-left {
+  min-width: 0;
+}
+
+/* INTRODUCTION */
+
+.uk-visit-intro {
+  margin-bottom: 40px;
+}
+
+.uk-visit-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--uk-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.uk-visit-intro h1 {
+  margin: 0 0 12px;
+  color: var(--uk-navy);
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.uk-visit-intro p {
+  max-width: 850px;
+  margin: 0;
+  color: var(--uk-navy);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+/* MAIN CONTENT CARDS */
+
+.uk-visit-content-card,
+.uk-visit-process-card,
+.uk-visit-faq-card {
+  width: 100%;
+  margin-bottom: 24px;
+  padding: 27px 29px;
+  background: var(--uk-card);
+  border: 1px solid var(--uk-border);
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(23, 40, 62, 0.035);
+}
+
+.uk-visit-section h2,
+.uk-visit-process-card > h2,
+.uk-visit-faq-card > h2 {
+  margin: 0 0 17px;
+  color: var(--uk-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+/* GOLD BULLET LIST */
+
+.uk-visit-list {
+  margin: 0;
+  padding: 0 0 0 27px;
+  list-style: none;
+}
+
+.uk-visit-list li {
+  position: relative;
+  margin-bottom: 14px;
+  padding-left: 1px;
+  color: var(--uk-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.uk-visit-list li:last-child {
+  margin-bottom: 0;
+}
+
+.uk-visit-list li::before {
+  position: absolute;
+  top: 0;
+  left: -25px;
+  content: "•";
+  color: var(--uk-gold);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* DIVIDER */
+
+.uk-visit-divider {
+  height: 1px;
+  margin: 25px 0;
+  background: var(--uk-border);
+}
+
+/* NOTE */
+
+.uk-visit-note {
+  margin-top: 22px;
+  padding: 15px 17px;
+  background: #f8f6ef;
+  border-left: 2px solid var(--uk-gold);
+  border-radius: 6px;
+  color: #737b83;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* APPLICATION PROCESS */
+
+.uk-visit-process-card {
+  padding-top: 27px;
+  padding-bottom: 29px;
+}
+
+.uk-visit-process-card > h2 {
+  margin-bottom: 21px;
+}
+
+.uk-visit-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.uk-visit-timeline-item {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: start;
+  gap: 15px;
+}
+
+.uk-visit-step-number {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #d7c79e;
+  border-radius: 50%;
+  background: #faf8f1;
+  color: var(--uk-gold);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.uk-visit-step-content h3 {
+  margin: 2px 0 7px;
+  color: var(--uk-navy);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.uk-visit-step-content p {
+  margin: 0;
+  color: var(--uk-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* FAQ */
+
+.uk-visit-faq-card {
+  margin-bottom: 0;
+}
+
+.uk-visit-faq-card > h2 {
+  margin-bottom: 17px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--uk-border);
+}
+
+.uk-visit-faq-item {
+  padding: 15px 0 17px;
+  border-bottom: 1px solid var(--uk-border);
+}
+
+.uk-visit-faq-item:first-child {
+  padding-top: 0;
+}
+
+.uk-visit-faq-item:last-child {
+  border-bottom: none;
+}
+
+.uk-visit-faq-item h3 {
+  margin: 0 0 7px;
+  color: var(--uk-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.uk-visit-faq-item p {
+  margin: 0;
+  color: var(--uk-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.uk-visit-bottom-disclaimer {
+  margin: 18px 0 0;
+  color: var(--uk-muted);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+/* ==========================================================
+   RIGHT ENQUIRY FORM
+========================================================== */
+
+.uk-visit-right {
+  min-width: 0;
+  position: relative;
+}
+
+.uk-visit-form-card {
+  position: sticky;
+  top: 115px;
+  width: 100%;
+  padding: 27px 29px 28px;
+  background: var(--uk-card);
+  border: 1px solid var(--uk-border);
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgba(23, 40, 62, 0.035);
+}
+
+/* FORM HEADING */
+
+.uk-visit-form-card .service-enquiry-heading {
+  margin: 0 0 21px;
+  padding: 0;
+}
+
+.uk-visit-form-card .service-enquiry-kicker {
+  display: none;
+}
+
+.uk-visit-form-card .service-enquiry-heading h2 {
+  margin: 0;
+  color: var(--uk-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.uk-visit-form-card .service-enquiry-heading p {
+  display: none;
+}
+
+/* REMOVE INNER CARD */
+
+.uk-visit-form-card .service-enquiry-card {
+  position: static;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* FORM STRUCTURE */
+
+.uk-visit-form-card .service-enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0;
+}
+
+.uk-visit-form-card .service-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  margin: 0;
+}
+
+.uk-visit-form-card .service-form-field label {
+  margin: 0;
+  color: var(--uk-navy);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+
+.uk-visit-form-card .service-form-field input,
+.uk-visit-form-card .service-form-field textarea {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px;
+  color: var(--uk-navy);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.uk-visit-form-card .service-form-field input {
+  height: 45px;
+  padding: 0 13px;
+}
+
+.uk-visit-form-card .service-form-field textarea {
+  min-height: 125px;
+  padding: 12px 13px;
+  resize: vertical;
+}
+
+.uk-visit-form-card .service-form-field input:focus,
+.uk-visit-form-card .service-form-field textarea:focus {
+  border-color: var(--uk-gold);
+  box-shadow: 0 0 0 3px rgba(185, 155, 91, 0.10);
+}
+
+/* PHONE INPUT */
+
+.uk-visit-form-card .react-tel-input {
+  width: 100%;
+}
+
+.uk-visit-form-card .react-tel-input .form-control {
+  width: 100%;
+  height: 45px;
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px;
+  color: var(--uk-navy);
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.uk-visit-form-card .react-tel-input .form-control:focus {
+  border-color: var(--uk-gold);
+  box-shadow: 0 0 0 3px rgba(185, 155, 91, 0.10);
+}
+
+.uk-visit-form-card .react-tel-input .flag-dropdown {
+  background: #ffffff;
+  border: 1px solid #dfe2e4;
+  border-radius: 8px 0 0 8px;
+}
+
+.uk-visit-form-card .react-tel-input .selected-flag {
+  border-radius: 8px 0 0 8px;
+}
+
+.uk-visit-form-card .react-tel-input .country-list {
+  max-height: 230px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 8px;
+  font-size: 13px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--uk-gold) #eeeeee;
+}
+
+.uk-visit-form-card .react-tel-input .country-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.uk-visit-form-card .react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: var(--uk-gold);
+  border-radius: 10px;
+}
+
+/* SUBMIT BUTTON */
+
+.uk-visit-form-card .service-form-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 47px;
+  margin-top: 2px;
+  padding: 0 20px;
+  background: var(--uk-navy);
+  border: none;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.uk-visit-form-card .service-form-submit:hover:not(:disabled) {
+  background: #263f5b;
+  transform: translateY(-1px);
+}
+
+.uk-visit-form-card .service-form-disclaimer {
+  display: block;
+  margin-top: 13px;
+  color: var(--uk-muted);
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   WHATSAPP
+========================================================== */
+
+.uk-visit-whatsapp {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--uk-border);
+}
+
+.uk-visit-whatsapp > h2 {
+  margin: 0 0 13px;
+  color: var(--uk-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.uk-visit-whatsapp-group {
+  margin-bottom: 15px;
+}
+
+.uk-visit-whatsapp-group h3 {
+  margin: 0 0 8px;
+  color: var(--uk-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.uk-visit-whatsapp-group a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-bottom: 8px;
+  color: var(--uk-navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.uk-visit-whatsapp-group a svg {
+  width: 17px;
+  height: 17px;
+  color: #28bd83;
+  stroke-width: 2;
+}
+
+.uk-visit-whatsapp-group a:hover {
+  color: var(--uk-gold);
+}
+
+/* ==========================================================
+   DARK THEME
+========================================================== */
+
+html[data-theme="dark"] .uk-visit-page {
+  --uk-bg: #0d1b2a;
+  --uk-card: #172a3e;
+  --uk-navy: #e9edf2;
+  --uk-muted: #a9b5c1;
+  --uk-border: #34485b;
+
+  background: var(--uk-bg);
+}
+
+html[data-theme="dark"] .uk-visit-note {
+  background: #24364a;
+  color: #c2cbd4;
+}
+
+html[data-theme="dark"] .uk-visit-step-number {
+  background: #26394d;
+  border-color: #9e895a;
+}
+
+html[data-theme="dark"] .uk-visit-form-card .service-form-field input,
+html[data-theme="dark"] .uk-visit-form-card .service-form-field textarea,
+html[data-theme="dark"] .uk-visit-form-card .react-tel-input .form-control {
+  background: #20364b;
+  border-color: #40556a;
+  color: #f0f2f5;
+}
+
+html[data-theme="dark"] .uk-visit-form-card .react-tel-input .flag-dropdown {
+  background: #20364b;
+  border-color: #40556a;
+}
+
+html[data-theme="dark"] .uk-visit-form-card .react-tel-input .country-list {
+  background: #172a3e;
+  color: #f0f2f5;
+}
+
+html[data-theme="dark"] .uk-visit-form-card .react-tel-input .country-list .country:hover,
+html[data-theme="dark"] .uk-visit-form-card .react-tel-input .country-list .country.highlight {
+  background: #294158;
+}
+
+html[data-theme="dark"] .uk-visit-form-card .service-form-submit {
+  background: #c5a65e;
+  color: #17283e;
+}
+
+/* ==========================================================
+   RTL
+========================================================== */
+
+[dir="rtl"] .uk-visit-list {
+  padding-left: 0;
+  padding-right: 27px;
+}
+
+[dir="rtl"] .uk-visit-list li {
+  padding-left: 0;
+  padding-right: 1px;
+}
+
+[dir="rtl"] .uk-visit-list li::before {
+  left: auto;
+  right: -25px;
+}
+
+[dir="rtl"] .uk-visit-timeline-item {
+  grid-template-columns: minmax(0, 1fr) 40px;
+}
+
+[dir="rtl"] .uk-visit-step-number {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+[dir="rtl"] .uk-visit-step-content {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+[dir="rtl"] .uk-visit-whatsapp-group a {
+  flex-direction: row-reverse;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 1050px) {
+  .uk-visit-container {
+    width: calc(100% - 48px);
+    grid-template-columns: minmax(0, 1.25fr) minmax(340px, 0.9fr);
+    gap: 25px;
+  }
+
+  .uk-visit-content-card,
+  .uk-visit-process-card,
+  .uk-visit-faq-card {
+    padding: 23px;
+  }
+
+  .uk-visit-form-card {
+    padding: 23px 20px;
+  }
+}
+
+@media (max-width: 850px) {
+  .uk-visit-container {
+    width: min(720px, calc(100% - 36px));
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .uk-visit-form-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .uk-visit-page {
+    padding: 22px 0 45px;
+  }
+
+  .uk-visit-container {
+    width: calc(100% - 28px);
+  }
+
+  .uk-visit-intro {
+    margin-bottom: 25px;
+  }
+
+  .uk-visit-intro h1 {
+    font-size: 30px;
+  }
+
+  .uk-visit-intro p {
+    font-size: 14px;
+  }
+
+  .uk-visit-content-card,
+  .uk-visit-process-card,
+  .uk-visit-faq-card {
+    padding: 20px 17px;
+    border-radius: 13px;
+  }
+
+  .uk-visit-section h2,
+  .uk-visit-process-card > h2,
+  .uk-visit-faq-card > h2 {
+    font-size: 21px;
+  }
+
+  .uk-visit-timeline-item {
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .uk-visit-step-number {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+  }
+
+  .uk-visit-form-card {
+    padding: 21px 17px;
+    border-radius: 14px;
+  }
+}

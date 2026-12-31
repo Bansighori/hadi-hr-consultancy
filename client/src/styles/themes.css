@@ -1,0 +1,21 @@
+
+[data-theme="light"] {
+  --background: #f7f6f2;
+  --surface: #ffffff;
+  --text: #202c39;
+  --text-muted: #7b8794;
+  --border: #e7e8eb;
+}
+
+[data-theme="dark"] {
+  --background: #0d1520;
+  --surface: #172333;
+  --text: #f3f4f6;
+  --text-muted: #a6b1bf;
+  --border: #29384a;
+
+  --primary: #203b58;
+  --accent: #d2b47e;
+
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}

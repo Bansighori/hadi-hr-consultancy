@@ -1,0 +1,544 @@
+
+/* =========================================================
+   HADI HR CONSULTANCY
+   WHY CHOOSE US — PREMIUM NAVY & GOLD
+========================================================= */
+
+.why-choose-section {
+  --why-bg: #f5f5f3;
+  --why-card: #ffffff;
+  --why-text: #17263d;
+  --why-muted: #687486;
+  --why-border: #e1e3e5;
+  --why-gold: #c5a45e;
+  --why-gold-soft: #f7f2e7;
+  --why-navy: #14233a;
+
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0;
+  background: var(--why-bg);
+  color: var(--why-text);
+}
+
+.why-choose-section *,
+.why-choose-section *::before,
+.why-choose-section *::after {
+  box-sizing: border-box;
+}
+
+.why-choose-container {
+  position: relative;
+  z-index: 1;
+  width: min(1240px, calc(100% - 60px));
+  margin: 0 auto;
+}
+
+/* BACKGROUND DECORATION */
+
+.why-choose-section::before {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  top: -220px;
+  right: -130px;
+  border: 1px solid rgba(197, 164, 94, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.why-choose-section::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: -180px;
+  left: -130px;
+  border: 1px solid rgba(197, 164, 94, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* HEADING */
+
+.why-choose-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.why-choose-eyebrow {
+  display: inline-block;
+  color: #a18448;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+}
+
+.why-choose-heading h2 {
+  color: var(--why-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 0 0 17px;
+}
+
+.why-choose-heading h2 span {
+  color: var(--why-gold);
+}
+
+.why-choose-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--why-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* FEATURE GRID */
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* FEATURE CARD */
+
+.why-choose-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 245px;
+  padding: 27px 25px 22px;
+  overflow: hidden;
+  background: var(--why-card);
+  border: 1px solid var(--why-border);
+  border-radius: 13px;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.why-choose-card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  left: 0;
+  top: 0;
+  background: linear-gradient(
+    90deg,
+    var(--why-gold),
+    transparent
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+
+.why-choose-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(197, 164, 94, 0.55);
+  box-shadow: 0 16px 35px rgba(23, 38, 61, 0.08);
+}
+
+.why-choose-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* CARD TOP */
+
+.why-choose-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.why-choose-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a18448;
+  background: var(--why-gold-soft);
+  border: 1px solid rgba(197, 164, 94, 0.22);
+  border-radius: 11px;
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.why-choose-card:hover .why-choose-icon {
+  color: #ffffff;
+  background: var(--why-gold);
+  transform: rotate(-5deg);
+}
+
+.why-choose-number {
+  color: var(--why-gold);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  opacity: 0.8;
+}
+
+/* CARD CONTENT */
+
+.why-choose-card h3 {
+  color: var(--why-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 11px;
+}
+
+.why-choose-card p {
+  color: var(--why-muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* CARD BOTTOM */
+
+.why-choose-card-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 20px;
+  color: var(--why-gold);
+}
+
+.why-choose-card-line span {
+  width: 38px;
+  height: 1px;
+  background: var(--why-gold);
+  opacity: 0.65;
+}
+
+.why-choose-card-line svg {
+  transition: transform 0.3s ease;
+}
+
+.why-choose-card:hover .why-choose-card-line svg {
+  transform: translate(4px, -4px);
+}
+
+/* BOTTOM COMMITMENT */
+
+.why-choose-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 35px;
+  padding: 29px 32px;
+  background: var(--why-navy);
+  border: 1px solid rgba(197, 164, 94, 0.3);
+  border-radius: 13px;
+}
+
+.why-choose-bottom-label {
+  display: block;
+  color: var(--why-gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.why-choose-bottom h3 {
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.why-choose-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 0 22px;
+  color: #17263d;
+  background: var(--why-gold);
+  border: 1px solid var(--why-gold);
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.why-choose-contact:hover {
+  color: var(--why-navy);
+  background: #e0c47f;
+  transform: translateY(-2px);
+}
+
+/* DARK THEME */
+
+html[data-theme="dark"] .why-choose-section,
+[data-theme="dark"] .why-choose-section {
+  --why-bg: #101b2b;
+  --why-card: #172438;
+  --why-text: #edf1f7;
+  --why-muted: #aab5c4;
+  --why-border: #304057;
+  --why-gold: #c5a45e;
+  --why-gold-soft: #263044;
+  --why-navy: #0b1423;
+}
+
+/* RTL SUPPORT */
+
+html[dir="rtl"] .why-choose-card::before,
+[dir="rtl"] .why-choose-card::before {
+  transform-origin: right;
+}
+
+html[dir="rtl"] .why-choose-card-line svg,
+[dir="rtl"] .why-choose-card-line svg {
+  transform: scaleX(-1);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .why-choose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .why-choose-section {
+    padding: 80px 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .why-choose-container {
+    width: calc(100% - 32px);
+  }
+
+  .why-choose-section {
+    padding: 65px 0;
+  }
+
+  .why-choose-heading {
+    margin-bottom: 35px;
+  }
+
+  .why-choose-heading h2 {
+    font-size: 31px;
+  }
+
+  .why-choose-heading p {
+    font-size: 14px;
+  }
+
+  .why-choose-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .why-choose-card {
+    min-height: 220px;
+    padding: 23px 21px;
+  }
+
+  .why-choose-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 25px 21px;
+  }
+
+  .why-choose-bottom h3 {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-choose-card,
+  .why-choose-card::before,
+  .why-choose-icon,
+  .why-choose-contact {
+    transition: none;
+  }
+}
+/* =========================================================
+   WHY CHOOSE US — ANIMATED BACKGROUND ONLY
+========================================================= */
+
+.why-choose-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #f8f6ef;
+}
+
+/* Large soft animated background shapes */
+
+.why-choose-section::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 650px;
+  height: 650px;
+  top: -350px;
+  left: -180px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(218, 199, 158, 0.30),
+    rgba(218, 199, 158, 0.10) 55%,
+    transparent 75%
+  );
+  animation: whyBgFloat 16s ease-in-out infinite alternate;
+}
+
+.why-choose-section::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 600px;
+  height: 600px;
+  right: -220px;
+  bottom: -300px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(198, 164, 91, 0.20),
+    rgba(198, 164, 91, 0.06) 55%,
+    transparent 75%
+  );
+  animation: whyBgFloat 19s ease-in-out infinite alternate-reverse;
+}
+
+/* Floating decorative circles */
+
+.why-choose-section .why-choose-orb {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+.why-choose-section .why-choose-orb-one {
+  width: 230px;
+  height: 230px;
+  top: 15%;
+  right: 8%;
+  border: 1px solid rgba(198, 164, 91, 0.20);
+  animation: whyOrbFloat 13s ease-in-out infinite;
+}
+
+.why-choose-section .why-choose-orb-two {
+  width: 120px;
+  height: 120px;
+  bottom: 15%;
+  left: 7%;
+  background: rgba(198, 164, 91, 0.07);
+  filter: blur(3px);
+  animation: whyOrbFloat 11s ease-in-out infinite reverse;
+}
+
+.why-choose-section .why-choose-ring {
+  position: absolute;
+  z-index: -1;
+  top: 45%;
+  right: 25%;
+  width: 18px;
+  height: 18px;
+  border: 1px solid rgba(198, 164, 91, 0.45);
+  border-radius: 50%;
+  animation: whyRingPulse 5s ease-in-out infinite;
+}
+
+/* Background animations */
+
+@keyframes whyBgFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(55px, 45px) scale(1.12);
+  }
+}
+
+@keyframes whyOrbFloat {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-25px, 30px);
+  }
+}
+
+@keyframes whyRingPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1.8);
+    opacity: 0.9;
+  }
+}
+
+/* Dark theme */
+
+html[data-theme="dark"] .why-choose-section,
+[data-theme="dark"] .why-choose-section {
+  background: #101b2b;
+}
+
+html[data-theme="dark"] .why-choose-section::before {
+  background: radial-gradient(
+    circle,
+    rgba(198, 164, 91, 0.13),
+    rgba(198, 164, 91, 0.04) 55%,
+    transparent 75%
+  );
+}
+
+html[data-theme="dark"] .why-choose-section::after {
+  background: radial-gradient(
+    circle,
+    rgba(70, 91, 120, 0.20),
+    transparent 75%
+  );
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .why-choose-section::before {
+    width: 400px;
+    height: 400px;
+  }
+
+  .why-choose-section::after {
+    width: 350px;
+    height: 350px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-choose-section::before,
+  .why-choose-section::after,
+  .why-choose-section .why-choose-orb,
+  .why-choose-section .why-choose-ring {
+    animation: none !important;
+  }
+}
