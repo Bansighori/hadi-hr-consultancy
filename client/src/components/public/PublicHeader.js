@@ -204,12 +204,23 @@ const PublicHeader = () => {
               </button>
             </div>
 
-            <Link
+            {/* Employees Button */}
+<Link
   to="/for-employees"
-  className="mobile-employer-link"
+  className="mobile-employee-link"
   onClick={() => setMenuOpen(false)}
 >
   {t.employees}
+  <ArrowUpRight size={16} />
+</Link>
+
+{/* Employers Button */}
+<Link
+  to="/for-employers"
+  className="mobile-employer-link"
+  onClick={() => setMenuOpen(false)}
+>
+  {t.employers}
   <ArrowUpRight size={16} />
 </Link>
           </motion.div>

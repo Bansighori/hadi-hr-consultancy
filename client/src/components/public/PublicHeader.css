@@ -325,23 +325,55 @@
   background: #10213b;
 }
 
+/* MOBILE EMPLOYEE & EMPLOYER BUTTONS */
+
+.mobile-employee-link,
 .mobile-employer-link {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
+  width: 100%;
   margin-top: 10px;
   padding: 15px;
-  color: white;
-  background: #10213b;
   font-size: 13px;
   font-weight: 700;
   text-decoration: none;
-  transition: background 0.3s ease;
+  transition: all 0.3s ease;
+}
+
+.mobile-employee-link {
+  color: #10213b;
+  background: #f8f6f1;
+  border: 1px solid #d8c49d;
+}
+
+.mobile-employer-link {
+  color: #fff;
+  background: #10213b;
+  border: 1px solid #10213b;
+}
+
+.mobile-employee-link:hover {
+  color: #fff;
+  background: #b18a43;
 }
 
 .mobile-employer-link:hover {
-  background: #b18a43;
+  color: #10213b;
+  background: #d8b875;
+}
+
+html[data-theme="dark"] .mobile-employee-link {
+  color: #f1f3f6;
+  background: #1b3049;
+  border-color: #43516a;
+}
+
+html[data-theme="dark"] .mobile-employer-link {
+  color: #10213b;
+  background: #d5b36e;
+  border-color: #d5b36e;
 }
 
 /* ARABIC */
