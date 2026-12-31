@@ -1,22 +1,14 @@
-
 const multer = require("multer");
-const path = require("path");
+const cloudinary = require("../config/cloudinary");
 
-const storage = multer.diskStorage({
-  destination: (req, file, cb) => {
-    cb(null, path.join(__dirname, "../../uploads/jobs"));
-  },
-
-  filename: (req, file, cb) => {
-    const extension = path.extname(file.originalname).toLowerCase();
-    const filename = `job-${Date.now()}-${Math.round(Math.random() * 1e9)}${extension}`;
-
-    cb(null, filename);
-  }
-});
+const storage = multer.memoryStorage();
 
 const fileFilter = (req, file, cb) => {
-  const allowedTypes = ["image/jpeg", "image/png", "image/webp"];
+  const allowedTypes = [
+    "image/jpeg",
+    "image/png",
+    "image/webp"
+  ];
 
   if (allowedTypes.includes(file.mimetype)) {
     cb(null, true);
@@ -34,21 +26,48 @@ const upload = multer({
 }).single("job_image");
 
 const uploadJobImage = (req, res, next) => {
-  upload(req, res, (error) => {
+  upload(req, res, async (error) => {
     if (error) {
       return res.status(400).json({
         success: false,
-        message: error.code === "LIMIT_FILE_SIZE"
-          ? "Image size must not exceed 4 MB."
-          : error.message
+        message:
+          error.code === "LIMIT_FILE_SIZE"
+            ? "Image size must not exceed 4 MB."
+            : error.message
       });
     }
 
-    if (req.file) {
-      req.body.image_path = `/uploads/jobs/${req.file.filename}`;
+    if (!req.file) {
+      return next();
     }
 
-    next();
+    try {
+      const result = await new Promise((resolve, reject) => {
+        const stream = cloudinary.uploader.upload_stream(
+          {
+            folder: "hadi-hr/jobs",
+            resource_type: "image"
+          },
+          (err, uploadedImage) => {
+            if (err) return reject(err);
+            resolve(uploadedImage);
+          }
+        );
+
+        stream.end(req.file.buffer);
+      });
+
+      req.body.image_path = result.secure_url;
+
+      next();
+    } catch (err) {
+      console.error("Cloudinary job upload error:", err);
+
+      return res.status(500).json({
+        success: false,
+        message: "Failed to upload job image."
+      });
+    }
   });
 };
 

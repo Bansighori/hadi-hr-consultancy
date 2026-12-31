@@ -1,32 +1,7 @@
-
 const multer = require("multer");
-const path = require("path");
-const fs = require("fs");
+const cloudinary = require("../config/cloudinary");
 
-const uploadDirectory = path.join(
-  __dirname,
-  "../../uploads/services"
-);
-
-if (!fs.existsSync(uploadDirectory)) {
-  fs.mkdirSync(uploadDirectory, { recursive: true });
-}
-
-const storage = multer.diskStorage({
-  destination: (req, file, cb) => {
-    cb(null, uploadDirectory);
-  },
-
-  filename: (req, file, cb) => {
-    const extension = path.extname(file.originalname).toLowerCase();
-
-    const filename = `service-${Date.now()}-${Math.round(
-      Math.random() * 1e9
-    )}${extension}`;
-
-    cb(null, filename);
-  }
-});
+const storage = multer.memoryStorage();
 
 const fileFilter = (req, file, cb) => {
   const allowedTypes = [
@@ -51,7 +26,7 @@ const upload = multer({
 }).single("service_image");
 
 const uploadServiceImage = (req, res, next) => {
-  upload(req, res, (error) => {
+  upload(req, res, async (error) => {
     if (error) {
       return res.status(400).json({
         success: false,
@@ -62,12 +37,37 @@ const uploadServiceImage = (req, res, next) => {
       });
     }
 
-    if (req.file) {
-      req.body.image_path =
-        `/uploads/services/${req.file.filename}`;
+    if (!req.file) {
+      return next();
     }
 
-    next();
+    try {
+      const result = await new Promise((resolve, reject) => {
+        const stream = cloudinary.uploader.upload_stream(
+          {
+            folder: "hadi-hr/services",
+            resource_type: "image"
+          },
+          (err, uploadedImage) => {
+            if (err) return reject(err);
+            resolve(uploadedImage);
+          }
+        );
+
+        stream.end(req.file.buffer);
+      });
+
+      req.body.image_path = result.secure_url;
+
+      next();
+    } catch (err) {
+      console.error("Cloudinary service upload error:", err);
+
+      return res.status(500).json({
+        success: false,
+        message: "Failed to upload service image."
+      });
+    }
   });
 };
 
