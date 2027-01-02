@@ -246,7 +246,7 @@ const [formData, setFormData] = useState({
                   {message}
 
                   <p>
-                    Thank you for your interest in HADI HR CONSULTANCY.
+                    Thank you for your interest in HADI-AL-RUHYA MANAGEMENT CONSULTANCY.
                   </p>
 
                   <Link to="/careers">Explore More Jobs</Link>

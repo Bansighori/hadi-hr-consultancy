@@ -43,7 +43,7 @@ const careersContent = {
       "Contact our team to discuss your career interests.",
     closingButton: "Contact Our Team",
     disclaimer:
-      "Only published vacancies are displayed. Eligibility, availability, employment terms and application procedures must be confirmed with HADI HR CONSULTANCY. Applying does not guarantee employment or visa approval.",
+      "Only published vacancies are displayed. Eligibility, availability, employment terms and application procedures must be confirmed with HADI-AL-RUHYA MANAGEMENT CONSULTANCY. Applying does not guarantee employment or visa approval.",
     locationNotSpecified: "Location not specified"
   },
 

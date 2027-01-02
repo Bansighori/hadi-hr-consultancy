@@ -99,7 +99,7 @@ const InternationalRecruitment = ({
     : {
         eyebrow: "RECRUITMENT AND EMPLOYMENT",
         description:
-          "International recruitment support is for employers and candidates connected to the destinations HADI HR CONSULTANCY handles. We do not publish vacancies on this website unless a real opening is supplied.",
+          "International recruitment support is for employers and candidates connected to the destinations HADI-AL-RUHYA MANAGEMENT CONSULTANCY handles. We do not publish vacancies on this website unless a real opening is supplied.",
         assistanceTitle: "Assistance we can provide",
         assistance: [
           "Take a brief from an employer or a candidate.",
@@ -111,7 +111,7 @@ const InternationalRecruitment = ({
           "A passport that is valid for the period the authority usually expects.",
           "Photographs and forms in the format requested for that service.",
           "Evidence of the purpose of travel or employment, when the route needs it.",
-          "Any extra papers HADI HR CONSULTANCY asks for after reviewing the case."
+          "Any extra papers HADI-AL-RUHYA MANAGEMENT CONSULTANCY asks for after reviewing the case."
         ],
         requirementsNote:
           "The exact list depends on the authority, the employer and the person's circumstances. Do not send original documents until the company confirms what is needed.",

@@ -39,8 +39,8 @@ function ResetPassword() {
         back: "العودة إلى تسجيل الدخول",
         success: "تم تحديث كلمة المرور بنجاح. يمكنك تسجيل الدخول الآن.",
         mismatch: "كلمتا المرور غير متطابقتين.",
-        weak: "يجب أن تتكون كلمة المرور من 12 حرفاً على الأقل.",
-        secure: "إعادة تعيين آمنة لكلمة المرور"
+        secure: "إعادة تعيين آمنة لكلمة المرور",
+        weak: "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل.",
       }
     : {
         title: "Create New Password",
@@ -52,8 +52,8 @@ function ResetPassword() {
         back: "Back to Sign In",
         success: "Your password has been reset successfully. You can now sign in.",
         mismatch: "Passwords do not match.",
-        weak: "Password must contain at least 12 characters.",
-        secure: "Secure password recovery"
+        secure: "Secure password recovery",
+        weak: "Password must contain at least 6 characters.",
       };
 
   const handleSubmit = async (e) => {
@@ -67,10 +67,10 @@ function ResetPassword() {
       return;
     }
 
-    if (newPassword.length < 12) {
-      setError(t.weak);
-      return;
-    }
+    if (newPassword.length < 6) {
+  setError(t.weak);
+  return;
+}
 
     if (newPassword !== confirmPassword) {
       setError(t.mismatch);
@@ -110,7 +110,7 @@ function ResetPassword() {
       <header className="login-topbar">
         <div className="login-mini-brand">
           <span className="mini-brand-icon">H</span>
-          <span>HADI HR</span>
+          <span>HADI-AL-RUHYA</span>
         </div>
 
         <Link to="/admin/login" className="recovery-top-link">
@@ -158,7 +158,7 @@ function ResetPassword() {
                     value={newPassword}
                     onChange={(e) => setNewPassword(e.target.value)}
                     autoComplete="new-password"
-                    minLength={12}
+                    minLength={6}
                     required
                   />
                 </div>
@@ -176,7 +176,7 @@ function ResetPassword() {
                     value={confirmPassword}
                     onChange={(e) => setConfirmPassword(e.target.value)}
                     autoComplete="new-password"
-                    minLength={12}
+                    minLength={6}
                     required
                   />
                 </div>
@@ -206,7 +206,7 @@ function ResetPassword() {
       </main>
 
       <footer className="login-footer">
-        © 2026 HADI HR CONSULTANCY. All rights reserved.
+        © 2026 HADI-AL-RUHYA MANAGEMENT CONSULTANCY. All rights reserved.
       </footer>
     </div>
   );

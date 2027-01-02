@@ -19,7 +19,7 @@ const content = {
       sections: [
         {
           title: "What this page covers",
-          text: "This page explains, in plain language, how HADI HR CONSULTANCY handles information sent through this website. It is not a certificate of legal compliance, and it does not claim that the company has been audited or accredited."
+          text: "This page explains, in plain language, how HADI-AL-RUHYA MANAGEMENT CONSULTANCY handles information sent through this website. It is not a certificate of legal compliance, and it does not claim that the company has been audited or accredited."
         },
         {
           title: "What the forms ask for",
@@ -48,7 +48,7 @@ const content = {
       sections: [
         {
           title: "How to read these terms",
-          text: "These terms explain how to read this website. They are a plain explanation from HADI HR CONSULTANCY. They are not a claim that a regulator has approved the text."
+          text: "These terms explain how to read this website. They are a plain explanation from HADI-AL-RUHYA MANAGEMENT CONSULTANCY. They are not a claim that a regulator has approved the text."
         },
         {
           title: "What the pages describe",
@@ -60,7 +60,7 @@ const content = {
         },
         {
           title: "Forms and CVs",
-          text: "Sending a form or a CV does not create a contract and does not reserve a place. Work starts only when HADI HR CONSULTANCY confirms the service."
+          text: "Sending a form or a CV does not create a contract and does not reserve a place. Work starts only when HADI-AL-RUHYA MANAGEMENT CONSULTANCY confirms the service."
         },
         {
           title: "What you send",
@@ -146,8 +146,8 @@ const LegalPage = ({ type }) => {
 
   const mailBody =
     type === "privacy"
-      ? "Hello HADI HR CONSULTANCY,\n\nI have a question about your Privacy Policy.\n\nThank you."
-      : "Hello HADI HR CONSULTANCY,\n\nI have a question about your Terms and Conditions.\n\nThank you.";
+      ? "Hello HADI-AL-RUHYA MANAGEMENT CONSULTANCY,\n\nI have a question about your Privacy Policy.\n\nThank you."
+      : "Hello HADI-AL-RUHYA MANAGEMENT CONSULTANCY,\n\nI have a question about your Terms and Conditions.\n\nThank you.";
 
   // Open Gmail compose with the company email already filled in.
   const mailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`;

@@ -132,7 +132,7 @@ const EmployeeEnquiryDetails = () => {
 
       <div className="add-enquiry-heading">
         <span className="add-enquiry-eyebrow">
-          HADI HR CONSULTANCY
+          HADI-AL-RUHYA MANAGEMENT CONSULTANCY
         </span>
 
         <h1>View Enquiry</h1>

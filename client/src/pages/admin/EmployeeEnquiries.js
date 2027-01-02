@@ -157,7 +157,7 @@ const EmployeeEnquiries = () => {
 
       <div className="employee-page-heading">
         <div>
-          <span>HADI HR CONSULTANCY</span>
+          <span>HADI-AL-RUHYA MANAGEMENT CONSULTANCY</span>
           <h1>Employee Enquiries</h1>
           <p>
             Manage, track and follow up on all employee enquiries.

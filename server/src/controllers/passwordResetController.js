@@ -38,10 +38,10 @@ const sendResetEmail = async (email, resetUrl) => {
   await transporter.sendMail({
     from: process.env.SMTP_FROM || process.env.SMTP_USER,
     to: email,
-    subject: "HADI HR CONSULTANCY - Reset Admin Password",
+    subject: "HADI-AL-RUHYA MANAGEMENT CONSULTANCY - Reset Admin Password",
 
     text: `
-You requested to reset your HADI HR CONSULTANCY admin password.
+You requested to reset your HADI-AL-RUHYA MANAGEMENT CONSULTANCY admin password.
 
 Open this link to create a new password:
 
@@ -68,7 +68,7 @@ If you did not request this, you can ignore this email.
           text-align:center;
         ">
           <h1 style="margin:0;color:#d6b16b;">HADI</h1>
-          <p style="margin:6px 0 0;">HR CONSULTANCY</p>
+          <p style="margin:6px 0 0;">HADI-AL-RUHYA MANAGEMENT CONSULTANCY</p>
         </div>
 
         <div style="
@@ -120,7 +120,7 @@ If you did not request this, you can ignore this email.
           font-size:12px;
           color:#7b8494;
         ">
-          © 2026 HADI HR CONSULTANCY
+          © 2026 HADI-AL-RUHYA MANAGEMENT CONSULTANCY
         </p>
       </div>
     `
@@ -274,12 +274,12 @@ const resetAdminPassword = async (req, res) => {
       });
     }
 
-    if (newPassword.length < 12) {
-      return res.status(400).json({
-        success: false,
-        message: "Password must contain at least 12 characters."
-      });
-    }
+    if (newPassword.length < 6) {
+  return res.status(400).json({
+    success: false,
+    message: "Password must contain at least 6 characters."
+  });
+}
 
     if (newPassword !== confirmPassword) {
       return res.status(400).json({

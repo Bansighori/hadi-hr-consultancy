@@ -11,7 +11,7 @@ const initialForm = {
   responsibilities: "",
   country: "United Arab Emirates",
   city: "",
-  company_name: "HADI HR CONSULTANCY",
+  company_name: "HADI-AL-RUHYA MANAGEMENT CONSULTANCY",
   industry: "",
   salary: "",
   employment_type: "Full Time",

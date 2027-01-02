@@ -119,7 +119,7 @@ const EuropeVisitVisa = ({
           "A passport that is valid for the period the authority usually expects.",
           "Photographs and forms in the format requested for that service.",
           "Evidence of the purpose of travel or employment, when the route needs it.",
-          "Any extra papers HADI HR CONSULTANCY asks for after reviewing the case."
+          "Any extra papers HADI-AL-RUHYA MANAGEMENT CONSULTANCY asks for after reviewing the case."
         ],
 
         note:
@@ -166,7 +166,7 @@ const EuropeVisitVisa = ({
           {
             question: "How long does it take?",
             answer:
-              "Processing times are set by the relevant authority. HADI HR CONSULTANCY does not publish a promised number of days."
+              "Processing times are set by the relevant authority. HADI-AL-RUHYA MANAGEMENT CONSULTANCY does not publish a promised number of days."
           },
           {
             question: "Are the fees fixed on this page?",
@@ -181,7 +181,7 @@ const EuropeVisitVisa = ({
         ],
 
         disclaimer:
-          "Eligibility, documents, fees and availability must be confirmed with HADI HR CONSULTANCY. Visa approval and employment are not guaranteed.",
+          "Eligibility, documents, fees and availability must be confirmed with HADI-AL-RUHYA MANAGEMENT CONSULTANCY. Visa approval and employment are not guaranteed.",
 
         whatsapp: "WhatsApp enquiry",
         uae: "UAE",

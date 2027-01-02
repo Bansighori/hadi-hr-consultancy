@@ -71,7 +71,7 @@ function LoadingScreen() {
   return (
     <div className="app-loading">
       <div className="loading-spinner" />
-      <p>Loading HADI HR CONSULTANCY...</p>
+      <p>Loading HADI-AL-RUHYA MANAGEMENT CONSULTANCY...</p>
     </div>
   );
 }

@@ -63,7 +63,7 @@ const DocumentClearance = ({
     {
       question: "How long does it take?",
       answer:
-        "Processing times are set by the authority or employer. HADI HR CONSULTANCY does not publish a promised number of days.",
+        "Processing times are set by the authority or employer. HADI-AL-RUHYA MANAGEMENT CONSULTANCY does not publish a promised number of days.",
     },
     {
       question: "Are the fees fixed on this page?",
@@ -94,7 +94,7 @@ const DocumentClearance = ({
 
             <p>
               Document clearance is help with papers required for a service
-              HADI HR CONSULTANCY has already confirmed. We do not clear
+              HADI-AL-RUHYA MANAGEMENT CONSULTANCY has already confirmed. We do not clear
               documents that the issuing body will not accept.
             </p>
           </section>
@@ -137,7 +137,7 @@ const DocumentClearance = ({
                   the route needs it.
                 </li>
                 <li>
-                  Any extra papers HADI HR CONSULTANCY asks for after
+                  Any extra papers HADI-AL-RUHYA MANAGEMENT CONSULTANCY asks for after
                   reviewing the case.
                 </li>
               </ul>
@@ -192,7 +192,7 @@ const DocumentClearance = ({
 
             <p className="document-clearance-bottom-disclaimer">
               Eligibility, documents, fees and availability must be
-              confirmed with HADI HR CONSULTANCY. Visa approval and
+              confirmed with HADI-AL-RUHYA MANAGEMENT CONSULTANCY. Visa approval and
               employment are not guaranteed.
             </p>
           </section>

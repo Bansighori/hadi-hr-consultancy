@@ -302,7 +302,7 @@ const Reports = () => {
       <header className="rpt-heading">
         <div>
           <span className="rpt-eyebrow">
-            HADI HR CONSULTANCY
+            HADI-AL-RUHYA MANAGEMENT CONSULTANCY
           </span>
 
           <h1>Reports &amp; Analytics</h1>

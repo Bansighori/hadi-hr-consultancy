@@ -68,7 +68,7 @@ const PublicWhyChooseUs = () => {
           </span>
 
           <h2>
-            Why Choose <span>HADI HR Consultancy?</span>
+            Why Choose <span>HADI-AL-RUHYA Consultancy?</span>
           </h2>
 
           <p>

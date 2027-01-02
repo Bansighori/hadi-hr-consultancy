@@ -4,7 +4,7 @@ import api from "../../services/api";
 import "./AdminSettings.css";
 
 const emptyCompany = {
-  company_name: "HADI HR CONSULTANCY",
+  company_name: "HADI-AL-RUHYA MANAGEMENT CONSULTANCY",
   email: "",
   google_maps_url: "",
   address_en: "",
@@ -53,11 +53,12 @@ const AdminSettings = () => {
       const response = await api.get("/company-settings/details");
 
       if (response.data.success && response.data.data) {
-        setCompanyData({
-          ...emptyCompany,
-          ...response.data.data
-        });
-      } else {
+  setCompanyData({
+    ...emptyCompany,
+    ...response.data.data,
+    company_name: emptyCompany.company_name
+  });
+} else {
         setCompanyError(
           response.data.message || "Company details not found."
         );
@@ -364,47 +365,7 @@ const AdminSettings = () => {
                   />
                 </div>
 
-                {/* Google Maps URL */}
-                <div className="settings-field">
-                  <label>Google Maps URL</label>
-
-                  <input
-                    type="url"
-                    name="google_maps_url"
-                    value={companyData.google_maps_url || ""}
-                    onChange={handleCompanyChange}
-                    placeholder="Paste Google Maps URL"
-                  />
-                </div>
-
-                {/* English Address */}
-                <div className="settings-field">
-                  <label>Company Address (English) *</label>
-
-                  <textarea
-                    name="address_en"
-                    value={companyData.address_en || ""}
-                    onChange={handleCompanyChange}
-                    rows="3"
-                    placeholder="Enter company address in English"
-                    required
-                  />
-                </div>
-
-                {/* Arabic Address */}
-                <div className="settings-field">
-                  <label>Company Address (Arabic) *</label>
-
-                  <textarea
-                    name="address_ar"
-                    value={companyData.address_ar || ""}
-                    onChange={handleCompanyChange}
-                    rows="3"
-                    dir="rtl"
-                    placeholder="أدخل عنوان الشركة باللغة العربية"
-                    required
-                  />
-                </div>
+                
 
                 <button
                   type="submit"

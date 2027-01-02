@@ -7,8 +7,7 @@ import {
   Building2,
   Globe2,
   Mail,
-  Phone,
-  MapPin
+  Phone
 } from "lucide-react";
 
 import { LanguageContext } from "../../context/LanguageContext";
@@ -38,7 +37,7 @@ const footerContent = {
     contactDetails: "CONTACT INFORMATION",
     email: "Email",
     phone: "Phone / WhatsApp",
-    address: "Address",
+
     map: "View Location on Google Maps",
     privacy: "Privacy Policy",
 terms: "Terms & Conditions",
@@ -70,7 +69,7 @@ terms: "Terms & Conditions",
     contactDetails: "معلومات الاتصال",
     email: "البريد الإلكتروني",
     phone: "الهاتف / واتساب",
-    address: "العنوان",
+
     map: "عرض الموقع على خرائط جوجل",
     privacy: "سياسة الخصوصية",
 terms: "الشروط والأحكام",
@@ -95,9 +94,7 @@ const PublicFooter = () => {
     const companyEmail = company?.email || "info@hadiconsultancy.com";
 
 const emailHref = `mailto:${companyEmail}?subject=${encodeURIComponent(
-  "Enquiry - HADI HR CONSULTANCY"
-)}&body=${encodeURIComponent(
-  "Hello HADI HR CONSULTANCY,\n\nI would like to enquire about your services.\n\nThank you."
+  "Enquiry - HADI-AL-RUHYA MANAGEMENT CONSULTANCY"
 )}`;
 
   useEffect(() => {
@@ -160,9 +157,6 @@ const emailHref = `mailto:${companyEmail}?subject=${encodeURIComponent(
     }
   ];
 
-  const address = isArabic
-    ? company?.address_ar || company?.address_en
-    : company?.address_en || company?.address_ar;
 
 
 
@@ -179,13 +173,17 @@ const emailHref = `mailto:${companyEmail}?subject=${encodeURIComponent(
             {/* BRAND */}
             <div className="footer-brand">
               <Link to="/" className="footer-brand-logo">
-                <span className="footer-brand-mark">H</span>
+  <img
+    src="/images/hadi-al-ruhya-logo.png"
+    alt="HADI-AL-RUHYA Management Consultancy"
+    className="footer-brand-image"
+  />
 
-                <span className="footer-brand-name">
-                  HADI
-                  <small>HR CONSULTANCY</small>
-                </span>
-              </Link>
+  <span className="footer-brand-name">
+    HADI-AL-RUHYA
+    <small>MANAGEMENT CONSULTANCY</small>
+  </span>
+</Link>
 
               <span className="footer-tagline">
                 {data.tagline}
@@ -308,27 +306,7 @@ const emailHref = `mailto:${companyEmail}?subject=${encodeURIComponent(
                 </div>
               )}
 
-              {/* ADDRESS */}
-              {address && (
-                <div className="footer-company-detail">
-                  <MapPin size={17} />
-                  <div>
-                    <strong>{data.address}</strong>
-                    <p>{address}</p>
-
-                    {company?.google_maps_url && (
-                      <a
-                        href={company.google_maps_url.trim()}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        {data.map}
-                        <ArrowUpRight size={13} />
-                      </a>
-                    )}
-                  </div>
-                </div>
-              )}
+              
 
               
 
@@ -340,7 +318,7 @@ const emailHref = `mailto:${companyEmail}?subject=${encodeURIComponent(
 <div className="footer-bottom">
 
   <p className="footer-copyright">
-    © {currentYear} HADI HR CONSULTANCY. {data.copyright}
+    © {currentYear} HADI-AL-RUHYA MANAGEMENT CONSULTANCY. {data.copyright}
   </p>
 
   <div className="footer-legal-links">

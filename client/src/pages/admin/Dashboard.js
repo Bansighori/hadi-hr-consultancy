@@ -191,7 +191,7 @@ const Dashboard = () => {
     <main className="dashboard-page">
       <header className="dashboard-heading">
         <div>
-          <span className="dashboard-eyebrow">HADI HR CONSULTANCY</span>
+          <span className="dashboard-eyebrow">HADI-AL-RUHYA MANAGEMENT CONSULTANCY</span>
           <h1>Dashboard</h1>
           <p>
             Welcome back, {admin?.name || "Administrator"}.
@@ -431,7 +431,7 @@ const Dashboard = () => {
                         <tr key={job.id}>
                           <td>
                             <strong>{job.job_title || "Untitled job"}</strong>
-                            <small>{job.company_name || "HADI HR CONSULTANCY"}</small>
+                            <small>HAI-AL-RUHYA MANAGEMENTCONSULTANCY</small>
                           </td>
                           <td>
                             {[job.city, job.country].filter(Boolean).join(", ") || "—"}

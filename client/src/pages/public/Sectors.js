@@ -719,7 +719,7 @@ const Sectors = () => {
 
               transition={{ delay: 0.3 }}
             >
-              HADI HR CONSULTANCY
+              HADI-AL-RUHYA MANAGEMENT CONSULTANCY
             </motion.span>
 
             <h2>{data.closingTitle}</h2>

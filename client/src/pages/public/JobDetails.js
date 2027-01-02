@@ -269,10 +269,13 @@ const JobDetails = () => {
               <div className="job-apply-card">
 
                 <div className="job-company-icon">
-                  <Building2 size={25} />
-                </div>
+  <img
+    src="/images/hadi-al-ruhya-logo.png"
+    alt="HADI-AL-RUHYA"
+  />
+</div>
 
-                <h3>{job.company_name || "HADI HR CONSULTANCY"}</h3>
+                <h3>HADI-AL-RUHYA MANAGEMENT CONSULTANCY</h3>
 
                 <p>
                   Interested in this opportunity?

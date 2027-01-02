@@ -83,7 +83,7 @@ function ForgotPassword() {
       <header className="login-topbar">
         <div className="login-mini-brand">
           <span className="mini-brand-icon">H</span>
-          <span>HADI HR</span>
+          <span>HADI-AL-RUHYA</span>
         </div>
 
         <Link to="/admin/login" className="recovery-top-link">
@@ -158,7 +158,7 @@ function ForgotPassword() {
       </main>
 
       <footer className="login-footer">
-        © 2026 HADI HR CONSULTANCY. All rights reserved.
+        © 2026 HADI-AL-RUHYA MANAGEMENT CONSULTANCY. All rights reserved.
       </footer>
     </div>
   );

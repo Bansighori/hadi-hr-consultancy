@@ -37,14 +37,14 @@ coverage: [
   "A work permit, when required, is filed through the official UAE process for that employer."
 ],
 coverageNote:
-  "A job, a work permit and a visa are not guaranteed. Eligibility and documents must be confirmed with HADI HR CONSULTANCY.",
+  "A job, a work permit and a visa are not guaranteed. Eligibility and documents must be confirmed with HADI-AL-RUHYA MANAGEMENT CONSULTANCY.",
 
     requirementsTitle: "General requirements",
     requirements: [
       "A passport that is valid for the period the authority usually expects.",
       "Photographs and forms in the format requested for that service.",
       "Evidence of the purpose of travel or employment, when the route needs it.",
-      "Any extra papers HADI HR CONSULTANCY asks for after reviewing the case.",
+      "Any extra papers HADI-AL-RUHYA MANAGEMENT CONSULTANCY asks for after reviewing the case.",
     ],
     requirementsNote:
       "The exact list depends on the authority, the employer and the person's circumstances. Do not send original documents until the company confirms what is needed.",
@@ -88,7 +88,7 @@ faqs: [
   {
     question: "How long does it take?",
     answer:
-      "Processing times are set by the authority or employer. HADI HR CONSULTANCY does not publish a promised number of days.",
+      "Processing times are set by the authority or employer.HADI-AL-RUHYA MANAGEMENT CONSULTANCY does not publish a promised number of days.",
   },
   {
     question: "Are the fees fixed on this page?",
@@ -104,7 +104,7 @@ faqs: [
     
 
     disclaimer:
-      "A job, work permit and visa are not guaranteed. Eligibility and documents must be confirmed with HADI HR CONSULTANCY and the relevant employer or authority.",
+      "A job, work permit and visa are not guaranteed. Eligibility and documents must be confirmed with HADI-AL-RUHYA MANAGEMENT CONSULTANCY and the relevant employer or authority.",
 
     formTitle: "Enquire about management consultant services",
     formKicker: "SEND AN ENQUIRY",

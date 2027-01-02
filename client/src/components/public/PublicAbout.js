@@ -17,10 +17,10 @@ import "./PublicAbout.css";
 const content = {
   en: {
     eyebrow: "GET TO KNOW US",
-    title: "About HADI HR CONSULTANCY",
+    title: "About HADI-AL-RUHYA CONSULTANCY",
     heading: "Connecting people with international employment opportunities.",
     description:
-      "HADI HR CONSULTANCY is an international recruitment and employment consultancy. Our main work includes direct employment in the UAE, European employment enquiries, international recruitment for employers, and candidate registration.",
+      "HADI-AL-RUHYA CONSULTANCY is an international recruitment and employment consultancy. Our main work includes direct employment in the UAE, European employment enquiries, international recruitment for employers, and candidate registration.",
     supporting:
       "Visa and document services support these routes when needed. We explain what must be confirmed before any step starts.",
     button: "Discover More About Us",
@@ -47,7 +47,7 @@ const content = {
       },
     ],
     note:
-      "Employment and visa approval are not guaranteed. Eligibility, documents and fees must be confirmed directly with HADI HR CONSULTANCY.",
+      "Employment and visa approval are not guaranteed. Eligibility, documents and fees must be confirmed directly with HADI-AL-RUHYA MANAGEMENT CONSULTANCY.",
     visualLabel: "OUR APPROACH",
     visualTitle: "Clear guidance. Practical support.",
     visualText:

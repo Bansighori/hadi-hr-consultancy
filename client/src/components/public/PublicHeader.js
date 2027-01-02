@@ -72,14 +72,17 @@ const PublicHeader = () => {
       <div className="public-header-container">
 
         <Link to="/" className="public-brand">
-          <span className="brand-mark">H</span>
+<img
+  src="/images/hadi-al-ruhya-logo.png"
+  alt="HADI-AL-RUHYA Management Consultancy"
+  className="brand-logo"
+/>
 
-          <span className="brand-text">
-            <strong>HADI</strong>
-            <small>HR CONSULTANCY</small>
-          </span>
-        </Link>
-
+  <span className="brand-text">
+    <strong>HADI-AL-RUHYA</strong>
+    <small>MANAGEMENT CONSULTANCY</small>
+  </span>
+</Link>
         <nav className="public-nav">
           {navItems.map((item, index) => (
             <motion.div

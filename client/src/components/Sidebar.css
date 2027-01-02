@@ -51,7 +51,7 @@
 }
 
 .sidebar-brand-text h2 {
-  font-size: 19px;
+  font-size: 15px;
   margin: 0;
   letter-spacing: 2px;
   color: #ffffff;
@@ -59,7 +59,7 @@
 
 .sidebar-brand-text span {
   font-size: 8px;
-  letter-spacing: 1.4px;
+  letter-spacing: 1.3px;
   color: #c9ad75;
   white-space: nowrap;
 }
@@ -295,4 +295,32 @@
   .admin-sidebar.mobile-open {
     transform: translateX(0);
   }
+}
+.sidebar-logo {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(198, 155, 82, 0.4);
+  padding: 4px;
+}
+
+.sidebar-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Collapsed sidebar */
+.sidebar.collapsed .sidebar-logo {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  margin: 0 auto;
 }

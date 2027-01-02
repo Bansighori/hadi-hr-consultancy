@@ -179,12 +179,17 @@ function Sidebar({
     >
       {/* BRAND */}
       <div className="sidebar-brand">
-        <div className="sidebar-logo">H</div>
+        <div className="sidebar-logo">
+  <img
+    src="/images/hadi-al-ruhya-logo.png"
+    alt="HADI-AL-RUHYA Logo"
+  />
+</div>
 
         {!collapsed && (
           <div className="sidebar-brand-text">
-            <h2>HADI</h2>
-            <span>HR CONSULTANCY</span>
+            <h2>HADI-AL-RUHYA</h2>
+            <span>MANAGEMENT CONSULTANCY</span>
           </div>
         )}
       </div>
@@ -300,7 +305,7 @@ function Sidebar({
 
           {!collapsed && (
             <div className="admin-profile-details">
-              <strong>{admin?.name || "HADI Admin"}</strong>
+              <strong>HADI-AL-RUHYA CONSULTANCY</strong>
               <span>{admin?.email || "Administrator"}</span>
             </div>
           )}

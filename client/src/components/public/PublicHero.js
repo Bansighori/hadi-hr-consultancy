@@ -209,7 +209,7 @@ const PublicHero = () => {
       </div>
 
       <div className="hero-v2-side-label">
-        <span>HADI HR CONSULTANCY</span>
+        <span>HADI-AL-RUHYA MANAGEMENT CONSULTANCY</span>
         <i />
       </div>
 

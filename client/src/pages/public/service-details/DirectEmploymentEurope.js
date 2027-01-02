@@ -35,7 +35,7 @@ const content = {
       "A passport that is valid for the period the authority usually expects.",
       "Photographs and forms in the format requested for that service.",
       "Evidence of the purpose of travel or employment, when the route needs it.",
-      "Any extra papers HADI HR CONSULTANCY asks for after reviewing the case.",
+      "Any extra papers HADI-AL-RUHYA MANAGEMENT CONSULTANCY asks for after reviewing the case.",
     ],
     requirementsNote:
       "The exact list depends on the authority, the employer and the person’s circumstances. Do not send original documents until the company confirms what is needed.",
@@ -79,7 +79,7 @@ const content = {
       {
         question: "How long does it take?",
         answer:
-          "Processing times are set by the authority or employer. HADI HR CONSULTANCY does not publish a promised number of days.",
+          "Processing times are set by the authority or employer. HADI-AL-RUHYA MANAGEMENT CONSULTANCY does not publish a promised number of days.",
       },
       {
         question: "Are the fees fixed on this page?",
@@ -94,7 +94,7 @@ const content = {
     ],
 
     disclaimer:
-      "Eligibility, documents, fees and availability must be confirmed with HADI HR CONSULTANCY. Visa approval and employment are not guaranteed.",
+      "Eligibility, documents, fees and availability must be confirmed with HADI-AL-RUHYA MANAGEMENT CONSULTANCY. Visa approval and employment are not guaranteed.",
 
     formTitle: "Send an enquiry",
     formKicker: "LET'S DISCUSS YOUR REQUIREMENTS",
@@ -141,7 +141,7 @@ const content = {
       "جواز سفر صالح للمدة التي تتطلبها السلطة المختصة عادةً.",
       "صور ونماذج بالتنسيق المطلوب للخدمة.",
       "إثبات الغرض من السفر أو العمل، عندما يتطلب المسار ذلك.",
-      "أي مستندات إضافية تطلبها HADI HR CONSULTANCY بعد مراجعة الحالة.",
+      "أي مستندات إضافية تطلبها HADI-AL-RUHYA MANAGEMENT CONSULTANCY بعد مراجعة الحالة.",
     ],
     requirementsNote:
       "تعتمد القائمة الدقيقة على السلطة المختصة وصاحب العمل وظروف الشخص. لا ترسل المستندات الأصلية حتى تؤكد الشركة المستندات المطلوبة.",
@@ -180,7 +180,7 @@ const content = {
       {
         question: "كم تستغرق العملية؟",
         answer:
-          "تحدد السلطة المختصة أو صاحب العمل مدة المعالجة. ولا تنشر HADI HR CONSULTANCY مدة زمنية مضمونة.",
+          "تحدد السلطة المختصة أو صاحب العمل مدة المعالجة. ولا تنشر HADI-AL-RUHYA MANAGEMENT CONSULTANCY مدة زمنية مضمونة.",
       },
       {
         question: "هل الرسوم ثابتة في هذه الصفحة؟",
@@ -195,7 +195,7 @@ const content = {
     ],
 
     disclaimer:
-      "يجب تأكيد الأهلية والمستندات والرسوم والتوافر مع HADI HR CONSULTANCY. لا نضمن الموافقة على التأشيرة أو الحصول على وظيفة.",
+      "يجب تأكيد الأهلية والمستندات والرسوم والتوافر مع HADI-AL-RUHYA MANAGEMENT CONSULTANCY. لا نضمن الموافقة على التأشيرة أو الحصول على وظيفة.",
 
     formTitle: "أرسل استفسارك",
     formKicker: "دعنا نناقش متطلباتك",

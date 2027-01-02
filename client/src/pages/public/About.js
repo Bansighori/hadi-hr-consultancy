@@ -26,13 +26,13 @@ const content = {
     title: "Building Connections. Creating Opportunities.",
     subtitle: "YOUR SUCCESS • OUR PRIORITY",
     description:
-      "HADI HR CONSULTANCY focuses on international recruitment, employment consultancy and visa-related guidance for candidates and businesses.",
+      "HADI-AL-RUHYA MANAGEMENT CONSULTANCY focuses on international recruitment, employment consultancy and visa-related guidance for candidates and businesses.",
     button: "Explore Our Services",
     imageLabel: "People. Opportunities. Progress.",
 
     introductionTitle: "Who We Are",
     introduction:
-      "HADI HR CONSULTANCY is an international recruitment and employment consultancy dedicated to helping candidates explore career opportunities and supporting employers with their workforce requirements. Our services include UAE manpower recruitment, direct employment consultancy, international recruitment and visa-related guidance. We aim to make the process clearer through communication, practical assistance and an understanding of individual requirements.",
+      "HADI-AL-RUHYA MANAGEMENT CONSULTANCY is an international recruitment and employment consultancy dedicated to helping candidates explore career opportunities and supporting employers with their workforce requirements. Our services include UAE manpower recruitment, direct employment consultancy, international recruitment and visa-related guidance. We aim to make the process clearer through communication, practical assistance and an understanding of individual requirements.",
 
     approachTitle: "Our Approach",
     approachDescription:

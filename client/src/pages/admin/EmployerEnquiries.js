@@ -162,7 +162,7 @@ const handleDelete = async (id, companyName) => {
       {/* PAGE HEADING */}
       <div className="employer-page-heading">
         <div>
-          <span>HADI HR CONSULTANCY</span>
+          <span>HADI-AL-RUHYA MANAGEMENT CONSULTANCY</span>
 
           <h1>Employer Enquiries</h1>
 

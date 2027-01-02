@@ -156,7 +156,7 @@ function Header({ onMenuClick, pageTitle = "Dashboard" }) {
           </div>
 
           <div className="header-admin-info">
-            <strong>{admin?.name || "HADI Admin"}</strong>
+            <strong>HADI-AL-RUHYA CONSULTANCY</strong>
             <span>{t.administrator}</span>
           </div>
 

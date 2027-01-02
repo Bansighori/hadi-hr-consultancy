@@ -645,7 +645,7 @@ function AddEmployeeEnquiry() {
       <div className="add-enquiry-heading">
         <div>
           <span className="add-enquiry-eyebrow">
-            HADI HR CONSULTANCY
+            HADI-AL-RUHYA MANAGEMENT CONSULTANCY
           </span>
 
           <h1>Add Enquiry</h1>
